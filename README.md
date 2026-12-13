@@ -31,5 +31,6 @@ For other agents, copy `plugin/skills/opusweb/` into their skills folder and set
 ## Demos
 - `styles/risograph/demo/index.html`: three ink plates you can slip out of register.
 - `styles/paper-lantern/demo/index.html`: a backlit paper-cut shadow box you hold the lamp of, and fly into by scrolling.
+- `styles/pen-plotter/demo/index.html`: a 3D desk where a real pen, gantry and four-pen rack plot a map as you scroll; scroll back and the ink comes off.
 
-Status: all 100 styles are wrapped; 2 have proven demos. More demos are the roadmap.
+Status: all 100 styles are wrapped; 3 have proven demos. More demos are the roadmap.
