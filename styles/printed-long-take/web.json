@@ -1,0 +1,24 @@
+{
+ "slug": "printed-long-take",
+ "name": "Scratchboard Long Take",
+ "name_cn": "刮版画长镜头",
+ "category": "Print & Printmaking",
+ "good_for": [
+  "Journeys",
+  "Wildlife",
+  "Landscapes"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "shader",
+  "three.js",
+  "canvas2d"
+ ],
+ "palette_seeds": [
+  "#16171B",
+  "#EDE5CD",
+  "#C4332B",
+  "#DFA443"
+ ],
+ "status": "wrapped"
+}

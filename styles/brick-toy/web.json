@@ -1,0 +1,25 @@
+{
+ "slug": "brick-toy",
+ "name": "Brick Toy",
+ "name_cn": "积木玩具",
+ "category": "3D & Miniature",
+ "good_for": [
+  "Toys & kids",
+  "Product builds",
+  "Space"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "three.js",
+  "particles"
+ ],
+ "palette_seeds": [
+  "#C91A09",
+  "#0055BF",
+  "#F2CD37",
+  "#237841",
+  "#F2F2EE",
+  "#1B2A34"
+ ],
+ "status": "wrapped"
+}

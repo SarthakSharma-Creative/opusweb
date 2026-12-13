@@ -1,0 +1,19 @@
+{
+ "slug": "silent-film",
+ "name": "1920s Silent Film",
+ "name_cn": "1920s 默片",
+ "category": "Film & Tape",
+ "good_for": [
+  "Comedy",
+  "Retro brands",
+  "Silent storytelling"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "webgl2",
+  "canvas2d",
+  "3d"
+ ],
+ "palette_seeds": [],
+ "status": "wrapped"
+}

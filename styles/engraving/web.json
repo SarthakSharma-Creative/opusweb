@@ -1,0 +1,20 @@
+{
+ "slug": "engraving",
+ "name": "Copperplate Engraving",
+ "name_cn": "铜版画",
+ "category": "Print & Printmaking",
+ "good_for": [
+  "Museum labels",
+  "Science explainers",
+  "Brand heritage"
+ ],
+ "render_path": "css-svg",
+ "tech": [
+  "svg"
+ ],
+ "palette_seeds": [
+  "#F1E8D2",
+  "#1C1510"
+ ],
+ "status": "wrapped"
+}

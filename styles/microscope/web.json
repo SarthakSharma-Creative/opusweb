@@ -1,0 +1,22 @@
+{
+ "slug": "microscope",
+ "name": "Under the Microscope",
+ "name_cn": "显微镜下",
+ "category": "Instruments & Evidence",
+ "good_for": [
+  "Biomedicine",
+  "Materials science",
+  "Skincare science"
+ ],
+ "render_path": "css-svg",
+ "tech": [
+  "css-blend"
+ ],
+ "palette_seeds": [
+  "#F4F1EC",
+  "#0B0D0F",
+  "#2A3036",
+  "#181B1F"
+ ],
+ "status": "wrapped"
+}

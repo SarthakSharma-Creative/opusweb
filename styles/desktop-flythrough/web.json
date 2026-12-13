@@ -1,0 +1,28 @@
+{
+ "slug": "desktop-flythrough",
+ "name": "Tabletop App Flythrough",
+ "name_cn": "桌面卡片穿梭",
+ "category": "Screens & Interfaces",
+ "good_for": [
+  "App explainers",
+  "Workflows",
+  "Products"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "three.js",
+  "canvas2d",
+  "3d"
+ ],
+ "palette_seeds": [
+  "#E7E4F3",
+  "#CBC5E2",
+  "#FCFBFF",
+  "#1D1A2E",
+  "#807A96",
+  "#E2DFEE",
+  "#6B4CE6",
+  "#F39A5B"
+ ],
+ "status": "wrapped"
+}

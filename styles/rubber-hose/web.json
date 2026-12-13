@@ -1,0 +1,18 @@
+{
+ "slug": "rubber-hose",
+ "name": "1930s Rubber Hose Cartoon",
+ "name_cn": "1930s 橡皮管卡通",
+ "category": "Cartoons",
+ "good_for": [
+  "Food & drink",
+  "Retro ads",
+  "Kids"
+ ],
+ "render_path": "canvas",
+ "tech": [
+  "canvas2d",
+  "3d"
+ ],
+ "palette_seeds": [],
+ "status": "wrapped"
+}

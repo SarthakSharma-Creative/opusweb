@@ -1,0 +1,21 @@
+{
+ "slug": "security-xray",
+ "name": "Security X-ray",
+ "name_cn": "安检 X 光",
+ "category": "Instruments & Evidence",
+ "good_for": [
+  "Airport and customs screening",
+  "Parcel and cargo inspection",
+  "Product internals"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "shader",
+  "three.js",
+  "css-blend"
+ ],
+ "palette_seeds": [
+  "#080F1A"
+ ],
+ "status": "wrapped"
+}

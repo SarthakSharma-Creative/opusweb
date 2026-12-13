@@ -1,0 +1,28 @@
+{
+ "slug": "colored-pencil",
+ "name": "Colored-Pencil Science Illustration",
+ "name_cn": "彩铅科普插画",
+ "category": "Painting & Illustration",
+ "good_for": [
+  "Natural-science cutaways",
+  "Picture-book explainers",
+  "Hidden structures and processes"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "shader",
+  "three.js",
+  "canvas2d"
+ ],
+ "palette_seeds": [
+  "#F8F4EA",
+  "#8DAA45",
+  "#5E8A3A",
+  "#B3D4E6",
+  "#4D3018",
+  "#66402A",
+  "#BD763B",
+  "#B38C5C"
+ ],
+ "status": "wrapped"
+}

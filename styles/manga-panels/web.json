@@ -1,0 +1,21 @@
+{
+ "slug": "manga-panels",
+ "name": "Manga Panels",
+ "name_cn": "黑白漫画分格",
+ "category": "Cartoons",
+ "good_for": [
+  "Music videos",
+  "Product launches",
+  "Anime openings"
+ ],
+ "render_path": "css-svg",
+ "tech": [
+  "noise"
+ ],
+ "palette_seeds": [
+  "#F3F0E8",
+  "#121212",
+  "#F03C1E"
+ ],
+ "status": "wrapped"
+}

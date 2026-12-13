@@ -1,0 +1,28 @@
+{
+ "slug": "urban-sketch",
+ "name": "Urban Sketch · Pen & Wash",
+ "name_cn": "钢笔淡彩",
+ "category": "Painting & Illustration",
+ "good_for": [
+  "City & travel",
+  "Architecture",
+  "Lifestyle brands"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "webgl2",
+  "shader",
+  "3d"
+ ],
+ "palette_seeds": [
+  "#C3C96F",
+  "#7FA04A",
+  "#9FBCD6",
+  "#D8C6A0",
+  "#7FA6B8",
+  "#C9573F",
+  "#C8A86B",
+  "#BCD0DC"
+ ],
+ "status": "wrapped"
+}

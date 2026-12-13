@@ -1,0 +1,20 @@
+{
+ "slug": "iso-infographic",
+ "name": "Isometric Infographic",
+ "name_cn": "等距信息图",
+ "category": "Line Diagrams",
+ "good_for": [
+  "Process explainers",
+  "Supply chains",
+  "Annual reports"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "three.js",
+  "canvas2d"
+ ],
+ "palette_seeds": [
+  "#231A2C"
+ ],
+ "status": "wrapped"
+}

@@ -1,0 +1,27 @@
+{
+ "slug": "flow-field",
+ "name": "Flow-field Wind Lines",
+ "name_cn": "流场风线",
+ "category": "Light & Lines",
+ "good_for": [
+  "Storms, monsoons and other weather",
+  "Ocean currents and river floods",
+  "Any flow measured against a threshold"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "webgl2",
+  "css-blend"
+ ],
+ "palette_seeds": [
+  "#ECE0C4",
+  "#E9D3A6",
+  "#262C38",
+  "#2C3A4A",
+  "#3E525C",
+  "#705C3A",
+  "#9E6828",
+  "#C46C26"
+ ],
+ "status": "wrapped"
+}

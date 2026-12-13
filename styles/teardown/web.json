@@ -1,0 +1,23 @@
+{
+ "slug": "teardown",
+ "name": "Exploded Teardown",
+ "name_cn": "产品拆解",
+ "category": "Line Diagrams",
+ "good_for": [
+  "Hardware launches",
+  "Product pages",
+  "Spec explainers"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "three.js",
+  "3d"
+ ],
+ "palette_seeds": [
+  "#34363A",
+  "#0D0E10",
+  "#F1EFE9",
+  "#FF6B3D"
+ ],
+ "status": "wrapped"
+}

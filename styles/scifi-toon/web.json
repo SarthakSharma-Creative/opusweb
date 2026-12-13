@@ -1,0 +1,17 @@
+{
+ "slug": "scifi-toon",
+ "name": "Sci-Fi Sitcom Toon",
+ "name_cn": "科幻情景喜剧卡通",
+ "category": "Cartoons",
+ "good_for": [
+  "Comedy",
+  "Tech brands",
+  "Social shorts"
+ ],
+ "render_path": "css-svg",
+ "tech": [
+  "noise"
+ ],
+ "palette_seeds": [],
+ "status": "wrapped"
+}

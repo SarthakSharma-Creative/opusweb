@@ -1,0 +1,19 @@
+{
+ "slug": "lowpoly-island",
+ "name": "Low-poly Isometric Island",
+ "name_cn": "低多边形等距",
+ "category": "3D & Miniature",
+ "good_for": [
+  "Game trailers",
+  "World building",
+  "Calm content"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "shader",
+  "three.js",
+  "css-blend"
+ ],
+ "palette_seeds": [],
+ "status": "wrapped"
+}

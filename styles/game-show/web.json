@@ -1,0 +1,21 @@
+{
+ "slug": "game-show",
+ "name": "Rhythm Game Show",
+ "name_cn": "节奏综艺",
+ "category": "Games",
+ "good_for": [
+  "Tech timelines",
+  "Year in review",
+  "Variety shows"
+ ],
+ "render_path": "canvas",
+ "tech": [
+  "canvas2d",
+  "svg"
+ ],
+ "palette_seeds": [
+  "#FFB870",
+  "#FFA85A"
+ ],
+ "status": "wrapped"
+}

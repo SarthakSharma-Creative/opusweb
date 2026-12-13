@@ -1,0 +1,27 @@
+{
+ "slug": "swiss-motion",
+ "name": "Swiss Motion Graphics",
+ "name_cn": "瑞士动态排版",
+ "category": "Graphic & Type",
+ "good_for": [
+  "Brand identity",
+  "Events",
+  "Design education"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "three.js",
+  "particles"
+ ],
+ "palette_seeds": [
+  "#EAE9E5",
+  "#FFFFFF",
+  "#111111",
+  "#E30613",
+  "#F2F0EA",
+  "#141414",
+  "#FF5A00",
+  "#E9ECEF"
+ ],
+ "status": "wrapped"
+}

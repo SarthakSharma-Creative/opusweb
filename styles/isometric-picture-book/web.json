@@ -1,0 +1,27 @@
+{
+ "slug": "isometric-picture-book",
+ "name": "Isometric People Scene",
+ "name_cn": "等距小人场景",
+ "category": "3D & Miniature",
+ "good_for": [
+  "Everyday rules",
+  "Queues",
+  "Comparisons"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "three.js",
+  "canvas2d"
+ ],
+ "palette_seeds": [
+  "#F1E8D8",
+  "#EAE2D3",
+  "#F2E5CE",
+  "#2A2E29",
+  "#D0573A",
+  "#3D6B59",
+  "#A7C2B2",
+  "#E2AE3A"
+ ],
+ "status": "wrapped"
+}

@@ -1,0 +1,19 @@
+{
+ "slug": "cel-anime-80s",
+ "name": "80s Cel Anime",
+ "name_cn": "80 年代赛璐璐动画",
+ "category": "Cartoons",
+ "good_for": [
+  "Music videos",
+  "Game trailers",
+  "Nostalgia"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "webgl2",
+  "canvas2d",
+  "noise"
+ ],
+ "palette_seeds": [],
+ "status": "wrapped"
+}

@@ -1,0 +1,17 @@
+{
+ "slug": "telestrator",
+ "name": "Sports Telestrator",
+ "name_cn": "体育战术板",
+ "category": "Edit & Documentary",
+ "good_for": [
+  "Sports analysis",
+  "Match recaps",
+  "Coaching"
+ ],
+ "render_path": "css-svg",
+ "tech": [],
+ "palette_seeds": [
+  "#0C1411"
+ ],
+ "status": "wrapped"
+}

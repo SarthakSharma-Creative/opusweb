@@ -1,0 +1,26 @@
+{
+ "slug": "lidar-survey",
+ "name": "LiDAR Survey",
+ "name_cn": "点云测绘",
+ "category": "Instruments & Evidence",
+ "good_for": [
+  "Heritage",
+  "Environment",
+  "Site surveys"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "shader"
+ ],
+ "palette_seeds": [
+  "#05080A",
+  "#1F3F35",
+  "#5C9A7A",
+  "#E2F3DC",
+  "#C8B38C",
+  "#BDB5A6",
+  "#D4FFF0",
+  "#FFB347"
+ ],
+ "status": "wrapped"
+}

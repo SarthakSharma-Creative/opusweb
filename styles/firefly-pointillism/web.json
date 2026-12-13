@@ -1,0 +1,27 @@
+{
+ "slug": "firefly-pointillism",
+ "name": "Firefly Pointillism",
+ "name_cn": "萤火光点",
+ "category": "Light & Lines",
+ "good_for": [
+  "Picture-book stories",
+  "Many becoming one",
+  "Night and nature lyric"
+ ],
+ "render_path": "css-svg",
+ "tech": [
+  "css-blend",
+  "particles"
+ ],
+ "palette_seeds": [
+  "#050708",
+  "#060907",
+  "#B2A076",
+  "#F5ECC6",
+  "#A3B286",
+  "#EEF5D6",
+  "#A6B279",
+  "#F0F5C8"
+ ],
+ "status": "wrapped"
+}

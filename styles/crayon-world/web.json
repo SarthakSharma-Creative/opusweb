@@ -1,0 +1,20 @@
+{
+ "slug": "crayon-world",
+ "name": "Crayon World 3D",
+ "name_cn": "蜡笔立体世界",
+ "category": "3D & Miniature",
+ "good_for": [
+  "Short stories",
+  "Tributes",
+  "Journeys"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "webgl2",
+  "three.js",
+  "canvas2d",
+  "3d"
+ ],
+ "palette_seeds": [],
+ "status": "wrapped"
+}

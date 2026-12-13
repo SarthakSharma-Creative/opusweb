@@ -1,0 +1,26 @@
+{
+ "slug": "spy-titles",
+ "name": "60s Spy Title Sequence",
+ "name_cn": "60s 间谍片头",
+ "category": "Graphic & Type",
+ "good_for": [
+  "Title sequences",
+  "Event openers",
+  "Trailers"
+ ],
+ "render_path": "css-svg",
+ "tech": [
+  "noise"
+ ],
+ "palette_seeds": [
+  "#1B1714",
+  "#EFE4C9",
+  "#D23A22",
+  "#E2A52A",
+  "#161A22",
+  "#ECE6D6",
+  "#1F8A8A",
+  "#F07A28"
+ ],
+ "status": "wrapped"
+}

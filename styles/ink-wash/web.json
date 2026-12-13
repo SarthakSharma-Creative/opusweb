@@ -1,0 +1,21 @@
+{
+ "slug": "ink-wash",
+ "name": "Chinese Ink Wash",
+ "name_cn": "中国水墨",
+ "category": "Traditional Crafts",
+ "good_for": [
+  "Wuxia",
+  "Cultural brands",
+  "Poetry"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "webgl2",
+  "noise"
+ ],
+ "palette_seeds": [
+  "#B02E22",
+  "#F2ECDE"
+ ],
+ "status": "wrapped"
+}

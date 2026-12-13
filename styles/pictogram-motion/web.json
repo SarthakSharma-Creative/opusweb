@@ -1,0 +1,17 @@
+{
+ "slug": "pictogram-motion",
+ "name": "Pictogram Motion",
+ "name_cn": "象形运动图形",
+ "category": "Graphic & Type",
+ "good_for": [
+  "Public services and city stories",
+  "Brand and event identity films",
+  "Explainers told through signs and objects"
+ ],
+ "render_path": "canvas",
+ "tech": [
+  "canvas2d"
+ ],
+ "palette_seeds": [],
+ "status": "wrapped"
+}

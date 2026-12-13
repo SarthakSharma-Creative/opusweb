@@ -1,0 +1,23 @@
+{
+ "slug": "sketchnote",
+ "name": "Sketchnote",
+ "name_cn": "视觉笔记",
+ "category": "Sketch & Board",
+ "good_for": [
+  "Lecture notes",
+  "Science explainers",
+  "One-page summaries"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "three.js",
+  "canvas2d"
+ ],
+ "palette_seeds": [
+  "#FBFAF6",
+  "#1E1E22",
+  "#5B5852",
+  "#F5AA00"
+ ],
+ "status": "wrapped"
+}

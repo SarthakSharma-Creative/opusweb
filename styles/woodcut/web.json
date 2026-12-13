@@ -1,0 +1,18 @@
+{
+ "slug": "woodcut",
+ "name": "Woodcut Print",
+ "name_cn": "木刻版画",
+ "category": "Print & Printmaking",
+ "good_for": [
+  "Folk tales",
+  "Craft brands",
+  "Book trailers"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "webgl2",
+  "canvas2d"
+ ],
+ "palette_seeds": [],
+ "status": "wrapped"
+}

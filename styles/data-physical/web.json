@@ -1,0 +1,24 @@
+{
+ "slug": "data-physical",
+ "name": "Data Physicalization",
+ "name_cn": "数据实物化",
+ "category": "Data & Maps",
+ "good_for": [
+  "Annual reports",
+  "Investor decks",
+  "Energy data"
+ ],
+ "render_path": "canvas",
+ "tech": [
+  "canvas2d"
+ ],
+ "palette_seeds": [
+  "#C4BEB4",
+  "#C8CCD1",
+  "#9FD3D6",
+  "#D2B07A",
+  "#1C1D20",
+  "#D4521C"
+ ],
+ "status": "wrapped"
+}

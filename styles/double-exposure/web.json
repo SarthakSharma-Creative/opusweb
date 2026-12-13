@@ -1,0 +1,20 @@
+{
+ "slug": "double-exposure",
+ "name": "Double Exposure",
+ "name_cn": "双重曝光",
+ "category": "Film & Tape",
+ "good_for": [
+  "Brand and city films",
+  "Documentary and series openings",
+  "Music video intros"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "webgl2",
+  "shader",
+  "three.js",
+  "css-blend"
+ ],
+ "palette_seeds": [],
+ "status": "wrapped"
+}

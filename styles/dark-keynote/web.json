@@ -1,0 +1,22 @@
+{
+ "slug": "dark-keynote",
+ "name": "Dark Tech Keynote",
+ "name_cn": "暗色科技发布",
+ "category": "Screens & Interfaces",
+ "good_for": [
+  "Product launches",
+  "SaaS",
+  "Keynotes"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "three.js",
+  "canvas2d"
+ ],
+ "palette_seeds": [
+  "#B7F34A",
+  "#8B7CFF",
+  "#FF7A1A"
+ ],
+ "status": "wrapped"
+}

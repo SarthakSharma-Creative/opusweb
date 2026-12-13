@@ -1,0 +1,27 @@
+{
+ "slug": "paper-lantern",
+ "name": "Paper-cut Lightbox",
+ "name_cn": "纸雕灯影",
+ "category": "Traditional Crafts",
+ "good_for": [
+  "Journeys and travel",
+  "Farewells and anniversaries",
+  "Places and their stories"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "shader",
+  "canvas2d"
+ ],
+ "palette_seeds": [
+  "#0A1330",
+  "#6A86C2",
+  "#3F5A92",
+  "#0E1532",
+  "#FFB862",
+  "#F0C890",
+  "#C07850",
+  "#6A3020"
+ ],
+ "status": "wrapped"
+}

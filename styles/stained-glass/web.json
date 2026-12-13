@@ -1,0 +1,19 @@
+{
+ "slug": "stained-glass",
+ "name": "Stained Glass",
+ "name_cn": "彩色玻璃窗",
+ "category": "Traditional Crafts",
+ "good_for": [
+  "Legends",
+  "Heritage",
+  "Holiday stories"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "webgl2",
+  "shader",
+  "css-blend"
+ ],
+ "palette_seeds": [],
+ "status": "wrapped"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "visual-investigation",
+ "name": "Visual Investigation",
+ "name_cn": "视觉调查",
+ "category": "Edit & Documentary",
+ "good_for": [
+  "Reconstructions",
+  "Fact-checks",
+  "Incident reports"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "three.js",
+  "canvas2d",
+  "3d"
+ ],
+ "palette_seeds": [
+  "#0B0C0E",
+  "#141619",
+  "#2E3238",
+  "#ECEAE4",
+  "#8B9097",
+  "#4A4F57",
+  "#FF4A2E",
+  "#E4E0D4"
+ ],
+ "status": "wrapped"
+}

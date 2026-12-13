@@ -1,0 +1,2297 @@
+[
+ {
+  "slug": "my-style",
+  "name": "My Style",
+  "name_cn": "我的风格",
+  "category": "Graphic & Type",
+  "good_for": [
+   "Use one",
+   "Use two",
+   "Use three"
+  ],
+  "render_path": "css-svg",
+  "tech": [
+   "css-blend",
+   "noise"
+  ],
+  "palette_seeds": [],
+  "status": "wrapped"
+ },
+ {
+  "slug": "archive-lighttable",
+  "name": "Archive Light Table",
+  "name_cn": "档案看片台",
+  "category": "Instruments & Evidence",
+  "good_for": [
+   "Brand history",
+   "Archive stories",
+   "Museums"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "shader",
+   "canvas2d",
+   "halftone",
+   "noise"
+  ],
+  "palette_seeds": [
+   "#F7F9FB",
+   "#15171A",
+   "#FF5A1F"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "art-deco",
+  "name": "Art Deco",
+  "name_cn": "装饰艺术",
+  "category": "Graphic & Type",
+  "good_for": [
+   "Luxury & hospitality",
+   "Galas",
+   "Invitations"
+  ],
+  "render_path": "canvas",
+  "tech": [
+   "canvas2d"
+  ],
+  "palette_seeds": [],
+  "status": "wrapped"
+ },
+ {
+  "slug": "ascii-crt",
+  "name": "CRT ASCII Terminal",
+  "name_cn": "CRT 字符终端",
+  "category": "Film & Tape",
+  "good_for": [
+   "Developer tools",
+   "Sci-fi",
+   "Tech brands"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "webgl2",
+   "noise"
+  ],
+  "palette_seeds": [],
+  "status": "wrapped"
+ },
+ {
+  "slug": "assembly-line-diagram",
+  "name": "Assembly-Line Diagram",
+  "name_cn": "流水线图解",
+  "category": "Line Diagrams",
+  "good_for": [
+   "How a process works",
+   "Biology and medicine",
+   "Supply chains and pipelines"
+  ],
+  "render_path": "css-svg",
+  "tech": [
+   "svg"
+  ],
+  "palette_seeds": [
+   "#F2ECE0",
+   "#1D2030",
+   "#24345A",
+   "#FBF7EE",
+   "#EE9F87",
+   "#E04A2F",
+   "#F3B23A",
+   "#2E8D87"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "backrooms",
+  "name": "Liminal Found Footage",
+  "name_cn": "后室录像带",
+  "category": "Film & Tape",
+  "good_for": [
+   "Horror",
+   "Mystery & ARG",
+   "Game teasers"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "shader",
+   "noise",
+   "3d"
+  ],
+  "palette_seeds": [
+   "#D5BD66",
+   "#4D3D26",
+   "#8C763C",
+   "#9FC7C0",
+   "#E6ECE6",
+   "#5E8F96",
+   "#B9C49A",
+   "#6F7F66"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "bauhaus-shapes",
+  "name": "Bauhaus Shapes",
+  "name_cn": "包豪斯几何",
+  "category": "Graphic & Type",
+  "good_for": [
+   "Finance and economics explainers",
+   "Mechanisms and principles",
+   "Titles and chapter cards"
+  ],
+  "render_path": "canvas",
+  "tech": [
+   "canvas2d",
+   "halftone"
+  ],
+  "palette_seeds": [
+   "#F8F7F3",
+   "#0E9F7A",
+   "#2138C8",
+   "#F4E04D",
+   "#D5DCEE",
+   "#161C3A",
+   "#F5E8E1",
+   "#E9476B"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "blueprint",
+  "name": "Blueprint",
+  "name_cn": "工程蓝图",
+  "category": "Line Diagrams",
+  "good_for": [
+   "Engineering",
+   "Hardware launches",
+   "Tech explainers"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "webgl2",
+   "shader"
+  ],
+  "palette_seeds": [
+   "#18336B",
+   "#2A58A6",
+   "#E7F0F9",
+   "#0D1116",
+   "#3A6DA8",
+   "#5B8CC4",
+   "#0F2350",
+   "#1D3F80"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "brick-toy",
+  "name": "Brick Toy",
+  "name_cn": "积木玩具",
+  "category": "3D & Miniature",
+  "good_for": [
+   "Toys & kids",
+   "Product builds",
+   "Space"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "three.js",
+   "particles"
+  ],
+  "palette_seeds": [
+   "#C91A09",
+   "#0055BF",
+   "#F2CD37",
+   "#237841",
+   "#F2F2EE",
+   "#1B2A34"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "briefing-board",
+  "name": "Engineering Briefing Board",
+  "name_cn": "工程简报板",
+  "category": "Instruments & Evidence",
+  "good_for": [
+   "Engineering",
+   "Option comparisons",
+   "Briefings"
+  ],
+  "render_path": "css-svg",
+  "tech": [],
+  "palette_seeds": [],
+  "status": "wrapped"
+ },
+ {
+  "slug": "caption-news",
+  "name": "Caption News",
+  "name_cn": "字幕新闻",
+  "category": "Edit & Documentary",
+  "good_for": [
+   "Social news",
+   "Report explainers",
+   "Data shorts"
+  ],
+  "render_path": "css-svg",
+  "tech": [],
+  "palette_seeds": [],
+  "status": "wrapped"
+ },
+ {
+  "slug": "cel-anime-80s",
+  "name": "80s Cel Anime",
+  "name_cn": "80 年代赛璐璐动画",
+  "category": "Cartoons",
+  "good_for": [
+   "Music videos",
+   "Game trailers",
+   "Nostalgia"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "webgl2",
+   "canvas2d",
+   "noise"
+  ],
+  "palette_seeds": [],
+  "status": "wrapped"
+ },
+ {
+  "slug": "chalkboard",
+  "name": "Chalkboard",
+  "name_cn": "黑板粉笔",
+  "category": "Sketch & Board",
+  "good_for": [
+   "Word origins",
+   "Myth-busting",
+   "Lessons"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "webgl2",
+   "three.js",
+   "canvas2d",
+   "svg"
+  ],
+  "palette_seeds": [],
+  "status": "wrapped"
+ },
+ {
+  "slug": "circuit-board",
+  "name": "Circuit Board",
+  "name_cn": "电路板",
+  "category": "Light & Lines",
+  "good_for": [
+   "Energy",
+   "Supply chains",
+   "Devices"
+  ],
+  "render_path": "canvas",
+  "tech": [
+   "canvas2d"
+  ],
+  "palette_seeds": [
+   "#05190F",
+   "#1C6A44",
+   "#4AA977",
+   "#D9B25B",
+   "#F2EEE1"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "city-symphony",
+  "name": "City Symphony",
+  "name_cn": "城市交响曲",
+  "category": "Edit & Documentary",
+  "good_for": [
+   "City films",
+   "Music montages",
+   "Openers"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "three.js",
+   "noise"
+  ],
+  "palette_seeds": [
+   "#EDE8DF",
+   "#B0AAA0",
+   "#D9772F",
+   "#000000"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "colored-pencil",
+  "name": "Colored-Pencil Science Illustration",
+  "name_cn": "彩铅科普插画",
+  "category": "Painting & Illustration",
+  "good_for": [
+   "Natural-science cutaways",
+   "Picture-book explainers",
+   "Hidden structures and processes"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "shader",
+   "three.js",
+   "canvas2d"
+  ],
+  "palette_seeds": [
+   "#F8F4EA",
+   "#8DAA45",
+   "#5E8A3A",
+   "#B3D4E6",
+   "#4D3018",
+   "#66402A",
+   "#BD763B",
+   "#B38C5C"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "comic-history",
+  "name": "Comic History Cartoon",
+  "name_cn": "搞笑历史卡通",
+  "category": "Cartoons",
+  "good_for": [
+   "Territorial changes in history",
+   "Light explainers on geopolitics",
+   "Market share and turf-war stories"
+  ],
+  "render_path": "canvas",
+  "tech": [
+   "canvas2d"
+  ],
+  "palette_seeds": [
+   "#F1E8D2",
+   "#2B2219",
+   "#6E93D6",
+   "#5D6672",
+   "#A6CCD3",
+   "#C8463A",
+   "#D9B158",
+   "#F5E9C4"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "countdown",
+  "name": "Live Countdown Split-screen",
+  "name_cn": "实时倒计时分屏",
+  "category": "Edit & Documentary",
+  "good_for": [
+   "Launches",
+   "Countdowns",
+   "Live events"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "three.js",
+   "canvas2d",
+   "3d"
+  ],
+  "palette_seeds": [
+   "#06080A",
+   "#0B0E11",
+   "#F2F5F7",
+   "#7C878D",
+   "#FF5B1F",
+   "#FF3B30",
+   "#0A0B0C"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "crayon-book",
+  "name": "Crayon Picture Book",
+  "name_cn": "蜡笔儿童绘本",
+  "category": "Painting & Illustration",
+  "good_for": [
+   "Picture books",
+   "Bedtime stories",
+   "Kids' learning"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "webgl2",
+   "shader",
+   "three.js",
+   "canvas2d",
+   "noise"
+  ],
+  "palette_seeds": [
+   "#F4EFE3"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "crayon-world",
+  "name": "Crayon World 3D",
+  "name_cn": "蜡笔立体世界",
+  "category": "3D & Miniature",
+  "good_for": [
+   "Short stories",
+   "Tributes",
+   "Journeys"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "webgl2",
+   "three.js",
+   "canvas2d",
+   "3d"
+  ],
+  "palette_seeds": [],
+  "status": "wrapped"
+ },
+ {
+  "slug": "dark-documentary",
+  "name": "Radar Sweep Documentary",
+  "name_cn": "雷达扫描纪录片",
+  "category": "Instruments & Evidence",
+  "good_for": [
+   "History of science and engineering",
+   "Archaeology, sites and reconstructions",
+   "Astronomy, deep space and survey"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "webgl2",
+   "three.js",
+   "canvas2d",
+   "noise"
+  ],
+  "palette_seeds": [
+   "#B3DBFF",
+   "#F2C48D",
+   "#FF8C78",
+   "#EEF2F6",
+   "#C4CED8",
+   "#96A2B0",
+   "#3B3F44"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "dark-keynote",
+  "name": "Dark Tech Keynote",
+  "name_cn": "暗色科技发布",
+  "category": "Screens & Interfaces",
+  "good_for": [
+   "Product launches",
+   "SaaS",
+   "Keynotes"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "three.js",
+   "canvas2d"
+  ],
+  "palette_seeds": [
+   "#B7F34A",
+   "#8B7CFF",
+   "#FF7A1A"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "data-physical",
+  "name": "Data Physicalization",
+  "name_cn": "数据实物化",
+  "category": "Data & Maps",
+  "good_for": [
+   "Annual reports",
+   "Investor decks",
+   "Energy data"
+  ],
+  "render_path": "canvas",
+  "tech": [
+   "canvas2d"
+  ],
+  "palette_seeds": [
+   "#C4BEB4",
+   "#C8CCD1",
+   "#9FD3D6",
+   "#D2B07A",
+   "#1C1D20",
+   "#D4521C"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "dataviz",
+  "name": "Data Storytelling",
+  "name_cn": "数据叙事",
+  "category": "Data & Maps",
+  "good_for": [
+   "Data journalism",
+   "Reports",
+   "Climate & science"
+  ],
+  "render_path": "canvas",
+  "tech": [
+   "canvas2d",
+   "noise"
+  ],
+  "palette_seeds": [],
+  "status": "wrapped"
+ },
+ {
+  "slug": "desktop-flythrough",
+  "name": "Tabletop App Flythrough",
+  "name_cn": "桌面卡片穿梭",
+  "category": "Screens & Interfaces",
+  "good_for": [
+   "App explainers",
+   "Workflows",
+   "Products"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "three.js",
+   "canvas2d",
+   "3d"
+  ],
+  "palette_seeds": [
+   "#E7E4F3",
+   "#CBC5E2",
+   "#FCFBFF",
+   "#1D1A2E",
+   "#807A96",
+   "#E2DFEE",
+   "#6B4CE6",
+   "#F39A5B"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "double-exposure",
+  "name": "Double Exposure",
+  "name_cn": "双重曝光",
+  "category": "Film & Tape",
+  "good_for": [
+   "Brand and city films",
+   "Documentary and series openings",
+   "Music video intros"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "webgl2",
+   "shader",
+   "three.js",
+   "css-blend"
+  ],
+  "palette_seeds": [],
+  "status": "wrapped"
+ },
+ {
+  "slug": "engraving",
+  "name": "Copperplate Engraving",
+  "name_cn": "铜版画",
+  "category": "Print & Printmaking",
+  "good_for": [
+   "Museum labels",
+   "Science explainers",
+   "Brand heritage"
+  ],
+  "render_path": "css-svg",
+  "tech": [
+   "svg"
+  ],
+  "palette_seeds": [
+   "#F1E8D2",
+   "#1C1510"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "firefly-pointillism",
+  "name": "Firefly Pointillism",
+  "name_cn": "萤火光点",
+  "category": "Light & Lines",
+  "good_for": [
+   "Picture-book stories",
+   "Many becoming one",
+   "Night and nature lyric"
+  ],
+  "render_path": "css-svg",
+  "tech": [
+   "css-blend",
+   "particles"
+  ],
+  "palette_seeds": [
+   "#050708",
+   "#060907",
+   "#B2A076",
+   "#F5ECC6",
+   "#A3B286",
+   "#EEF5D6",
+   "#A6B279",
+   "#F0F5C8"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "flat-space-explainer",
+  "name": "Scale Zoom Explainer",
+  "name_cn": "扁平尺度漫游",
+  "category": "Graphic & Type",
+  "good_for": [
+   "Science explainers",
+   "Scale and size",
+   "Classroom"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "three.js",
+   "svg"
+  ],
+  "palette_seeds": [
+   "#1D2052",
+   "#252A63",
+   "#30367C",
+   "#4D7CFE",
+   "#3A5FD9",
+   "#3FD8AE",
+   "#22B38C",
+   "#FF6B5E"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "flow-field",
+  "name": "Flow-field Wind Lines",
+  "name_cn": "流场风线",
+  "category": "Light & Lines",
+  "good_for": [
+   "Storms, monsoons and other weather",
+   "Ocean currents and river floods",
+   "Any flow measured against a threshold"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "webgl2",
+   "css-blend"
+  ],
+  "palette_seeds": [
+   "#ECE0C4",
+   "#E9D3A6",
+   "#262C38",
+   "#2C3A4A",
+   "#3E525C",
+   "#705C3A",
+   "#9E6828",
+   "#C46C26"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "game-show",
+  "name": "Rhythm Game Show",
+  "name_cn": "节奏综艺",
+  "category": "Games",
+  "good_for": [
+   "Tech timelines",
+   "Year in review",
+   "Variety shows"
+  ],
+  "render_path": "canvas",
+  "tech": [
+   "canvas2d",
+   "svg"
+  ],
+  "palette_seeds": [
+   "#FFB870",
+   "#FFA85A"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "gilded-illumination",
+  "name": "Gilded Illumination",
+  "name_cn": "金箔彩绘",
+  "category": "Traditional Crafts",
+  "good_for": [
+   "Fables and picture-book stories",
+   "Holiday and festival shorts",
+   "Brand and origin stories"
+  ],
+  "render_path": "css-svg",
+  "tech": [
+   "noise"
+  ],
+  "palette_seeds": [
+   "#22379A",
+   "#C8321F",
+   "#3F8F7A",
+   "#D97A8A",
+   "#2A1A10",
+   "#C99A3E",
+   "#EFE2C4"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "glass-product",
+  "name": "Glass Product Render",
+  "name_cn": "玻璃质感产品",
+  "category": "3D & Miniature",
+  "good_for": [
+   "Product launches",
+   "Consumer tech",
+   "Beauty"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "shader",
+   "three.js"
+  ],
+  "palette_seeds": [],
+  "status": "wrapped"
+ },
+ {
+  "slug": "halftone-dossier",
+  "name": "Halftone Dossier",
+  "name_cn": "网点档案",
+  "category": "Print & Printmaking",
+  "good_for": [
+   "Humour",
+   "Pet content",
+   "Social shorts"
+  ],
+  "render_path": "canvas",
+  "tech": [
+   "canvas2d",
+   "halftone",
+   "noise"
+  ],
+  "palette_seeds": [],
+  "status": "wrapped"
+ },
+ {
+  "slug": "hardcore-info",
+  "name": "Line-Art Cutaway",
+  "name_cn": "线稿剖面图解",
+  "category": "Line Diagrams",
+  "good_for": [
+   "Hardware explainers",
+   "Product engineering",
+   "Science education"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "shader",
+   "3d"
+  ],
+  "palette_seeds": [
+   "#F6F5F0",
+   "#141414",
+   "#5A5955",
+   "#FBFBF9",
+   "#EDEDEA",
+   "#DCDCD8",
+   "#BCBCB8",
+   "#4A4A49"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "hd-2d",
+  "name": "2.5D Pixel Art",
+  "name_cn": "2.5D 像素",
+  "category": "Games",
+  "good_for": [
+   "Game trailers",
+   "Fantasy",
+   "Story films"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "shader",
+   "canvas2d",
+   "particles"
+  ],
+  "palette_seeds": [],
+  "status": "wrapped"
+ },
+ {
+  "slug": "hologram-hud",
+  "name": "Sci-fi Hologram HUD",
+  "name_cn": "科幻全息界面",
+  "category": "Screens & Interfaces",
+  "good_for": [
+   "Spec walkthroughs",
+   "Launch videos",
+   "Trade shows"
+  ],
+  "render_path": "css-svg",
+  "tech": [],
+  "palette_seeds": [],
+  "status": "wrapped"
+ },
+ {
+  "slug": "impasto",
+  "name": "Impasto Oil Painting",
+  "name_cn": "油画厚涂",
+  "category": "Painting & Illustration",
+  "good_for": [
+   "Music videos",
+   "Art & culture",
+   "Emotional ads"
+  ],
+  "render_path": "canvas",
+  "tech": [
+   "canvas2d"
+  ],
+  "palette_seeds": [],
+  "status": "wrapped"
+ },
+ {
+  "slug": "ink-wash",
+  "name": "Chinese Ink Wash",
+  "name_cn": "中国水墨",
+  "category": "Traditional Crafts",
+  "good_for": [
+   "Wuxia",
+   "Cultural brands",
+   "Poetry"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "webgl2",
+   "noise"
+  ],
+  "palette_seeds": [
+   "#B02E22",
+   "#F2ECDE"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "instruction-manual",
+  "name": "Instruction Manual Art",
+  "name_cn": "说明书插画",
+  "category": "Line Diagrams",
+  "good_for": [
+   "Assembly and set-up guides",
+   "Safety instructions",
+   "Product onboarding"
+  ],
+  "render_path": "css-svg",
+  "tech": [],
+  "palette_seeds": [
+   "#F4F1EA",
+   "#1E1D1B",
+   "#FFFFFF",
+   "#ECE8DF",
+   "#DCD7CC",
+   "#F7D35A",
+   "#F2C230",
+   "#DEAA1F"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "ipad-sketch",
+  "name": "Tablet Sketch Explainer",
+  "name_cn": "平板速写讲解",
+  "category": "Sketch & Board",
+  "good_for": [
+   "Food & drink explainers",
+   "Craft and how-to",
+   "Lifestyle science"
+  ],
+  "render_path": "canvas",
+  "tech": [
+   "canvas2d",
+   "css-blend",
+   "noise",
+   "particles"
+  ],
+  "palette_seeds": [
+   "#F3EADB",
+   "#43362E",
+   "#A8998A",
+   "#DC6A4C",
+   "#F1C04F"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "iso-infographic",
+  "name": "Isometric Infographic",
+  "name_cn": "等距信息图",
+  "category": "Line Diagrams",
+  "good_for": [
+   "Process explainers",
+   "Supply chains",
+   "Annual reports"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "three.js",
+   "canvas2d"
+  ],
+  "palette_seeds": [
+   "#231A2C"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "isometric-picture-book",
+  "name": "Isometric People Scene",
+  "name_cn": "等距小人场景",
+  "category": "3D & Miniature",
+  "good_for": [
+   "Everyday rules",
+   "Queues",
+   "Comparisons"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "three.js",
+   "canvas2d"
+  ],
+  "palette_seeds": [
+   "#F1E8D8",
+   "#EAE2D3",
+   "#F2E5CE",
+   "#2A2E29",
+   "#D0573A",
+   "#3D6B59",
+   "#A7C2B2",
+   "#E2AE3A"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "kino-montage",
+  "name": "Constructivist Montage",
+  "name_cn": "构成主义蒙太奇",
+  "category": "Edit & Documentary",
+  "good_for": [
+   "Industry histories",
+   "Milestones",
+   "Collective effort"
+  ],
+  "render_path": "canvas",
+  "tech": [
+   "canvas2d",
+   "noise",
+   "3d"
+  ],
+  "palette_seeds": [
+   "#D52B1E",
+   "#141210",
+   "#EDE4D0"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "lidar-survey",
+  "name": "LiDAR Survey",
+  "name_cn": "点云测绘",
+  "category": "Instruments & Evidence",
+  "good_for": [
+   "Heritage",
+   "Environment",
+   "Site surveys"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "shader"
+  ],
+  "palette_seeds": [
+   "#05080A",
+   "#1F3F35",
+   "#5C9A7A",
+   "#E2F3DC",
+   "#C8B38C",
+   "#BDB5A6",
+   "#D4FFF0",
+   "#FFB347"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "living-screencast",
+  "name": "Mascot Screencast",
+  "name_cn": "像素小人录屏",
+  "category": "Screens & Interfaces",
+  "good_for": [
+   "Product tutorials",
+   "Feature launches",
+   "Onboarding"
+  ],
+  "render_path": "css-svg",
+  "tech": [],
+  "palette_seeds": [],
+  "status": "wrapped"
+ },
+ {
+  "slug": "lowpoly-island",
+  "name": "Low-poly Isometric Island",
+  "name_cn": "低多边形等距",
+  "category": "3D & Miniature",
+  "good_for": [
+   "Game trailers",
+   "World building",
+   "Calm content"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "shader",
+   "three.js",
+   "css-blend"
+  ],
+  "palette_seeds": [],
+  "status": "wrapped"
+ },
+ {
+  "slug": "manga-panels",
+  "name": "Manga Panels",
+  "name_cn": "黑白漫画分格",
+  "category": "Cartoons",
+  "good_for": [
+   "Music videos",
+   "Product launches",
+   "Anime openings"
+  ],
+  "render_path": "css-svg",
+  "tech": [
+   "noise"
+  ],
+  "palette_seeds": [
+   "#F3F0E8",
+   "#121212",
+   "#F03C1E"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "map-explainer",
+  "name": "3D Map Explainer",
+  "name_cn": "立体地图解说",
+  "category": "Data & Maps",
+  "good_for": [
+   "News and geopolitics",
+   "Energy, trade and shipping",
+   "Rivers, borders and terrain"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "shader",
+   "three.js",
+   "css-blend"
+  ],
+  "palette_seeds": [
+   "#0E2230",
+   "#1F5A5C",
+   "#E8D2A6",
+   "#FFA63D",
+   "#FFC36B",
+   "#D9E6EE",
+   "#F4E6CF",
+   "#F6EEE0"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "marker-paper",
+  "name": "Marker on Paper",
+  "name_cn": "马克笔白纸速写",
+  "category": "Sketch & Board",
+  "good_for": [
+   "Worked problems",
+   "Science explainers",
+   "Lessons"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "three.js",
+   "canvas2d",
+   "noise"
+  ],
+  "palette_seeds": [
+   "#FAF9F5",
+   "#1B1C20",
+   "#E23B2E",
+   "#2456D6",
+   "#463F33"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "memphis-diorama",
+  "name": "Memphis Diorama",
+  "name_cn": "孟菲斯微缩景观",
+  "category": "3D & Miniature",
+  "good_for": [
+   "Web heroes",
+   "Ambient loops",
+   "Seasons"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "shader",
+   "three.js",
+   "canvas2d",
+   "halftone",
+   "particles"
+  ],
+  "palette_seeds": [
+   "#FFFCF6",
+   "#25214A",
+   "#FFD36E",
+   "#FF9E7A",
+   "#FFD234",
+   "#FF7EB3",
+   "#5CC8FF",
+   "#5EDFB0"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "microgame",
+  "name": "Microgame Frenzy",
+  "name_cn": "微游戏快闪",
+  "category": "Games",
+  "good_for": [
+   "Game trailers",
+   "Onboarding",
+   "Social shorts"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "webgl2",
+   "shader",
+   "halftone"
+  ],
+  "palette_seeds": [
+   "#2A0F5C",
+   "#FF2E88",
+   "#FFC928",
+   "#1FD1D1"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "microscope",
+  "name": "Under the Microscope",
+  "name_cn": "显微镜下",
+  "category": "Instruments & Evidence",
+  "good_for": [
+   "Biomedicine",
+   "Materials science",
+   "Skincare science"
+  ],
+  "render_path": "css-svg",
+  "tech": [
+   "css-blend"
+  ],
+  "palette_seeds": [
+   "#F4F1EC",
+   "#0B0D0F",
+   "#2A3036",
+   "#181B1F"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "midcentury-toon",
+  "name": "Mid-century Cartoon",
+  "name_cn": "50s 扁平卡通",
+  "category": "Cartoons",
+  "good_for": [
+   "Set-up guides",
+   "Help centres",
+   "How-to"
+  ],
+  "render_path": "css-svg",
+  "tech": [],
+  "palette_seeds": [],
+  "status": "wrapped"
+ },
+ {
+  "slug": "neon-tubes",
+  "name": "Neon Tubes",
+  "name_cn": "霓虹灯管",
+  "category": "Light & Lines",
+  "good_for": [
+   "Shop openings and mascot stories",
+   "Nightlife and city-pop music videos",
+   "City and festival night idents"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "shader",
+   "canvas2d"
+  ],
+  "palette_seeds": [
+   "#1FF2D9",
+   "#FF3D9E",
+   "#FF2A08",
+   "#3D75FF",
+   "#0A1626",
+   "#2A0B0D",
+   "#1A0A24"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "news-package",
+  "name": "Broadcast News Package",
+  "name_cn": "电视新闻包装",
+  "category": "Edit & Documentary",
+  "good_for": [
+   "News round-ups",
+   "Bulletins",
+   "Market updates"
+  ],
+  "render_path": "css-svg",
+  "tech": [],
+  "palette_seeds": [],
+  "status": "wrapped"
+ },
+ {
+  "slug": "newsreel",
+  "name": "1920s Newsreel",
+  "name_cn": "1920s 新闻影片",
+  "category": "Edit & Documentary",
+  "good_for": [
+   "History stories",
+   "Fads & eras",
+   "Anniversaries"
+  ],
+  "render_path": "css-svg",
+  "tech": [
+   "noise",
+   "3d"
+  ],
+  "palette_seeds": [
+   "#F3EEE4",
+   "#D6CFC0",
+   "#D9D4CA",
+   "#9E978A",
+   "#EFEBE2",
+   "#EFE7D6",
+   "#17140F"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "one-bit-dither",
+  "name": "1-bit Dither",
+  "name_cn": "1-bit 点阵",
+  "category": "Screens & Interfaces",
+  "good_for": [
+   "History told through a chain of media",
+   "Printing, scanning and signals",
+   "Night scenes and space"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "shader",
+   "three.js",
+   "canvas2d",
+   "css-blend",
+   "halftone"
+  ],
+  "palette_seeds": [
+   "#16161A",
+   "#E9E6D6"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "one-line",
+  "name": "One-line Drawing",
+  "name_cn": "一笔画",
+  "category": "Sketch & Board",
+  "good_for": [
+   "Brand stories",
+   "Life milestones",
+   "Minimal ads"
+  ],
+  "render_path": "css-svg",
+  "tech": [
+   "svg",
+   "css-blend",
+   "noise"
+  ],
+  "palette_seeds": [
+   "#1D1A17",
+   "#F4EFE4"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "oscilloscope-math",
+  "name": "Oscilloscope Math",
+  "name_cn": "示波器数学",
+  "category": "Light & Lines",
+  "good_for": [
+   "Maths and physics lessons",
+   "Signals and electronics",
+   "Science explainers"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "three.js",
+   "svg",
+   "noise"
+  ],
+  "palette_seeds": [
+   "#010402",
+   "#0B2412",
+   "#4DFF88",
+   "#8DFFB0",
+   "#E6FFEC",
+   "#FFB547"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "paper-lantern",
+  "name": "Paper-cut Lightbox",
+  "name_cn": "纸雕灯影",
+  "category": "Traditional Crafts",
+  "good_for": [
+   "Journeys and travel",
+   "Farewells and anniversaries",
+   "Places and their stories"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "shader",
+   "canvas2d"
+  ],
+  "palette_seeds": [
+   "#0A1330",
+   "#6A86C2",
+   "#3F5A92",
+   "#0E1532",
+   "#FFB862",
+   "#F0C890",
+   "#C07850",
+   "#6A3020"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "paper-popup",
+  "name": "Paper Pop-up Book",
+  "name_cn": "纸片立体书",
+  "category": "3D & Miniature",
+  "good_for": [
+   "Children's books",
+   "Game trailers",
+   "Story films"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "three.js",
+   "canvas2d",
+   "noise",
+   "particles",
+   "3d"
+  ],
+  "palette_seeds": [],
+  "status": "wrapped"
+ },
+ {
+  "slug": "papercut-red",
+  "name": "Red Paper-cut",
+  "name_cn": "红色窗花剪纸",
+  "category": "Traditional Crafts",
+  "good_for": [
+   "Lunar New Year",
+   "Festive greetings",
+   "Folk tales"
+  ],
+  "render_path": "css-svg",
+  "tech": [],
+  "palette_seeds": [
+   "#D2201F",
+   "#C8102E",
+   "#D7261E"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "pen-plotter",
+  "name": "Pen Plotter",
+  "name_cn": "笔式绘图仪",
+  "category": "Line Diagrams",
+  "good_for": [
+   "Maps and terrain",
+   "Measurements and records",
+   "Generative and data drawings"
+  ],
+  "render_path": "canvas",
+  "tech": [
+   "canvas2d",
+   "svg",
+   "css-blend"
+  ],
+  "palette_seeds": [
+   "#F1ECDF",
+   "#16161C",
+   "#763C1A",
+   "#686662",
+   "#CC221A"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "pictogram-motion",
+  "name": "Pictogram Motion",
+  "name_cn": "象形运动图形",
+  "category": "Graphic & Type",
+  "good_for": [
+   "Public services and city stories",
+   "Brand and event identity films",
+   "Explainers told through signs and objects"
+  ],
+  "render_path": "canvas",
+  "tech": [
+   "canvas2d"
+  ],
+  "palette_seeds": [],
+  "status": "wrapped"
+ },
+ {
+  "slug": "pip-simulation",
+  "name": "Blob Simulation",
+  "name_cn": "小人模拟实验",
+  "category": "Data & Maps",
+  "good_for": [
+   "Evolution and natural selection",
+   "Game theory and agent-based models",
+   "Epidemics, queues and markets"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "shader",
+   "three.js",
+   "canvas2d",
+   "css-blend",
+   "noise"
+  ],
+  "palette_seeds": [
+   "#4A6FE3",
+   "#8B67D6",
+   "#E0607E",
+   "#F2604A",
+   "#F6BE45",
+   "#4FBF8F",
+   "#262A3B",
+   "#ECE6DA"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "pixel-rpg",
+  "name": "16-bit Pixel RPG",
+  "name_cn": "16-bit 像素 RPG",
+  "category": "Games",
+  "good_for": [
+   "Game trailers",
+   "Recaps",
+   "Nostalgia"
+  ],
+  "render_path": "css-svg",
+  "tech": [
+   "3d"
+  ],
+  "palette_seeds": [],
+  "status": "wrapped"
+ },
+ {
+  "slug": "pop-art",
+  "name": "Pop Art",
+  "name_cn": "波普艺术",
+  "category": "Print & Printmaking",
+  "good_for": [
+   "Everyday-object explainers",
+   "Brand and product posters",
+   "Small data stories"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "webgl2",
+   "shader",
+   "three.js",
+   "canvas2d"
+  ],
+  "palette_seeds": [
+   "#E4232B",
+   "#FFD21F",
+   "#1E62B0",
+   "#141414",
+   "#F8F2E2"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "precise-mechanism",
+  "name": "Color-Coded Mechanism",
+  "name_cn": "分色机械图解",
+  "category": "Line Diagrams",
+  "good_for": [
+   "How machines work",
+   "Product and engineering explainers",
+   "Science teaching"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "shader",
+   "three.js",
+   "svg",
+   "3d"
+  ],
+  "palette_seeds": [
+   "#F3F0EA",
+   "#DDD8CF",
+   "#25282D",
+   "#E6B94F",
+   "#79B09F",
+   "#8A97D4",
+   "#E8472A"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "printed-long-take",
+  "name": "Scratchboard Long Take",
+  "name_cn": "刮版画长镜头",
+  "category": "Print & Printmaking",
+  "good_for": [
+   "Journeys",
+   "Wildlife",
+   "Landscapes"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "shader",
+   "three.js",
+   "canvas2d"
+  ],
+  "palette_seeds": [
+   "#16171B",
+   "#EDE5CD",
+   "#C4332B",
+   "#DFA443"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "risograph",
+  "name": "Risograph Print",
+  "name_cn": "孔版印刷",
+  "category": "Print & Printmaking",
+  "good_for": [
+   "Indie brands",
+   "Zines",
+   "Lifestyle"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "webgl2",
+   "shader",
+   "three.js",
+   "canvas2d",
+   "halftone",
+   "noise"
+  ],
+  "palette_seeds": [
+   "#F4EEE2",
+   "#0078BF",
+   "#FFE800",
+   "#FF48B0",
+   "#00838A",
+   "#FF7477",
+   "#3D5588",
+   "#FF665E"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "rubber-hose",
+  "name": "1930s Rubber Hose Cartoon",
+  "name_cn": "1930s 橡皮管卡通",
+  "category": "Cartoons",
+  "good_for": [
+   "Food & drink",
+   "Retro ads",
+   "Kids"
+  ],
+  "render_path": "canvas",
+  "tech": [
+   "canvas2d",
+   "3d"
+  ],
+  "palette_seeds": [],
+  "status": "wrapped"
+ },
+ {
+  "slug": "satellite-briefing",
+  "name": "Satellite Briefing",
+  "name_cn": "卫星简报",
+  "category": "Instruments & Evidence",
+  "good_for": [
+   "Climate",
+   "News explainers",
+   "Geography"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "webgl2",
+   "shader",
+   "halftone"
+  ],
+  "palette_seeds": [
+   "#070B0E",
+   "#A1A7A9",
+   "#F2F5F6",
+   "#FFBE55"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "scifi-toon",
+  "name": "Sci-Fi Sitcom Toon",
+  "name_cn": "科幻情景喜剧卡通",
+  "category": "Cartoons",
+  "good_for": [
+   "Comedy",
+   "Tech brands",
+   "Social shorts"
+  ],
+  "render_path": "css-svg",
+  "tech": [
+   "noise"
+  ],
+  "palette_seeds": [],
+  "status": "wrapped"
+ },
+ {
+  "slug": "scratch-film",
+  "name": "Scratch Film",
+  "name_cn": "胶片直刻",
+  "category": "Film & Tape",
+  "good_for": [
+   "Things that happen in the dark",
+   "One mark to a whole system",
+   "Small adventures told in light and shadow"
+  ],
+  "render_path": "canvas",
+  "tech": [
+   "canvas2d"
+  ],
+  "palette_seeds": [
+   "#050403",
+   "#FFF4DC",
+   "#1FB39A",
+   "#2F86FF",
+   "#FF3220",
+   "#FFC81C",
+   "#46D65A"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "security-xray",
+  "name": "Security X-ray",
+  "name_cn": "安检 X 光",
+  "category": "Instruments & Evidence",
+  "good_for": [
+   "Airport and customs screening",
+   "Parcel and cargo inspection",
+   "Product internals"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "shader",
+   "three.js",
+   "css-blend"
+  ],
+  "palette_seeds": [
+   "#080F1A"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "shadow-puppet",
+  "name": "Shadow Puppetry",
+  "name_cn": "皮影戏",
+  "category": "Traditional Crafts",
+  "good_for": [
+   "Myths & folklore",
+   "Heritage",
+   "Festivals"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "webgl2",
+   "three.js",
+   "canvas2d",
+   "noise",
+   "particles"
+  ],
+  "palette_seeds": [],
+  "status": "wrapped"
+ },
+ {
+  "slug": "silent-film",
+  "name": "1920s Silent Film",
+  "name_cn": "1920s 默片",
+  "category": "Film & Tape",
+  "good_for": [
+   "Comedy",
+   "Retro brands",
+   "Silent storytelling"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "webgl2",
+   "canvas2d",
+   "3d"
+  ],
+  "palette_seeds": [],
+  "status": "wrapped"
+ },
+ {
+  "slug": "silhouette-rhythm",
+  "name": "Silhouette Rhythm",
+  "name_cn": "剪影律动",
+  "category": "Graphic & Type",
+  "good_for": [
+   "Music videos",
+   "Sports and team films",
+   "Nature and festival openers"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "shader",
+   "three.js",
+   "canvas2d",
+   "css-blend",
+   "noise"
+  ],
+  "palette_seeds": [
+   "#090307",
+   "#FFF6DC",
+   "#FFB347",
+   "#FC4D2B",
+   "#E0245C",
+   "#380A52",
+   "#1A083D"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "silkscreen-poster",
+  "name": "Silkscreen Travel Poster",
+  "name_cn": "丝印旅行海报",
+  "category": "Print & Printmaking",
+  "good_for": [
+   "Destination guides",
+   "Tourism",
+   "Event posters"
+  ],
+  "render_path": "css-svg",
+  "tech": [],
+  "palette_seeds": [
+   "#F6CD98",
+   "#EE9A73",
+   "#9A7FA8",
+   "#3E7079",
+   "#1E3B3F",
+   "#FBE6B4",
+   "#E8F0F2",
+   "#7FB3C8"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "sketchnote",
+  "name": "Sketchnote",
+  "name_cn": "视觉笔记",
+  "category": "Sketch & Board",
+  "good_for": [
+   "Lecture notes",
+   "Science explainers",
+   "One-page summaries"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "three.js",
+   "canvas2d"
+  ],
+  "palette_seeds": [
+   "#FBFAF6",
+   "#1E1E22",
+   "#5B5852",
+   "#F5AA00"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "spreadsheet",
+  "name": "Spreadsheet Film",
+  "name_cn": "表格动画",
+  "category": "Screens & Interfaces",
+  "good_for": [
+   "Data literacy",
+   "Finance & costs",
+   "Analytics explainers"
+  ],
+  "render_path": "canvas",
+  "tech": [
+   "canvas2d",
+   "noise"
+  ],
+  "palette_seeds": [
+   "#B8F25A",
+   "#E8382D",
+   "#2A2F6C",
+   "#FFB21F",
+   "#17120A",
+   "#DCDBD5",
+   "#F1F0EB",
+   "#DAD9D3"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "spy-titles",
+  "name": "60s Spy Title Sequence",
+  "name_cn": "60s 间谍片头",
+  "category": "Graphic & Type",
+  "good_for": [
+   "Title sequences",
+   "Event openers",
+   "Trailers"
+  ],
+  "render_path": "css-svg",
+  "tech": [
+   "noise"
+  ],
+  "palette_seeds": [
+   "#1B1714",
+   "#EFE4C9",
+   "#D23A22",
+   "#E2A52A",
+   "#161A22",
+   "#ECE6D6",
+   "#1F8A8A",
+   "#F07A28"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "stained-glass",
+  "name": "Stained Glass",
+  "name_cn": "彩色玻璃窗",
+  "category": "Traditional Crafts",
+  "good_for": [
+   "Legends",
+   "Heritage",
+   "Holiday stories"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "webgl2",
+   "shader",
+   "css-blend"
+  ],
+  "palette_seeds": [],
+  "status": "wrapped"
+ },
+ {
+  "slug": "stick-explainer",
+  "name": "Stick-figure Explainer",
+  "name_cn": "火柴人讲解",
+  "category": "Sketch & Board",
+  "good_for": [
+   "Science explainers",
+   "Networks & social ideas",
+   "Data comparisons"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "three.js",
+   "canvas2d"
+  ],
+  "palette_seeds": [
+   "#F3F0EA",
+   "#24242C",
+   "#9C978C",
+   "#E2DDD2",
+   "#EB4A2A",
+   "#E9E4DA"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "swiss-motion",
+  "name": "Swiss Motion Graphics",
+  "name_cn": "瑞士动态排版",
+  "category": "Graphic & Type",
+  "good_for": [
+   "Brand identity",
+   "Events",
+   "Design education"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "three.js",
+   "particles"
+  ],
+  "palette_seeds": [
+   "#EAE9E5",
+   "#FFFFFF",
+   "#111111",
+   "#E30613",
+   "#F2F0EA",
+   "#141414",
+   "#FF5A00",
+   "#E9ECEF"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "teardown",
+  "name": "Exploded Teardown",
+  "name_cn": "产品拆解",
+  "category": "Line Diagrams",
+  "good_for": [
+   "Hardware launches",
+   "Product pages",
+   "Spec explainers"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "three.js",
+   "3d"
+  ],
+  "palette_seeds": [
+   "#34363A",
+   "#0D0E10",
+   "#F1EFE9",
+   "#FF6B3D"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "telestrator",
+  "name": "Sports Telestrator",
+  "name_cn": "体育战术板",
+  "category": "Edit & Documentary",
+  "good_for": [
+   "Sports analysis",
+   "Match recaps",
+   "Coaching"
+  ],
+  "render_path": "css-svg",
+  "tech": [],
+  "palette_seeds": [
+   "#0C1411"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "text-flash-cuts",
+  "name": "Text Flash Cuts",
+  "name_cn": "文字闪切",
+  "category": "Graphic & Type",
+  "good_for": [
+   "Suspense & drama trailers",
+   "Title sequences",
+   "Manifesto films"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "three.js",
+   "canvas2d"
+  ],
+  "palette_seeds": [
+   "#D4162B",
+   "#0A0A0C",
+   "#F2EFE8",
+   "#8D8A84",
+   "#D8D4CC",
+   "#26262A",
+   "#1B1B1F"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "thermal-camera",
+  "name": "Thermal Camera",
+  "name_cn": "热成像",
+  "category": "Instruments & Evidence",
+  "good_for": [
+   "Building and energy inspection",
+   "Wildlife at night",
+   "Machines and electrics"
+  ],
+  "render_path": "css-svg",
+  "tech": [
+   "css-blend",
+   "noise"
+  ],
+  "palette_seeds": [
+   "#000008",
+   "#120554",
+   "#4D0894",
+   "#991294",
+   "#DB3352",
+   "#FA7812",
+   "#FFBF21",
+   "#FFFADB"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "tilt-shift",
+  "name": "Tilt-Shift Miniature",
+  "name_cn": "移轴微缩",
+  "category": "3D & Miniature",
+  "good_for": [
+   "City promos",
+   "Real estate",
+   "Transport"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "shader"
+  ],
+  "palette_seeds": [],
+  "status": "wrapped"
+ },
+ {
+  "slug": "transit-map",
+  "name": "Transit Map",
+  "name_cn": "地铁线路图",
+  "category": "Data & Maps",
+  "good_for": [
+   "Transport",
+   "Growth over time",
+   "Networks"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "webgl2",
+   "three.js",
+   "canvas2d"
+  ],
+  "palette_seeds": [
+   "#F2EEE5",
+   "#1B1C1E",
+   "#4A4740",
+   "#BCD6EA",
+   "#8FB5D6",
+   "#5F88AD",
+   "#E3002B",
+   "#24346E"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "ukiyoe",
+  "name": "Ukiyo-e",
+  "name_cn": "浮世绘",
+  "category": "Traditional Crafts",
+  "good_for": [
+   "Travel",
+   "Japanese culture",
+   "Poetry"
+  ],
+  "render_path": "canvas",
+  "tech": [
+   "canvas2d",
+   "noise"
+  ],
+  "palette_seeds": [],
+  "status": "wrapped"
+ },
+ {
+  "slug": "urban-sketch",
+  "name": "Urban Sketch · Pen & Wash",
+  "name_cn": "钢笔淡彩",
+  "category": "Painting & Illustration",
+  "good_for": [
+   "City & travel",
+   "Architecture",
+   "Lifestyle brands"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "webgl2",
+   "shader",
+   "3d"
+  ],
+  "palette_seeds": [
+   "#C3C96F",
+   "#7FA04A",
+   "#9FBCD6",
+   "#D8C6A0",
+   "#7FA6B8",
+   "#C9573F",
+   "#C8A86B",
+   "#BCD0DC"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "vintage-collage",
+  "name": "Vintage Engraving Collage",
+  "name_cn": "复古版画拼贴",
+  "category": "Print & Printmaking",
+  "good_for": [
+   "The history of an object",
+   "Magazine-style explainers on ideas and society",
+   "Archive and collecting stories"
+  ],
+  "render_path": "canvas",
+  "tech": [
+   "canvas2d",
+   "halftone",
+   "noise"
+  ],
+  "palette_seeds": [
+   "#ECDFC2",
+   "#F6EEDB",
+   "#221C17",
+   "#C65F3A",
+   "#2F7F7A",
+   "#E1AB3B",
+   "#C8463F",
+   "#2F5D8C"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "visual-investigation",
+  "name": "Visual Investigation",
+  "name_cn": "视觉调查",
+  "category": "Edit & Documentary",
+  "good_for": [
+   "Reconstructions",
+   "Fact-checks",
+   "Incident reports"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "three.js",
+   "canvas2d",
+   "3d"
+  ],
+  "palette_seeds": [
+   "#0B0C0E",
+   "#141619",
+   "#2E3238",
+   "#ECEAE4",
+   "#8B9097",
+   "#4A4F57",
+   "#FF4A2E",
+   "#E4E0D4"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "watercolor",
+  "name": "Watercolor Brush",
+  "name_cn": "水彩笔刷",
+  "category": "Painting & Illustration",
+  "good_for": [
+   "Nature documentary",
+   "Travel",
+   "Science explainers"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "three.js",
+   "noise"
+  ],
+  "palette_seeds": [
+   "#F3E2C8",
+   "#9FB4C4",
+   "#5F7486",
+   "#C8442A",
+   "#E8E0C0",
+   "#8EA860",
+   "#4E6E3C",
+   "#D9632E"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "white-model",
+  "name": "Projection-Mapped Model",
+  "name_cn": "白模投影",
+  "category": "Data & Maps",
+  "good_for": [
+   "Urban planning",
+   "Exhibitions",
+   "City data"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "shader",
+   "3d"
+  ],
+  "palette_seeds": [
+   "#F3F3F1"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "whiteboard",
+  "name": "Whiteboard Explainer",
+  "name_cn": "白板讲解",
+  "category": "Sketch & Board",
+  "good_for": [
+   "Explainers",
+   "Online courses",
+   "Science"
+  ],
+  "render_path": "css-svg",
+  "tech": [],
+  "palette_seeds": [
+   "#23262C",
+   "#2A5CB3",
+   "#D97757",
+   "#2E8B57",
+   "#C8363A",
+   "#1F2A44",
+   "#1F8A8A",
+   "#7A4FB3"
+  ],
+  "status": "wrapped"
+ },
+ {
+  "slug": "woodcut",
+  "name": "Woodcut Print",
+  "name_cn": "木刻版画",
+  "category": "Print & Printmaking",
+  "good_for": [
+   "Folk tales",
+   "Craft brands",
+   "Book trailers"
+  ],
+  "render_path": "webgl",
+  "tech": [
+   "webgl2",
+   "canvas2d"
+  ],
+  "palette_seeds": [],
+  "status": "wrapped"
+ }
+]

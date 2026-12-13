@@ -1,0 +1,26 @@
+{
+ "slug": "text-flash-cuts",
+ "name": "Text Flash Cuts",
+ "name_cn": "文字闪切",
+ "category": "Graphic & Type",
+ "good_for": [
+  "Suspense & drama trailers",
+  "Title sequences",
+  "Manifesto films"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "three.js",
+  "canvas2d"
+ ],
+ "palette_seeds": [
+  "#D4162B",
+  "#0A0A0C",
+  "#F2EFE8",
+  "#8D8A84",
+  "#D8D4CC",
+  "#26262A",
+  "#1B1B1F"
+ ],
+ "status": "wrapped"
+}

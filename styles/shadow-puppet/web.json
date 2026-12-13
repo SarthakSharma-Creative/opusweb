@@ -1,0 +1,21 @@
+{
+ "slug": "shadow-puppet",
+ "name": "Shadow Puppetry",
+ "name_cn": "皮影戏",
+ "category": "Traditional Crafts",
+ "good_for": [
+  "Myths & folklore",
+  "Heritage",
+  "Festivals"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "webgl2",
+  "three.js",
+  "canvas2d",
+  "noise",
+  "particles"
+ ],
+ "palette_seeds": [],
+ "status": "wrapped"
+}

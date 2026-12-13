@@ -1,0 +1,24 @@
+{
+ "slug": "instruction-manual",
+ "name": "Instruction Manual Art",
+ "name_cn": "说明书插画",
+ "category": "Line Diagrams",
+ "good_for": [
+  "Assembly and set-up guides",
+  "Safety instructions",
+  "Product onboarding"
+ ],
+ "render_path": "css-svg",
+ "tech": [],
+ "palette_seeds": [
+  "#F4F1EA",
+  "#1E1D1B",
+  "#FFFFFF",
+  "#ECE8DF",
+  "#DCD7CC",
+  "#F7D35A",
+  "#F2C230",
+  "#DEAA1F"
+ ],
+ "status": "wrapped"
+}

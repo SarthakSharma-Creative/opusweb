@@ -1,0 +1,25 @@
+{
+ "slug": "marker-paper",
+ "name": "Marker on Paper",
+ "name_cn": "马克笔白纸速写",
+ "category": "Sketch & Board",
+ "good_for": [
+  "Worked problems",
+  "Science explainers",
+  "Lessons"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "three.js",
+  "canvas2d",
+  "noise"
+ ],
+ "palette_seeds": [
+  "#FAF9F5",
+  "#1B1C20",
+  "#E23B2E",
+  "#2456D6",
+  "#463F33"
+ ],
+ "status": "wrapped"
+}

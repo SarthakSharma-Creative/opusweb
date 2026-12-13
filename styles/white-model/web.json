@@ -1,0 +1,20 @@
+{
+ "slug": "white-model",
+ "name": "Projection-Mapped Model",
+ "name_cn": "白模投影",
+ "category": "Data & Maps",
+ "good_for": [
+  "Urban planning",
+  "Exhibitions",
+  "City data"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "shader",
+  "3d"
+ ],
+ "palette_seeds": [
+  "#F3F3F1"
+ ],
+ "status": "wrapped"
+}

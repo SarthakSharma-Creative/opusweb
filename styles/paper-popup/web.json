@@ -1,0 +1,21 @@
+{
+ "slug": "paper-popup",
+ "name": "Paper Pop-up Book",
+ "name_cn": "纸片立体书",
+ "category": "3D & Miniature",
+ "good_for": [
+  "Children's books",
+  "Game trailers",
+  "Story films"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "three.js",
+  "canvas2d",
+  "noise",
+  "particles",
+  "3d"
+ ],
+ "palette_seeds": [],
+ "status": "wrapped"
+}

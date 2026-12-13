@@ -1,0 +1,28 @@
+{
+ "slug": "vintage-collage",
+ "name": "Vintage Engraving Collage",
+ "name_cn": "复古版画拼贴",
+ "category": "Print & Printmaking",
+ "good_for": [
+  "The history of an object",
+  "Magazine-style explainers on ideas and society",
+  "Archive and collecting stories"
+ ],
+ "render_path": "canvas",
+ "tech": [
+  "canvas2d",
+  "halftone",
+  "noise"
+ ],
+ "palette_seeds": [
+  "#ECDFC2",
+  "#F6EEDB",
+  "#221C17",
+  "#C65F3A",
+  "#2F7F7A",
+  "#E1AB3B",
+  "#C8463F",
+  "#2F5D8C"
+ ],
+ "status": "wrapped"
+}

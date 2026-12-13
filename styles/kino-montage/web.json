@@ -1,0 +1,23 @@
+{
+ "slug": "kino-montage",
+ "name": "Constructivist Montage",
+ "name_cn": "构成主义蒙太奇",
+ "category": "Edit & Documentary",
+ "good_for": [
+  "Industry histories",
+  "Milestones",
+  "Collective effort"
+ ],
+ "render_path": "canvas",
+ "tech": [
+  "canvas2d",
+  "noise",
+  "3d"
+ ],
+ "palette_seeds": [
+  "#D52B1E",
+  "#141210",
+  "#EDE4D0"
+ ],
+ "status": "wrapped"
+}

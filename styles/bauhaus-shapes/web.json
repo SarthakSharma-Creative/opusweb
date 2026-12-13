@@ -1,0 +1,27 @@
+{
+ "slug": "bauhaus-shapes",
+ "name": "Bauhaus Shapes",
+ "name_cn": "包豪斯几何",
+ "category": "Graphic & Type",
+ "good_for": [
+  "Finance and economics explainers",
+  "Mechanisms and principles",
+  "Titles and chapter cards"
+ ],
+ "render_path": "canvas",
+ "tech": [
+  "canvas2d",
+  "halftone"
+ ],
+ "palette_seeds": [
+  "#F8F7F3",
+  "#0E9F7A",
+  "#2138C8",
+  "#F4E04D",
+  "#D5DCEE",
+  "#161C3A",
+  "#F5E8E1",
+  "#E9476B"
+ ],
+ "status": "wrapped"
+}

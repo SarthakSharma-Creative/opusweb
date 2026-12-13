@@ -1,0 +1,30 @@
+{
+ "slug": "memphis-diorama",
+ "name": "Memphis Diorama",
+ "name_cn": "孟菲斯微缩景观",
+ "category": "3D & Miniature",
+ "good_for": [
+  "Web heroes",
+  "Ambient loops",
+  "Seasons"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "shader",
+  "three.js",
+  "canvas2d",
+  "halftone",
+  "particles"
+ ],
+ "palette_seeds": [
+  "#FFFCF6",
+  "#25214A",
+  "#FFD36E",
+  "#FF9E7A",
+  "#FFD234",
+  "#FF7EB3",
+  "#5CC8FF",
+  "#5EDFB0"
+ ],
+ "status": "wrapped"
+}

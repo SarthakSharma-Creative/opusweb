@@ -1,0 +1,25 @@
+{
+ "slug": "stick-explainer",
+ "name": "Stick-figure Explainer",
+ "name_cn": "火柴人讲解",
+ "category": "Sketch & Board",
+ "good_for": [
+  "Science explainers",
+  "Networks & social ideas",
+  "Data comparisons"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "three.js",
+  "canvas2d"
+ ],
+ "palette_seeds": [
+  "#F3F0EA",
+  "#24242C",
+  "#9C978C",
+  "#E2DDD2",
+  "#EB4A2A",
+  "#E9E4DA"
+ ],
+ "status": "wrapped"
+}

@@ -1,0 +1,19 @@
+{
+ "slug": "halftone-dossier",
+ "name": "Halftone Dossier",
+ "name_cn": "网点档案",
+ "category": "Print & Printmaking",
+ "good_for": [
+  "Humour",
+  "Pet content",
+  "Social shorts"
+ ],
+ "render_path": "canvas",
+ "tech": [
+  "canvas2d",
+  "halftone",
+  "noise"
+ ],
+ "palette_seeds": [],
+ "status": "wrapped"
+}

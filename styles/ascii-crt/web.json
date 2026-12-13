@@ -1,0 +1,18 @@
+{
+ "slug": "ascii-crt",
+ "name": "CRT ASCII Terminal",
+ "name_cn": "CRT 字符终端",
+ "category": "Film & Tape",
+ "good_for": [
+  "Developer tools",
+  "Sci-fi",
+  "Tech brands"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "webgl2",
+  "noise"
+ ],
+ "palette_seeds": [],
+ "status": "wrapped"
+}

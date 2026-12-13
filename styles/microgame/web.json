@@ -1,0 +1,24 @@
+{
+ "slug": "microgame",
+ "name": "Microgame Frenzy",
+ "name_cn": "微游戏快闪",
+ "category": "Games",
+ "good_for": [
+  "Game trailers",
+  "Onboarding",
+  "Social shorts"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "webgl2",
+  "shader",
+  "halftone"
+ ],
+ "palette_seeds": [
+  "#2A0F5C",
+  "#FF2E88",
+  "#FFC928",
+  "#1FD1D1"
+ ],
+ "status": "wrapped"
+}

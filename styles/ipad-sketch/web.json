@@ -1,0 +1,26 @@
+{
+ "slug": "ipad-sketch",
+ "name": "Tablet Sketch Explainer",
+ "name_cn": "平板速写讲解",
+ "category": "Sketch & Board",
+ "good_for": [
+  "Food & drink explainers",
+  "Craft and how-to",
+  "Lifestyle science"
+ ],
+ "render_path": "canvas",
+ "tech": [
+  "canvas2d",
+  "css-blend",
+  "noise",
+  "particles"
+ ],
+ "palette_seeds": [
+  "#F3EADB",
+  "#43362E",
+  "#A8998A",
+  "#DC6A4C",
+  "#F1C04F"
+ ],
+ "status": "wrapped"
+}

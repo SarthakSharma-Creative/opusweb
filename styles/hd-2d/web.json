@@ -1,0 +1,19 @@
+{
+ "slug": "hd-2d",
+ "name": "2.5D Pixel Art",
+ "name_cn": "2.5D 像素",
+ "category": "Games",
+ "good_for": [
+  "Game trailers",
+  "Fantasy",
+  "Story films"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "shader",
+  "canvas2d",
+  "particles"
+ ],
+ "palette_seeds": [],
+ "status": "wrapped"
+}

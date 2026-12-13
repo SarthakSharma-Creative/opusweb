@@ -1,0 +1,23 @@
+{
+ "slug": "circuit-board",
+ "name": "Circuit Board",
+ "name_cn": "电路板",
+ "category": "Light & Lines",
+ "good_for": [
+  "Energy",
+  "Supply chains",
+  "Devices"
+ ],
+ "render_path": "canvas",
+ "tech": [
+  "canvas2d"
+ ],
+ "palette_seeds": [
+  "#05190F",
+  "#1C6A44",
+  "#4AA977",
+  "#D9B25B",
+  "#F2EEE1"
+ ],
+ "status": "wrapped"
+}

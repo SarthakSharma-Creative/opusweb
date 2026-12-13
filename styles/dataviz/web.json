@@ -1,0 +1,18 @@
+{
+ "slug": "dataviz",
+ "name": "Data Storytelling",
+ "name_cn": "数据叙事",
+ "category": "Data & Maps",
+ "good_for": [
+  "Data journalism",
+  "Reports",
+  "Climate & science"
+ ],
+ "render_path": "canvas",
+ "tech": [
+  "canvas2d",
+  "noise"
+ ],
+ "palette_seeds": [],
+ "status": "wrapped"
+}

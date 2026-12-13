@@ -1,0 +1,15 @@
+{
+ "slug": "living-screencast",
+ "name": "Mascot Screencast",
+ "name_cn": "像素小人录屏",
+ "category": "Screens & Interfaces",
+ "good_for": [
+  "Product tutorials",
+  "Feature launches",
+  "Onboarding"
+ ],
+ "render_path": "css-svg",
+ "tech": [],
+ "palette_seeds": [],
+ "status": "wrapped"
+}

@@ -1,0 +1,24 @@
+{
+ "slug": "silkscreen-poster",
+ "name": "Silkscreen Travel Poster",
+ "name_cn": "丝印旅行海报",
+ "category": "Print & Printmaking",
+ "good_for": [
+  "Destination guides",
+  "Tourism",
+  "Event posters"
+ ],
+ "render_path": "css-svg",
+ "tech": [],
+ "palette_seeds": [
+  "#F6CD98",
+  "#EE9A73",
+  "#9A7FA8",
+  "#3E7079",
+  "#1E3B3F",
+  "#FBE6B4",
+  "#E8F0F2",
+  "#7FB3C8"
+ ],
+ "status": "wrapped"
+}

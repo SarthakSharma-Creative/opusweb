@@ -1,0 +1,29 @@
+{
+ "slug": "silhouette-rhythm",
+ "name": "Silhouette Rhythm",
+ "name_cn": "剪影律动",
+ "category": "Graphic & Type",
+ "good_for": [
+  "Music videos",
+  "Sports and team films",
+  "Nature and festival openers"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "shader",
+  "three.js",
+  "canvas2d",
+  "css-blend",
+  "noise"
+ ],
+ "palette_seeds": [
+  "#090307",
+  "#FFF6DC",
+  "#FFB347",
+  "#FC4D2B",
+  "#E0245C",
+  "#380A52",
+  "#1A083D"
+ ],
+ "status": "wrapped"
+}

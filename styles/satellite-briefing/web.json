@@ -1,0 +1,24 @@
+{
+ "slug": "satellite-briefing",
+ "name": "Satellite Briefing",
+ "name_cn": "卫星简报",
+ "category": "Instruments & Evidence",
+ "good_for": [
+  "Climate",
+  "News explainers",
+  "Geography"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "webgl2",
+  "shader",
+  "halftone"
+ ],
+ "palette_seeds": [
+  "#070B0E",
+  "#A1A7A9",
+  "#F2F5F6",
+  "#FFBE55"
+ ],
+ "status": "wrapped"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "backrooms",
+ "name": "Liminal Found Footage",
+ "name_cn": "后室录像带",
+ "category": "Film & Tape",
+ "good_for": [
+  "Horror",
+  "Mystery & ARG",
+  "Game teasers"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "shader",
+  "noise",
+  "3d"
+ ],
+ "palette_seeds": [
+  "#D5BD66",
+  "#4D3D26",
+  "#8C763C",
+  "#9FC7C0",
+  "#E6ECE6",
+  "#5E8F96",
+  "#B9C49A",
+  "#6F7F66"
+ ],
+ "status": "wrapped"
+}

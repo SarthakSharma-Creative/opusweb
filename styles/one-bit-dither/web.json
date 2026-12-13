@@ -1,0 +1,24 @@
+{
+ "slug": "one-bit-dither",
+ "name": "1-bit Dither",
+ "name_cn": "1-bit 点阵",
+ "category": "Screens & Interfaces",
+ "good_for": [
+  "History told through a chain of media",
+  "Printing, scanning and signals",
+  "Night scenes and space"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "shader",
+  "three.js",
+  "canvas2d",
+  "css-blend",
+  "halftone"
+ ],
+ "palette_seeds": [
+  "#16161A",
+  "#E9E6D6"
+ ],
+ "status": "wrapped"
+}

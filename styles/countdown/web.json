@@ -1,0 +1,27 @@
+{
+ "slug": "countdown",
+ "name": "Live Countdown Split-screen",
+ "name_cn": "实时倒计时分屏",
+ "category": "Edit & Documentary",
+ "good_for": [
+  "Launches",
+  "Countdowns",
+  "Live events"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "three.js",
+  "canvas2d",
+  "3d"
+ ],
+ "palette_seeds": [
+  "#06080A",
+  "#0B0E11",
+  "#F2F5F7",
+  "#7C878D",
+  "#FF5B1F",
+  "#FF3B30",
+  "#0A0B0C"
+ ],
+ "status": "wrapped"
+}

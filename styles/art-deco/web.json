@@ -1,0 +1,17 @@
+{
+ "slug": "art-deco",
+ "name": "Art Deco",
+ "name_cn": "装饰艺术",
+ "category": "Graphic & Type",
+ "good_for": [
+  "Luxury & hospitality",
+  "Galas",
+  "Invitations"
+ ],
+ "render_path": "canvas",
+ "tech": [
+  "canvas2d"
+ ],
+ "palette_seeds": [],
+ "status": "wrapped"
+}

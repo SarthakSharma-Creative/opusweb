@@ -1,0 +1,15 @@
+{
+ "slug": "news-package",
+ "name": "Broadcast News Package",
+ "name_cn": "电视新闻包装",
+ "category": "Edit & Documentary",
+ "good_for": [
+  "News round-ups",
+  "Bulletins",
+  "Market updates"
+ ],
+ "render_path": "css-svg",
+ "tech": [],
+ "palette_seeds": [],
+ "status": "wrapped"
+}

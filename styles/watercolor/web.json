@@ -1,0 +1,27 @@
+{
+ "slug": "watercolor",
+ "name": "Watercolor Brush",
+ "name_cn": "水彩笔刷",
+ "category": "Painting & Illustration",
+ "good_for": [
+  "Nature documentary",
+  "Travel",
+  "Science explainers"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "three.js",
+  "noise"
+ ],
+ "palette_seeds": [
+  "#F3E2C8",
+  "#9FB4C4",
+  "#5F7486",
+  "#C8442A",
+  "#E8E0C0",
+  "#8EA860",
+  "#4E6E3C",
+  "#D9632E"
+ ],
+ "status": "wrapped"
+}

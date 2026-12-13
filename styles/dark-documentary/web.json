@@ -1,0 +1,28 @@
+{
+ "slug": "dark-documentary",
+ "name": "Radar Sweep Documentary",
+ "name_cn": "雷达扫描纪录片",
+ "category": "Instruments & Evidence",
+ "good_for": [
+  "History of science and engineering",
+  "Archaeology, sites and reconstructions",
+  "Astronomy, deep space and survey"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "webgl2",
+  "three.js",
+  "canvas2d",
+  "noise"
+ ],
+ "palette_seeds": [
+  "#B3DBFF",
+  "#F2C48D",
+  "#FF8C78",
+  "#EEF2F6",
+  "#C4CED8",
+  "#96A2B0",
+  "#3B3F44"
+ ],
+ "status": "wrapped"
+}

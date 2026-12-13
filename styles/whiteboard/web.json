@@ -1,0 +1,24 @@
+{
+ "slug": "whiteboard",
+ "name": "Whiteboard Explainer",
+ "name_cn": "白板讲解",
+ "category": "Sketch & Board",
+ "good_for": [
+  "Explainers",
+  "Online courses",
+  "Science"
+ ],
+ "render_path": "css-svg",
+ "tech": [],
+ "palette_seeds": [
+  "#23262C",
+  "#2A5CB3",
+  "#D97757",
+  "#2E8B57",
+  "#C8363A",
+  "#1F2A44",
+  "#1F8A8A",
+  "#7A4FB3"
+ ],
+ "status": "wrapped"
+}

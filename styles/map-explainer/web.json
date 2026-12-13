@@ -1,0 +1,28 @@
+{
+ "slug": "map-explainer",
+ "name": "3D Map Explainer",
+ "name_cn": "立体地图解说",
+ "category": "Data & Maps",
+ "good_for": [
+  "News and geopolitics",
+  "Energy, trade and shipping",
+  "Rivers, borders and terrain"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "shader",
+  "three.js",
+  "css-blend"
+ ],
+ "palette_seeds": [
+  "#0E2230",
+  "#1F5A5C",
+  "#E8D2A6",
+  "#FFA63D",
+  "#FFC36B",
+  "#D9E6EE",
+  "#F4E6CF",
+  "#F6EEE0"
+ ],
+ "status": "wrapped"
+}

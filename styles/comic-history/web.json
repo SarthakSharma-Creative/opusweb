@@ -1,0 +1,26 @@
+{
+ "slug": "comic-history",
+ "name": "Comic History Cartoon",
+ "name_cn": "搞笑历史卡通",
+ "category": "Cartoons",
+ "good_for": [
+  "Territorial changes in history",
+  "Light explainers on geopolitics",
+  "Market share and turf-war stories"
+ ],
+ "render_path": "canvas",
+ "tech": [
+  "canvas2d"
+ ],
+ "palette_seeds": [
+  "#F1E8D2",
+  "#2B2219",
+  "#6E93D6",
+  "#5D6672",
+  "#A6CCD3",
+  "#C8463A",
+  "#D9B158",
+  "#F5E9C4"
+ ],
+ "status": "wrapped"
+}

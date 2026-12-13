@@ -1,0 +1,28 @@
+{
+ "slug": "precise-mechanism",
+ "name": "Color-Coded Mechanism",
+ "name_cn": "分色机械图解",
+ "category": "Line Diagrams",
+ "good_for": [
+  "How machines work",
+  "Product and engineering explainers",
+  "Science teaching"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "shader",
+  "three.js",
+  "svg",
+  "3d"
+ ],
+ "palette_seeds": [
+  "#F3F0EA",
+  "#DDD8CF",
+  "#25282D",
+  "#E6B94F",
+  "#79B09F",
+  "#8A97D4",
+  "#E8472A"
+ ],
+ "status": "wrapped"
+}

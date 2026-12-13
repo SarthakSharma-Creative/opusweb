@@ -1,0 +1,15 @@
+{
+ "slug": "hologram-hud",
+ "name": "Sci-fi Hologram HUD",
+ "name_cn": "科幻全息界面",
+ "category": "Screens & Interfaces",
+ "good_for": [
+  "Spec walkthroughs",
+  "Launch videos",
+  "Trade shows"
+ ],
+ "render_path": "css-svg",
+ "tech": [],
+ "palette_seeds": [],
+ "status": "wrapped"
+}

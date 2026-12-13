@@ -1,0 +1,26 @@
+{
+ "slug": "neon-tubes",
+ "name": "Neon Tubes",
+ "name_cn": "霓虹灯管",
+ "category": "Light & Lines",
+ "good_for": [
+  "Shop openings and mascot stories",
+  "Nightlife and city-pop music videos",
+  "City and festival night idents"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "shader",
+  "canvas2d"
+ ],
+ "palette_seeds": [
+  "#1FF2D9",
+  "#FF3D9E",
+  "#FF2A08",
+  "#3D75FF",
+  "#0A1626",
+  "#2A0B0D",
+  "#1A0A24"
+ ],
+ "status": "wrapped"
+}

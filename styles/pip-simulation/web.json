@@ -1,0 +1,30 @@
+{
+ "slug": "pip-simulation",
+ "name": "Blob Simulation",
+ "name_cn": "小人模拟实验",
+ "category": "Data & Maps",
+ "good_for": [
+  "Evolution and natural selection",
+  "Game theory and agent-based models",
+  "Epidemics, queues and markets"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "shader",
+  "three.js",
+  "canvas2d",
+  "css-blend",
+  "noise"
+ ],
+ "palette_seeds": [
+  "#4A6FE3",
+  "#8B67D6",
+  "#E0607E",
+  "#F2604A",
+  "#F6BE45",
+  "#4FBF8F",
+  "#262A3B",
+  "#ECE6DA"
+ ],
+ "status": "wrapped"
+}

@@ -1,0 +1,17 @@
+{
+ "slug": "pixel-rpg",
+ "name": "16-bit Pixel RPG",
+ "name_cn": "16-bit 像素 RPG",
+ "category": "Games",
+ "good_for": [
+  "Game trailers",
+  "Recaps",
+  "Nostalgia"
+ ],
+ "render_path": "css-svg",
+ "tech": [
+  "3d"
+ ],
+ "palette_seeds": [],
+ "status": "wrapped"
+}

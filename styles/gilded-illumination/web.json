@@ -1,0 +1,25 @@
+{
+ "slug": "gilded-illumination",
+ "name": "Gilded Illumination",
+ "name_cn": "金箔彩绘",
+ "category": "Traditional Crafts",
+ "good_for": [
+  "Fables and picture-book stories",
+  "Holiday and festival shorts",
+  "Brand and origin stories"
+ ],
+ "render_path": "css-svg",
+ "tech": [
+  "noise"
+ ],
+ "palette_seeds": [
+  "#22379A",
+  "#C8321F",
+  "#3F8F7A",
+  "#D97A8A",
+  "#2A1A10",
+  "#C99A3E",
+  "#EFE2C4"
+ ],
+ "status": "wrapped"
+}

@@ -1,0 +1,24 @@
+{
+ "slug": "archive-lighttable",
+ "name": "Archive Light Table",
+ "name_cn": "档案看片台",
+ "category": "Instruments & Evidence",
+ "good_for": [
+  "Brand history",
+  "Archive stories",
+  "Museums"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "shader",
+  "canvas2d",
+  "halftone",
+  "noise"
+ ],
+ "palette_seeds": [
+  "#F7F9FB",
+  "#15171A",
+  "#FF5A1F"
+ ],
+ "status": "wrapped"
+}

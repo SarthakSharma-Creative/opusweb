@@ -1,0 +1,18 @@
+{
+ "slug": "glass-product",
+ "name": "Glass Product Render",
+ "name_cn": "玻璃质感产品",
+ "category": "3D & Miniature",
+ "good_for": [
+  "Product launches",
+  "Consumer tech",
+  "Beauty"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "shader",
+  "three.js"
+ ],
+ "palette_seeds": [],
+ "status": "wrapped"
+}

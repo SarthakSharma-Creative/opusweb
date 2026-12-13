@@ -1,0 +1,23 @@
+{
+ "slug": "crayon-book",
+ "name": "Crayon Picture Book",
+ "name_cn": "蜡笔儿童绘本",
+ "category": "Painting & Illustration",
+ "good_for": [
+  "Picture books",
+  "Bedtime stories",
+  "Kids' learning"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "webgl2",
+  "shader",
+  "three.js",
+  "canvas2d",
+  "noise"
+ ],
+ "palette_seeds": [
+  "#F4EFE3"
+ ],
+ "status": "wrapped"
+}

@@ -1,0 +1,17 @@
+{
+ "slug": "tilt-shift",
+ "name": "Tilt-Shift Miniature",
+ "name_cn": "移轴微缩",
+ "category": "3D & Miniature",
+ "good_for": [
+  "City promos",
+  "Real estate",
+  "Transport"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "shader"
+ ],
+ "palette_seeds": [],
+ "status": "wrapped"
+}

@@ -1,0 +1,23 @@
+{
+ "slug": "city-symphony",
+ "name": "City Symphony",
+ "name_cn": "城市交响曲",
+ "category": "Edit & Documentary",
+ "good_for": [
+  "City films",
+  "Music montages",
+  "Openers"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "three.js",
+  "noise"
+ ],
+ "palette_seeds": [
+  "#EDE8DF",
+  "#B0AAA0",
+  "#D9772F",
+  "#000000"
+ ],
+ "status": "wrapped"
+}

@@ -1,0 +1,26 @@
+{
+ "slug": "pop-art",
+ "name": "Pop Art",
+ "name_cn": "波普艺术",
+ "category": "Print & Printmaking",
+ "good_for": [
+  "Everyday-object explainers",
+  "Brand and product posters",
+  "Small data stories"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "webgl2",
+  "shader",
+  "three.js",
+  "canvas2d"
+ ],
+ "palette_seeds": [
+  "#E4232B",
+  "#FFD21F",
+  "#1E62B0",
+  "#141414",
+  "#F8F2E2"
+ ],
+ "status": "wrapped"
+}

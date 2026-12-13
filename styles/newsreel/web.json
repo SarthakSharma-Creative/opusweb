@@ -1,0 +1,26 @@
+{
+ "slug": "newsreel",
+ "name": "1920s Newsreel",
+ "name_cn": "1920s 新闻影片",
+ "category": "Edit & Documentary",
+ "good_for": [
+  "History stories",
+  "Fads & eras",
+  "Anniversaries"
+ ],
+ "render_path": "css-svg",
+ "tech": [
+  "noise",
+  "3d"
+ ],
+ "palette_seeds": [
+  "#F3EEE4",
+  "#D6CFC0",
+  "#D9D4CA",
+  "#9E978A",
+  "#EFEBE2",
+  "#EFE7D6",
+  "#17140F"
+ ],
+ "status": "wrapped"
+}

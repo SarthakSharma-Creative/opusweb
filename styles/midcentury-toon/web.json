@@ -1,0 +1,15 @@
+{
+ "slug": "midcentury-toon",
+ "name": "Mid-century Cartoon",
+ "name_cn": "50s 扁平卡通",
+ "category": "Cartoons",
+ "good_for": [
+  "Set-up guides",
+  "Help centres",
+  "How-to"
+ ],
+ "render_path": "css-svg",
+ "tech": [],
+ "palette_seeds": [],
+ "status": "wrapped"
+}

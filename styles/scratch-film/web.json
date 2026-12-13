@@ -1,0 +1,25 @@
+{
+ "slug": "scratch-film",
+ "name": "Scratch Film",
+ "name_cn": "胶片直刻",
+ "category": "Film & Tape",
+ "good_for": [
+  "Things that happen in the dark",
+  "One mark to a whole system",
+  "Small adventures told in light and shadow"
+ ],
+ "render_path": "canvas",
+ "tech": [
+  "canvas2d"
+ ],
+ "palette_seeds": [
+  "#050403",
+  "#FFF4DC",
+  "#1FB39A",
+  "#2F86FF",
+  "#FF3220",
+  "#FFC81C",
+  "#46D65A"
+ ],
+ "status": "wrapped"
+}

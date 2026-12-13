@@ -1,0 +1,15 @@
+{
+ "slug": "caption-news",
+ "name": "Caption News",
+ "name_cn": "字幕新闻",
+ "category": "Edit & Documentary",
+ "good_for": [
+  "Social news",
+  "Report explainers",
+  "Data shorts"
+ ],
+ "render_path": "css-svg",
+ "tech": [],
+ "palette_seeds": [],
+ "status": "wrapped"
+}

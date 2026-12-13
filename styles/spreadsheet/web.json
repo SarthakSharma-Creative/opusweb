@@ -1,0 +1,27 @@
+{
+ "slug": "spreadsheet",
+ "name": "Spreadsheet Film",
+ "name_cn": "表格动画",
+ "category": "Screens & Interfaces",
+ "good_for": [
+  "Data literacy",
+  "Finance & costs",
+  "Analytics explainers"
+ ],
+ "render_path": "canvas",
+ "tech": [
+  "canvas2d",
+  "noise"
+ ],
+ "palette_seeds": [
+  "#B8F25A",
+  "#E8382D",
+  "#2A2F6C",
+  "#FFB21F",
+  "#17120A",
+  "#DCDBD5",
+  "#F1F0EB",
+  "#DAD9D3"
+ ],
+ "status": "wrapped"
+}

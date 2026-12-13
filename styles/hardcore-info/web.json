@@ -1,0 +1,27 @@
+{
+ "slug": "hardcore-info",
+ "name": "Line-Art Cutaway",
+ "name_cn": "线稿剖面图解",
+ "category": "Line Diagrams",
+ "good_for": [
+  "Hardware explainers",
+  "Product engineering",
+  "Science education"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "shader",
+  "3d"
+ ],
+ "palette_seeds": [
+  "#F6F5F0",
+  "#141414",
+  "#5A5955",
+  "#FBFBF9",
+  "#EDEDEA",
+  "#DCDCD8",
+  "#BCBCB8",
+  "#4A4A49"
+ ],
+ "status": "wrapped"
+}

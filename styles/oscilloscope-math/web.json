@@ -1,0 +1,26 @@
+{
+ "slug": "oscilloscope-math",
+ "name": "Oscilloscope Math",
+ "name_cn": "示波器数学",
+ "category": "Light & Lines",
+ "good_for": [
+  "Maths and physics lessons",
+  "Signals and electronics",
+  "Science explainers"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "three.js",
+  "svg",
+  "noise"
+ ],
+ "palette_seeds": [
+  "#010402",
+  "#0B2412",
+  "#4DFF88",
+  "#8DFFB0",
+  "#E6FFEC",
+  "#FFB547"
+ ],
+ "status": "wrapped"
+}

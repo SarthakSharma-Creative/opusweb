@@ -1,0 +1,35 @@
+# OpusWeb
+
+**100 art styles, turned into interactive websites. Anti-slop by design.**
+
+OpusWeb is a skill for AI coding agents. Pick a style, bring your story, and the agent directs a site that is made of one physical idea (cut paper, ink plates, blueprint, glass) instead of a template. Or invent a style of your own.
+
+Built on the [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) film style library (MIT). Each film grammar is wrapped into a web translation.
+
+## Use it
+```sh
+claude plugin marketplace add <your-github-user>/opusweb
+claude plugin install opusweb@opusweb
+```
+Or clone and run your agent inside the folder (it reads `AGENTS.md`):
+```sh
+git clone https://github.com/<your-github-user>/opusweb.git && cd opusweb && claude
+```
+For other agents, copy `plugin/skills/opusweb/` into their skills folder and set `OPUSWEB_REPO` to this repo's clone URL.
+
+## What is inside
+| Path | What |
+|---|---|
+| `AGENTS.md` | Routing and workflow for agents |
+| `DIRECTOR-WEB.md` | Design rules and the anti-slop list |
+| `TECHNIQUE-WEB.md` | Render paths, recipes, performance, testing |
+| `MY-STYLES.md` | Fork or invent your own styles |
+| `styles/<slug>/` | `WEB-STYLE.md`, `web.json`, source `STYLE.md`, and `demo/` where one exists |
+| `styles/INDEX.md` | All styles, searchable table |
+| `tools/build_web_styles.py` | Regenerates the web layer from the film library |
+
+## Demos
+- `styles/risograph/demo/index.html`: three ink plates you can slip out of register.
+- `styles/paper-lantern/demo/index.html`: a backlit paper-cut shadow box you hold the lamp of, and fly into by scrolling.
+
+Status: all 100 styles are wrapped; 2 have proven demos. More demos are the roadmap.

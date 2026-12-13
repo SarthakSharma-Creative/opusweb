@@ -1,0 +1,20 @@
+{
+ "slug": "chalkboard",
+ "name": "Chalkboard",
+ "name_cn": "黑板粉笔",
+ "category": "Sketch & Board",
+ "good_for": [
+  "Word origins",
+  "Myth-busting",
+  "Lessons"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "webgl2",
+  "three.js",
+  "canvas2d",
+  "svg"
+ ],
+ "palette_seeds": [],
+ "status": "wrapped"
+}

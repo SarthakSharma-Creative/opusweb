@@ -1,0 +1,25 @@
+{
+ "slug": "pen-plotter",
+ "name": "Pen Plotter",
+ "name_cn": "笔式绘图仪",
+ "category": "Line Diagrams",
+ "good_for": [
+  "Maps and terrain",
+  "Measurements and records",
+  "Generative and data drawings"
+ ],
+ "render_path": "canvas",
+ "tech": [
+  "canvas2d",
+  "svg",
+  "css-blend"
+ ],
+ "palette_seeds": [
+  "#F1ECDF",
+  "#16161C",
+  "#763C1A",
+  "#686662",
+  "#CC221A"
+ ],
+ "status": "wrapped"
+}

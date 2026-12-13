@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>OpusWeb: Risograph</title>
+<meta name="claude:search" content="An interactive risograph-style web page that proves the OpusWeb idea: film styles turned into website design systems. Drag across the hero to slip three ink plates out of register, then toggle pink, blue and yellow plates over a small print to see overprint colour mixing. Looks like a zine printed on warm paper with halftone dots. Also called a riso zine, spot-colour print page, or style-first website demo.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#ece7da; --text:#0b3f9c; --pink:#ff4fae; --blue:#0a5fd0; --yellow:#ffe21a;
+  --blend:multiply; --grain:.32;
+  --display:"Bowlby One","Arial Black",Impact,sans-serif;
+  --body:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--paper:#14172b;--text:#efe9da;--pink:#ff5cb8;--blue:#3d8bff;--yellow:#ffe94d;--blend:screen;--grain:.14;color-scheme:dark}
+}
+:root[data-theme="dark"]{--paper:#14172b;--text:#efe9da;--pink:#ff5cb8;--blue:#3d8bff;--yellow:#ffe94d;--blend:screen;--grain:.14;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--paper);color:var(--text);font:400 1.125rem/1.55 var(--body);overflow-x:hidden}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:var(--grain);mix-blend-mode:var(--blend);
+  background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .45  0 0 0 0 .4  0 0 0 0 .3  0 0 0 1.1 -.3'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+:focus-visible{outline:3px solid var(--text);outline-offset:3px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 clamp(1.25rem,5vw,4rem)}
+h1,h2,dt{font-family:var(--display);font-weight:400;line-height:.95;margin:0}
+h2{font-size:clamp(2rem,5.2vw,3.6rem);text-shadow:.045em .035em 0 var(--pink);max-width:15ch}
+p{margin:0 0 1em;max-width:52ch}
+
+/* hero */
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;gap:2.2rem;padding:3rem 0;touch-action:pan-y;cursor:crosshair}
+.stage{display:grid;--x:0;--y:0;width:100%}
+.stage>*{grid-area:1/1}
+.ink{mix-blend-mode:var(--blend);will-change:transform}
+.settle .ink{transition:transform .9s cubic-bezier(.2,.9,.25,1)}
+.word{font-family:var(--display);font-size:min(17.4vw,16rem);line-height:1;text-align:center;margin:0;white-space:nowrap}
+.pl-p{color:var(--pink);transform:translate(calc(var(--x)*-22px),calc(var(--y)*-14px))}
+.pl-b{color:var(--blue);transform:translate(calc(var(--x)*22px),calc(var(--y)*14px))}
+.sun{justify-self:end;align-self:center;width:min(46vw,440px);aspect-ratio:1;border-radius:50%;margin-right:4%;
+  background:radial-gradient(circle,var(--yellow) 36%,transparent 40%) 0 0/9px 9px;
+  -webkit-mask-image:radial-gradient(circle at 30% 30%,#000 25%,rgba(0,0,0,.35) 80%);mask-image:radial-gradient(circle at 30% 30%,#000 25%,rgba(0,0,0,.35) 80%);
+  transform:translate(calc(var(--x)*10px),calc(var(--y)*10px))}
+.lede{font-size:clamp(1.25rem,2.6vw,1.75rem);line-height:1.3;max-width:30ch;margin-bottom:.5em}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.5rem}
+button{font:700 1rem/1 var(--body);cursor:pointer}
+.go{background:var(--text);color:var(--paper);border:0;padding:.95rem 1.4rem;border-radius:.2rem;box-shadow:.28rem .28rem 0 var(--pink);transition:box-shadow .15s,transform .15s}
+.go:hover{box-shadow:.1rem .1rem 0 var(--pink);transform:translate(.18rem,.18rem)}
+.say{font-size:.95rem;margin:0;max-width:34ch}
+
+/* plates */
+section{padding:clamp(4rem,10vw,8rem) 0}
+.split{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+.print{width:100%;height:auto;display:block;background:color-mix(in srgb,var(--paper) 88%,var(--text));border-radius:.15rem}
+.print g{transition:opacity .45s}
+.print .ink{mix-blend-mode:var(--blend)}
+.toggles{display:flex;gap:.7rem;flex-wrap:wrap;margin:1.4rem 0 1rem}
+.tg{border:3px solid currentColor;background:transparent;color:var(--text);padding:.6rem 1rem;border-radius:2rem;display:flex;align-items:center;gap:.55rem}
+.tg i{width:1.05rem;height:1.05rem;border-radius:50%;background:var(--c);opacity:.25;transition:opacity .2s}
+.tg[aria-pressed=true]{background:var(--c);color:#14172b;border-color:var(--c)}
+.tg[aria-pressed=true] i{opacity:1;background:#14172b}
+.cap{min-height:4.6em;font-weight:700}
+
+/* grammar */
+dl{margin:2.5rem 0 0;display:grid}
+dl div{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:1rem 2rem;padding:1.5rem 0;border-top:3px solid var(--text)}
+dt{font-size:clamp(1.3rem,3vw,2rem)}
+dd{margin:0}
+dd b{background:linear-gradient(transparent 58%,var(--yellow) 58% 92%,transparent 0)}
+
+/* checks */
+.checks{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(2rem,5vw,4rem);align-items:start}
+ul{list-style:none;margin:2rem 0 0;padding:0}
+li{font-size:clamp(1.2rem,2.4vw,1.6rem);font-weight:700;padding:.6rem 0;text-decoration:line-through;text-decoration-color:var(--pink);text-decoration-thickness:.2em}
+.pass{font-family:var(--display);font-size:clamp(1.8rem,4vw,3rem);line-height:1;transform:rotate(-2deg);padding:1.4rem;border:4px solid var(--blue);box-shadow:.5rem .5rem 0 var(--yellow)}
+footer{padding:0 0 6rem}
+footer p{font-size:1.4rem;max-width:34ch;font-weight:700}
+
+@media (max-width:800px){
+  .split,.checks{grid-template-columns:1fr}
+  dl div{grid-template-columns:1fr;gap:.5rem}
+  .sun{margin-right:0}
+}
+@media (prefers-reduced-motion:reduce){.ink,.print g{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="hero" id="hero">
+  <div class="wrap" style="width:100%">
+    <div class="stage" id="stage">
+      <div class="ink sun" aria-hidden="true"></div>
+      <h1 class="ink word pl-p">OpusWeb</h1>
+      <div class="ink word pl-b" aria-hidden="true">OpusWeb</div>
+    </div>
+    <div style="height:2rem"></div>
+    <p class="lede">Websites that behave like one film style, all the way down.</p>
+    <p>This page is printed in three inks. Move across it and the plates slip, like they do on a real press.</p>
+    <div class="row">
+      <button class="go" id="reg" type="button">Register the plates</button>
+      <p class="say" id="say" role="status"></p>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap split">
+    <div>
+      <h2>A style is a way of making, not a skin.</h2>
+      <p style="margin-top:1.5rem">A risograph prints one ink at a time. That single fact makes the whole look. Switch the plates on and off and watch where the colours come from.</p>
+      <div class="toggles" role="group" aria-label="Ink plates">
+        <button class="tg" type="button" data-k="y" aria-pressed="true" style="--c:var(--yellow)"><i></i>Yellow</button>
+        <button class="tg" type="button" data-k="p" aria-pressed="true" style="--c:var(--pink)"><i></i>Pink</button>
+        <button class="tg" type="button" data-k="b" aria-pressed="true" style="--c:var(--blue)"><i></i>Blue</button>
+      </div>
+      <p class="cap" id="cap" role="status"></p>
+    </div>
+    <svg class="print" viewBox="0 0 420 300" role="img" aria-label="A house by the sea under a low sun, printed in yellow, pink and blue plates">
+      <defs>
+        <pattern id="ln" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="4.6" style="fill:var(--blue)"/></pattern>
+        <pattern id="dt" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="3.5" cy="3.5" r="2" style="fill:var(--yellow)"/></pattern>
+      </defs>
+      <g class="ink" id="g-y">
+        <circle cx="290" cy="100" r="62" style="fill:var(--yellow)"/>
+        <rect x="240" y="226" width="100" height="74" fill="url(#dt)"/>
+        <rect x="88" y="152" width="16" height="18" style="fill:var(--yellow)"/>
+      </g>
+      <g class="ink" id="g-p">
+        <path d="M0 232Q110 118 235 200T420 188V250H0Z" style="fill:var(--pink)"/>
+        <path d="M62 154L110 108L158 154Z" style="fill:var(--pink)"/>
+      </g>
+      <g class="ink" id="g-b">
+        <rect x="0" y="226" width="420" height="74" fill="url(#ln)"/>
+        <rect x="74" y="152" width="72" height="62" style="fill:var(--blue)"/>
+      </g>
+    </svg>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Film grammar becomes site behaviour.</h2>
+    <dl>
+      <div><dt>Misregistration</dt><dd>Hover and drag push layers apart, then they settle. <b>Feedback is the glitch itself.</b></dd></div>
+      <div><dt>Overprint</dt><dd>Overlapping states mix colour instead of stacking boxes. Nothing needs a drop shadow to feel layered.</dd></div>
+      <div><dt>Halftone</dt><dd>Depth and imagery are built from dots, never blurred. The same screen is reused everywhere.</dd></div>
+      <div><dt>Paper grain</dt><dd>One texture sits over the entire sheet, so the page reads as a single printed object.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section>
+  <div class="wrap checks">
+    <div>
+      <h2>What fails the press check.</h2>
+      <ul>
+        <li>Purple-to-blue gradient heroes</li>
+        <li>Six identical rounded cards</li>
+        <li>Fade-up on every section</li>
+        <li>“Elevate your workflow”</li>
+      </ul>
+    </div>
+    <div class="pass">One style, committed to.</div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>This is one style of 99. Same engine, different rules: ukiyo-e, blueprint, one-bit dither, or one you invent.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var rm=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var hero=document.getElementById("hero"),st=document.getElementById("stage"),say=document.getElementById("say");
+  function set(x,y){st.style.setProperty("--x",x);st.style.setProperty("--y",y)}
+  set(rm?.25:2.6,rm?-.15:1.8);
+  requestAnimationFrame(function(){requestAnimationFrame(function(){hero.classList.add("settle");set(.25,-.15)})});
+  hero.addEventListener("pointermove",function(e){
+    if(rm)return;
+    var r=hero.getBoundingClientRect();
+    hero.classList.remove("settle");
+    set(((e.clientX-r.left)/r.width-.5)*2,((e.clientY-r.top)/r.height-.5)*2);
+  });
+  document.getElementById("reg").addEventListener("click",function(){
+    hero.classList.add("settle");set(0,0);
+    say.textContent="Registered: the inks line up and overprint to a deep violet. Move to slip them again.";
+  });
+
+  var on={y:1,p:1,b:1},cap=document.getElementById("cap");
+  var words={
+    "":"Blank paper. Nothing is printed yet.",
+    y:"Yellow only: the sun, its reflection and one lit window.",
+    p:"Pink only: the hill and the roof.",
+    b:"Blue only: the sea and the house.",
+    yp:"Yellow and pink: where the hill crosses the sun you get orange. No orange ink was used.",
+    yb:"Yellow and blue: green appears in the water where the sun reflects. No green ink was used.",
+    pb:"Pink and blue: violet where the roof meets the house.",
+    ypb:"All three plates. Every colour here is one ink or two overprinted."
+  };
+  function draw(){
+    var k="";
+    ["y","p","b"].forEach(function(n){
+      document.getElementById("g-"+n).style.opacity=on[n];
+      if(on[n])k+=n;
+    });
+    cap.textContent=words[k];
+  }
+  document.querySelectorAll(".tg").forEach(function(b){
+    b.addEventListener("click",function(){
+      var n=b.dataset.k;on[n]=on[n]?0:1;
+      b.setAttribute("aria-pressed",on[n]?"true":"false");draw();
+    });
+  });
+  draw();
+})();
+</script>
+</body>
+</html>

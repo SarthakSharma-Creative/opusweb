@@ -1,0 +1,27 @@
+{
+ "slug": "blueprint",
+ "name": "Blueprint",
+ "name_cn": "工程蓝图",
+ "category": "Line Diagrams",
+ "good_for": [
+  "Engineering",
+  "Hardware launches",
+  "Tech explainers"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "webgl2",
+  "shader"
+ ],
+ "palette_seeds": [
+  "#18336B",
+  "#2A58A6",
+  "#E7F0F9",
+  "#0D1116",
+  "#3A6DA8",
+  "#5B8CC4",
+  "#0F2350",
+  "#1D3F80"
+ ],
+ "status": "wrapped"
+}

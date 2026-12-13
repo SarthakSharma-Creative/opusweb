@@ -1,0 +1,26 @@
+{
+ "slug": "assembly-line-diagram",
+ "name": "Assembly-Line Diagram",
+ "name_cn": "流水线图解",
+ "category": "Line Diagrams",
+ "good_for": [
+  "How a process works",
+  "Biology and medicine",
+  "Supply chains and pipelines"
+ ],
+ "render_path": "css-svg",
+ "tech": [
+  "svg"
+ ],
+ "palette_seeds": [
+  "#F2ECE0",
+  "#1D2030",
+  "#24345A",
+  "#FBF7EE",
+  "#EE9F87",
+  "#E04A2F",
+  "#F3B23A",
+  "#2E8D87"
+ ],
+ "status": "wrapped"
+}

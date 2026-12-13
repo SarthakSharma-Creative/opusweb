@@ -1,0 +1,28 @@
+{
+ "slug": "transit-map",
+ "name": "Transit Map",
+ "name_cn": "地铁线路图",
+ "category": "Data & Maps",
+ "good_for": [
+  "Transport",
+  "Growth over time",
+  "Networks"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "webgl2",
+  "three.js",
+  "canvas2d"
+ ],
+ "palette_seeds": [
+  "#F2EEE5",
+  "#1B1C1E",
+  "#4A4740",
+  "#BCD6EA",
+  "#8FB5D6",
+  "#5F88AD",
+  "#E3002B",
+  "#24346E"
+ ],
+ "status": "wrapped"
+}

@@ -1,0 +1,27 @@
+{
+ "slug": "thermal-camera",
+ "name": "Thermal Camera",
+ "name_cn": "热成像",
+ "category": "Instruments & Evidence",
+ "good_for": [
+  "Building and energy inspection",
+  "Wildlife at night",
+  "Machines and electrics"
+ ],
+ "render_path": "css-svg",
+ "tech": [
+  "css-blend",
+  "noise"
+ ],
+ "palette_seeds": [
+  "#000008",
+  "#120554",
+  "#4D0894",
+  "#991294",
+  "#DB3352",
+  "#FA7812",
+  "#FFBF21",
+  "#FFFADB"
+ ],
+ "status": "wrapped"
+}

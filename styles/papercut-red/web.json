@@ -1,0 +1,19 @@
+{
+ "slug": "papercut-red",
+ "name": "Red Paper-cut",
+ "name_cn": "红色窗花剪纸",
+ "category": "Traditional Crafts",
+ "good_for": [
+  "Lunar New Year",
+  "Festive greetings",
+  "Folk tales"
+ ],
+ "render_path": "css-svg",
+ "tech": [],
+ "palette_seeds": [
+  "#D2201F",
+  "#C8102E",
+  "#D7261E"
+ ],
+ "status": "wrapped"
+}

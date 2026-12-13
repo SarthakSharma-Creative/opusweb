@@ -1,0 +1,31 @@
+{
+ "slug": "risograph",
+ "name": "Risograph Print",
+ "name_cn": "孔版印刷",
+ "category": "Print & Printmaking",
+ "good_for": [
+  "Indie brands",
+  "Zines",
+  "Lifestyle"
+ ],
+ "render_path": "webgl",
+ "tech": [
+  "webgl2",
+  "shader",
+  "three.js",
+  "canvas2d",
+  "halftone",
+  "noise"
+ ],
+ "palette_seeds": [
+  "#F4EEE2",
+  "#0078BF",
+  "#FFE800",
+  "#FF48B0",
+  "#00838A",
+  "#FF7477",
+  "#3D5588",
+  "#FF665E"
+ ],
+ "status": "wrapped"
+}

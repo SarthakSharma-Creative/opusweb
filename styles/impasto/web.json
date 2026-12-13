@@ -1,0 +1,17 @@
+{
+ "slug": "impasto",
+ "name": "Impasto Oil Painting",
+ "name_cn": "油画厚涂",
+ "category": "Painting & Illustration",
+ "good_for": [
+  "Music videos",
+  "Art & culture",
+  "Emotional ads"
+ ],
+ "render_path": "canvas",
+ "tech": [
+  "canvas2d"
+ ],
+ "palette_seeds": [],
+ "status": "wrapped"
+}

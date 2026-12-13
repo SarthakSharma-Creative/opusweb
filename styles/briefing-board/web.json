@@ -1,0 +1,15 @@
+{
+ "slug": "briefing-board",
+ "name": "Engineering Briefing Board",
+ "name_cn": "工程简报板",
+ "category": "Instruments & Evidence",
+ "good_for": [
+  "Engineering",
+  "Option comparisons",
+  "Briefings"
+ ],
+ "render_path": "css-svg",
+ "tech": [],
+ "palette_seeds": [],
+ "status": "wrapped"
+}

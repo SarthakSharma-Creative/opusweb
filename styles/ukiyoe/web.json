@@ -1,0 +1,18 @@
+{
+ "slug": "ukiyoe",
+ "name": "Ukiyo-e",
+ "name_cn": "浮世绘",
+ "category": "Traditional Crafts",
+ "good_for": [
+  "Travel",
+  "Japanese culture",
+  "Poetry"
+ ],
+ "render_path": "canvas",
+ "tech": [
+  "canvas2d",
+  "noise"
+ ],
+ "palette_seeds": [],
+ "status": "wrapped"
+}
