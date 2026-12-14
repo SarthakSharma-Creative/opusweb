@@ -24,13 +24,17 @@ For other agents, copy `plugin/skills/opusweb/` into their skills folder and set
 | `DIRECTOR-WEB.md` | Design rules and the anti-slop list |
 | `TECHNIQUE-WEB.md` | Render paths, recipes, performance, testing |
 | `MY-STYLES.md` | Fork or invent your own styles |
+| `craft/kit.js` | Scroll story, keyframes, break-and-heal, sound |
+| `tools/qa.py`, `tools/build.py` | Visual check across the scroll; inline the kit |
 | `styles/<slug>/` | `WEB-STYLE.md`, `web.json`, source `STYLE.md`, and `demo/` where one exists |
 | `styles/INDEX.md` | All styles, searchable table |
 | `tools/build_web_styles.py` | Regenerates the web layer from the film library |
 
 ## Demos
-- `styles/risograph/demo/index.html`: three ink plates you can slip out of register.
-- `styles/paper-lantern/demo/index.html`: a backlit paper-cut shadow box you hold the lamp of, and fly into by scrolling.
-- `styles/pen-plotter/demo/index.html`: a 3D desk where a real pen, gantry and four-pen rack plot a map as you scroll; scroll back and the ink comes off.
+The bar:
+- `styles/ink-wash/demo/index.html`: **Still Wet**, three brushes paint an ink maker's site; smudge it and they repaint.
+- `styles/precise-mechanism/demo/index.html`: **Hollis Clockworks**, a wall clock opened, rebuilt and run on real tooth ratios; pull a wheel and the power drains from there on.
 
-Status: all 100 styles are wrapped; 3 have proven demos. More demos are the roadmap.
+Technique examples: `risograph`, `paper-lantern`, `pen-plotter`.
+
+Status: all 100 styles are wrapped; 5 have demos.

@@ -2,7 +2,6 @@
 
 | # | Style | Category | Render path | Good for |
 |---|---|---|---|---|
-|  | [My Style](styles/my-style/WEB-STYLE.md) | Graphic & Type | css-svg | Use one, Use two, Use three |
 | 90 | [Archive Light Table](styles/archive-lighttable/WEB-STYLE.md) | Instruments & Evidence | webgl | Brand history, Archive stories, Museums |
 | 38 | [Art Deco](styles/art-deco/WEB-STYLE.md) | Graphic & Type | canvas | Luxury & hospitality, Galas, Invitations |
 | 62 | [CRT ASCII Terminal](styles/ascii-crt/WEB-STYLE.md) | Film & Tape | webgl | Developer tools, Sci-fi, Tech brands |

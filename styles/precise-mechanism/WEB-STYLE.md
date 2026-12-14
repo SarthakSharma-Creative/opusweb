@@ -80,3 +80,6 @@ Test the page against each of these before delivery.
 - One self-contained `.html` file unless the project needs more. Scroll = camera, pointer = hand/light/tool, unless this style says otherwise.
 - Respect `prefers-reduced-motion`, keep keyboard focus visible, keep text readable on the surface.
 - Film-only items (frame counts, TTS, mux, mp4) do not apply. Ignore §10 Engine.
+
+## Proven demo
+`demo/index.html` clears the bar in `DIRECTOR-WEB.md` §0. Read it before building in this style.

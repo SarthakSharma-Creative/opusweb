@@ -1,0 +1,42 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Hollis Clockworks</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap">
+<style>
+:root{--ground:#f3f0ea;--neutral:#ddd8cf;--ink:#25282d;--mut:#63666d;--accent:#e8472a;color-scheme:light}
+body{margin:0;background:var(--ground);color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,sans-serif}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:pan-y}
+#track{height:900vh}
+header{position:fixed;z-index:2;left:0;right:0;top:0;display:flex;justify-content:space-between;align-items:center;padding:calc(14px + env(safe-area-inset-top,0px)) 24px 10px;pointer-events:none}
+header>*{pointer-events:auto}
+header b{font-size:19px;font-weight:800;letter-spacing:-.01em}
+button,.btn{font:600 15px "Schibsted Grotesk",system-ui,sans-serif;background:var(--ground);color:var(--ink);border:2px solid var(--ink);border-radius:8px;padding:0 16px;min-height:44px;cursor:pointer;box-shadow:0 4px 0 var(--ink)}
+button:active{transform:translateY(3px);box-shadow:0 1px 0 var(--ink)}
+button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+section{position:fixed;z-index:1;left:clamp(20px,5vw,80px);top:50%;width:min(380px,36vw);translate:0 -50%;opacity:0;visibility:hidden;pointer-events:none}
+section button{pointer-events:auto}
+h1,h2{margin:0 0 14px;font-weight:800;letter-spacing:-.025em;line-height:1.02;font-size:clamp(34px,4.6vw,68px)}
+h2{font-size:clamp(28px,3.3vw,48px)}
+p{margin:0 0 14px;color:var(--mut);max-width:34ch}
+dl{display:grid;grid-template-columns:auto auto;gap:6px 24px;margin:0;justify-content:start;font-variant-numeric:tabular-nums}
+dt{color:var(--mut)}dd{margin:0;font-weight:600}
+.big{font-size:clamp(48px,7vw,104px);font-weight:800;letter-spacing:-.04em;line-height:1;color:var(--ink);font-variant-numeric:tabular-nums;margin-bottom:8px}
+small{display:block;color:var(--mut);margin-top:16px;font-size:13px}
+@media (max-width:860px){section{left:20px;right:20px;width:auto;top:auto;bottom:calc(20px + env(safe-area-inset-bottom,0px));translate:none;background:color-mix(in srgb,var(--ground) 92%,transparent);border:2px solid var(--ink);border-radius:12px;padding:16px}h1{font-size:34px}h2{font-size:26px}p{font-size:14px;margin-bottom:8px}dl{font-size:13px;gap:2px 16px}.big{font-size:40px}small{font-size:11px;margin-top:8px}header{padding-left:16px;padding-right:16px}}
+</style></head><body>
+<canvas id="c" role="img" aria-label="A stopped wall clock is opened, rebuilt wheel by wheel and set running as you scroll"></canvas>
+<header><b>Hollis Clockworks</b><button id="snd" aria-pressed="false">Sound off</button></header>
+<main>
+<section data-a="-1" data-b=".09"><h1>Stopped at 4:47.</h1><p>This wall clock came in on Monday. Scroll to open it up with us.</p></section>
+<section data-a=".095" data-b=".228"><h2>Off with the face.</h2><p>Hands first, then the dial. Underneath: one brass plate, and seven parts that have not moved since April.</p></section>
+<section data-a=".232" data-b=".488"><h2>Every part goes back by hand.</h2><p id="partline">Cleaned, checked, oiled, seated.</p><dl><dt>Colour</dt><dd>what the part does</dd><dt style="color:#8a6206">Yellow</dt><dd>stores power</dd><dt style="color:#2f6e5c">Green</dt><dd>passes it on</dd><dt style="color:#4d5aa0">Violet, red</dt><dd>keep time</dd></dl></section>
+<section data-a=".492" data-b=".598"><h2>Wind it.</h2><p>The spring takes the strain. Nothing turns until the balance gets one small push.</p></section>
+<section data-a=".602" data-b=".782"><h2>It runs.</h2><div class="big" id="beats">0</div><p>beats since it started, five every second. Real tooth counts, real speeds.</p><dl><dt>Centre wheel, 80 teeth</dt><dd>1 turn an hour</dd><dt>Fourth wheel, 70 teeth</dt><dd>1 turn a minute</dd><dt>Escape wheel, 15 teeth</dt><dd>1 turn in 6 s</dd></dl><p id="status" role="status" style="margin:14px 0 10px;color:var(--ink);font-weight:600;min-height:3em">Go on. Drag a wheel out.</p><button id="pull">Pull one for me</button></section>
+<section data-a=".786" data-b=".912"><h2>Face on. Hands set.</h2><div class="big" id="now">--:--</div><p>Your time, to the second. It strikes the hour as the hands arrive.</p></section>
+<section data-a=".915" data-b="2"><h2>Bring yours in.</h2><dl><dt>Clean and oil</dt><dd>₹2,400</dd><dt>New mainspring</dt><dd>₹1,100</dd><dt>Full restoration</dt><dd>from ₹7,500</dd></dl><p style="margin-top:14px">Tuesday to Saturday, 10 to 6.</p><button id="book">Book a bench slot</button><small>A fictional shop. Designed and built by Sarthak Sharma, studio.sarthak.</small></section>
+</main>
+<div id="track"></div>
+<script>
+/*@kit*/
+</script>
+<script src="app.js"></script>
+</body></html>

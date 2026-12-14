@@ -1,23 +1,5 @@
 [
  {
-  "slug": "my-style",
-  "name": "My Style",
-  "name_cn": "我的风格",
-  "category": "Graphic & Type",
-  "good_for": [
-   "Use one",
-   "Use two",
-   "Use three"
-  ],
-  "render_path": "css-svg",
-  "tech": [
-   "css-blend",
-   "noise"
-  ],
-  "palette_seeds": [],
-  "status": "wrapped"
- },
- {
   "slug": "archive-lighttable",
   "name": "Archive Light Table",
   "name_cn": "档案看片台",
@@ -869,7 +851,7 @@
    "#B02E22",
    "#F2ECDE"
   ],
-  "status": "wrapped"
+  "status": "demo"
  },
  {
   "slug": "instruction-manual",
@@ -1563,7 +1545,7 @@
    "#8A97D4",
    "#E8472A"
   ],
-  "status": "wrapped"
+  "status": "demo"
  },
  {
   "slug": "printed-long-take",

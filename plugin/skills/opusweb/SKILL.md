@@ -10,3 +10,4 @@ The styles, guides and examples live in the OpusWeb library. This skill fetches 
 1. **Get the library.** Run `sh "<skill base directory>/scripts/setup.sh"`. It prints the library path (default `~/opusweb`); call it `$LIB`.
 2. **Read `$LIB/AGENTS.md` and do what it says**, starting with Start: their own styles first, then finding the style, the one round of questions, the treatment, the build and delivery.
 3. **Never skip `$LIB/DIRECTOR-WEB.md`.** It holds the anti-slop rules that make a page different from a template.
+4. **Deliver only what clears the bar** in `DIRECTOR-WEB.md` §0, checked with `$LIB/tools/qa.py`. No characters with faces or personality unless asked.

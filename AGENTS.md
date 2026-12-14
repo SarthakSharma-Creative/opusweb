@@ -1,6 +1,6 @@
 # OpusWeb: instructions for agents
 
-This library turns art styles into websites. Each `styles/<slug>/` has `STYLE.md` (the source grammar, from Lemo-Opuscar), `WEB-STYLE.md` (the web translation) and `web.json` (tags, render path, palette seeds). Two styles also ship a proven demo in `demo/index.html`: `risograph`, `paper-lantern`. Read a demo before building in a similar render path.
+This library turns art styles into websites. Each `styles/<slug>/` has `STYLE.md` (the source grammar, from Lemo-Opuscar), `WEB-STYLE.md` (the web translation) and `web.json` (tags, render path, palette seeds). Two demos set the quality bar: `ink-wash` (Still Wet) and `precise-mechanism` (Hollis Clockworks, source in `demo/src/`). `risograph`, `paper-lantern` and `pen-plotter` are smaller technique examples. Read a bar demo before building.
 
 | The request | Go to |
 |---|---|
@@ -31,7 +31,7 @@ A style controls **how the site is made**, not what it says. The story, copy and
 
 1. **One round of questions** (only what you cannot infer): subject, audience, the one thing a visitor should do, real content available, must-have sections, language. Max 4 questions, in one message.
 2. **Read** the style's `WEB-STYLE.md`, then the source `STYLE.md` sections it points to, then `DIRECTOR-WEB.md`.
-3. **Treatment** (short, in chat): concept in a sentence, 4-6 named colour tokens, type roles, layout sketch (ASCII), the **one signature interaction**, section list. Then review it against the anti-slop rules and say what you changed.
-4. **Build** per `TECHNIQUE-WEB.md`. Output: `./opusweb-sites/<name>/index.html` (one self-contained file unless the project needs more).
-5. **Critique**: screenshot at 1440 and 390 wide if a browser tool exists, check the quality gate in `DIRECTOR-WEB.md`, fix, then deliver.
+3. **Treatment** (short, in chat): concept in a sentence, 4-6 colour tokens, type roles, the **one signature interaction**, and a **beat sheet**: scroll range, what is on screen, what changes, the words. Include how it breaks, heals and ends. Check it against `DIRECTOR-WEB.md` §0 and §3.
+4. **Build** per `TECHNIQUE-WEB.md`, reusing `craft/kit.js`, in this order: ground and backgrounds, then the objects, then motion, then interaction and words. Look at it after each layer. Output: `./opusweb-sites/<name>/index.html` (one self-contained file unless the project needs more).
+5. **Critique**: run `tools/qa.py`, open both contact sheets, do the passes in `DIRECTOR-WEB.md` §10, test the break-and-heal by hand, then deliver.
 6. **Deliver** with the path, how to open it, what the signature interaction is, and one line on what could go further. No long recap.

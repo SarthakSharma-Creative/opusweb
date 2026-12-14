@@ -2,11 +2,24 @@
 
 You are not filling a template. You are making one object with one set of physical rules, and the visitor moves through it.
 
+## 0. The bar (every site clears all of it)
+Reference demos: `styles/ink-wash/demo` (Still Wet) and `styles/precise-mechanism/demo` (Hollis Clockworks). Open one before building.
+
+1. **A real subject.** A concrete business, object or process with true facts, numbers and prices (say so if fictional). Never a page about the style or the tool.
+2. **Scroll is a story.** A beat sheet with a before, a making, a working state and a payoff. Open on a tension ("Stopped at 4:47"), end on its resolution plus the one action.
+3. **The thing gets made or changes state** in front of the visitor: painted, assembled, opened, grown. Not scenery that pans.
+4. **Break it.** The visitor can damage or take apart the thing. The world shows the consequence in its own physics, then heals. Always offer a button for the same action.
+5. **It is alive and true.** Mechanisms turn by their real ratios, clocks tell real time, strokes follow real stroke order.
+6. **No dead scroll.** Every stretch changes something and has words or a clear subject on screen.
+7. **Finale.** The last screen is the best frame on the site, with something that only happens there (a strike, a take-off, a seal).
+
+Characters with faces, voices or personality are **not** part of the bar. Add them only if the user asks.
+
 ## 1. Commit to the style's physics
 Decide **what the site is made of** (paper layers, ink plates, glass, light, wire, pixels) and **how light and motion behave in it**. Every component must be makeable from that material. If a button, card or nav cannot be built from the material, redesign it until it can. Never paint the style on top of a generic layout.
 
-## 2. Spend boldness in one place
-One **signature interaction** is the memorable thing (a lamp you hold, plates you slip, a sheet you draw on). Everything else is quiet and disciplined. Cut any decoration that does not serve the subject.
+## 2. One world, one rule of physics
+One **signature interaction** is what people remember (a lamp you hold, plates you slip, a wheel you pull). Richness comes from depth inside that one world, not from unrelated effects. Cut any decoration that does not serve the subject.
 
 ## 3. Anti-slop: reject on sight
 These are the marks of generated pages. They are allowed only when the style or the user's brief demands them.
@@ -26,7 +39,8 @@ Rules, borders, labels and numbers must encode something real. No divider "for r
 Decide the camera: fly-through, pan over a sheet, page turn, zoom into detail, or none (a still, studied composition). Pointer can be light, tool, wind or attention. Phone: pointer events, touch drag and gyro are fallbacks; the site must work with only scroll and tap.
 
 ## 6. Motion law
-- Automatic motion: **one** orchestrated entrance, plus at most one slow ambient motion. Everything else answers a user action and shows what changed.
+- Motion that belongs to the subject (a running mechanism, drawn grass swaying, a bird leaving) is welcome. Motion that decorates is not. Everything else answers scroll or the pointer and shows what changed.
+- Scroll has weight: follow it with damping (`Kit.scroller`), and keep it reversible.
 - Easing and weight come from the material: paper is quick and light, ink is slow and wet, glass is smooth, pixels step.
 - Motion is never required to read the content. Honour `prefers-reduced-motion` with a calm, equivalent state.
 
@@ -46,7 +60,8 @@ Optional, opt-in, off by default, never autoplay. If used, build it with WebAudi
 - Light and dark: decide per style whether the artwork follows the system theme or is a fixed lit object; UI chrome always follows tokens.
 - 60 fps on a mid phone: cap canvas DPR at 2, pause when the tab is hidden, no layout thrash.
 - No console errors, no external image or script outside the allowed hosts, file under 2 MB unless assets demand more.
+- `python3 $LIB/tools/qa.py index.html` reports no page errors, no sideways overflow, no dead stops; you have looked at both contact sheets.
 - The style's own **pitfalls** in `WEB-STYLE.md` all pass.
 
-## 10. Critique pass
-Before delivery, look at it like a client who rejected the last proposal for being templated. Name the one weakest part and fix it. Then remove one accessory.
+## 10. Critique passes (at least two)
+Look at it like a client who rejected the last proposal for being templated. Compare the contact sheet side by side with a reference demo. Name the weakest frame and fix it; re-shoot. Check: the subject fills the frame, text sits on clean ground, nothing is tiny in empty space. Then remove one accessory.

@@ -55,7 +55,7 @@ TRANSLATE = """| Film grammar (STYLE.md) | Becomes on the web |
 index, jsonl = [], []
 for d in sorted((src / "styles").iterdir()):
     sj, sm = d / "style.json", d / "STYLE.md"
-    if not (sj.exists() and sm.exists()): continue
+    if d.name == "my-style" or not (sj.exists() and sm.exists()): continue   # my-style is a template, not a style
     meta, md = json.loads(sj.read_text()), sm.read_text()
     s, slug = sections(md), meta["slug"]
     title = md.splitlines()[0].lstrip("# ").replace(" — Style Prompt", "").strip()
@@ -68,7 +68,7 @@ for d in sorted((src / "styles").iterdir()):
     shutil.copy(sj, o / "film.json")
     web = {"slug": slug, "name": meta["en"], "name_cn": meta.get("cn", ""), "category": meta.get("category_en", ""),
            "good_for": meta.get("uses", []), "render_path": path, "tech": tags, "palette_seeds": pal,
-           "status": "wrapped"}
+           "status": "demo" if (out / "styles" / d.name / "demo").exists() else "wrapped"}
     (o / "web.json").write_text(json.dumps(web, ensure_ascii=False, indent=1))
     L = [f"# {title}: Web Style", "", f"> {quote[0] if quote else meta.get('line','')}", "",
          f"**Category:** {meta.get('category_en','')} · **Good for:** {', '.join(meta.get('uses', []))} · **Render path:** `{path}`"
@@ -83,6 +83,8 @@ for d in sorted((src / "styles").iterdir()):
           "- One self-contained `.html` file unless the project needs more. Scroll = camera, pointer = hand/light/tool, unless this style says otherwise.",
           "- Respect `prefers-reduced-motion`, keep keyboard focus visible, keep text readable on the surface.",
           "- Film-only items (frame counts, TTS, mux, mp4) do not apply. Ignore §10 Engine.", ""]
+    if (o / "demo").exists():
+        L += ["## Proven demo", "`demo/index.html` is a working example. Read it before building in this style.", ""]
     (o / "WEB-STYLE.md").write_text("\n".join(L))
     index.append(f"| {meta.get('num','')} | [{meta['en']}](styles/{slug}/WEB-STYLE.md) | {meta.get('category_en','')} | {path} | {', '.join(meta.get('uses', []))} |")
     jsonl.append(web)

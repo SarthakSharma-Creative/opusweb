@@ -8,6 +8,25 @@
 ## Output
 One self-contained `index.html`: CSS and JS inline, images as inline SVG or `data:` URIs. Scripts only from `cdnjs.cloudflare.com` or `cdn.jsdelivr.net/npm/`, **pinned to an exact version at least two weeks old**. Fonts from Google Fonts with a real fallback stack. No other hosts.
 
+## The craft kit (`craft/kit.js`)
+Inline it with `tools/build.py src/page.html index.html` (`/*@kit*/` marker; `src/app.js` is inlined too).
+
+| Call | Use |
+|---|---|
+| `Kit.scroller(rate)` → `.step(dt)` | weighted 0..1 story time |
+| `Kit.track([[p,{..}],..])(p)` | camera and state keyframes |
+| `Kit.seg(p,a,b)`, `ease`, `smoother`, `back` | staging a beat |
+| `Kit.spring(state,target,dt)` | anything with weight |
+| `Kit.tamper(el,{pick,onGrab,onDrop,onHome,wait})` | drag to break, consequence, heal; `.pull()` for the button |
+| `Kit.audio()` | opt-in ticks and bell |
+
+## Patterns that carry the bar demos
+- **Everything is a function of p** (plus a clock for running things), so scrolling back is free.
+- **Fake depth beats a 3D library** for flat parts: affine tilt (`y*cos t - z*sin t`), extrude by stacking the same `Path2D`, one soft shadow. See `slab()` in the clockworks demo.
+- **State is colour**: grey until it does its job, colour when it does, grey again when the break reaches it.
+- **Words live on clean ground**: paint a fade behind the text column when art can pass under it; on phones use a bottom card.
+- **Draw, do not fade**: reveal strokes along their path, parts fly to their seat.
+
 ## Tokens
 ```css
 :root{--paper:#…;--ink:#…;--accent:#…;color-scheme:light}
