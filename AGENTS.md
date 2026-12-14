@@ -1,6 +1,6 @@
 # OpusWeb: instructions for agents
 
-This library turns art styles into websites. Each `styles/<slug>/` has `STYLE.md` (the source grammar, from Lemo-Opuscar), `WEB-STYLE.md` (the web translation) and `web.json` (tags, render path, palette seeds). Two demos set the quality bar: `ink-wash` (Still Wet) and `precise-mechanism` (Hollis Clockworks, source in `demo/src/`). `risograph`, `paper-lantern` and `pen-plotter` are smaller technique examples. Read a bar demo before building.
+This library turns art styles into websites. Each `styles/<slug>/` has `STYLE.md` (the source grammar, from Lemo-Opuscar), `WEB-STYLE.md` (the web translation) and `web.json` (tags, render path, palette seeds). Two demos set the quality bar: `ink-wash` (Still Wet) `precise-mechanism` (Hollis Clockworks) and `lidar-survey` (Kesar Baoli, raw WebGL2); sources in `demo/src/`. `risograph`, `paper-lantern` and `pen-plotter` are smaller technique examples. Read a bar demo before building.
 
 | The request | Go to |
 |---|---|

@@ -34,7 +34,8 @@ For other agents, copy `plugin/skills/opusweb/` into their skills folder and set
 The bar:
 - `styles/ink-wash/demo/index.html`: **Still Wet**, three brushes paint an ink maker's site; smudge it and they repaint.
 - `styles/precise-mechanism/demo/index.html`: **Hollis Clockworks**, a wall clock opened, rebuilt and run on real tooth ratios; pull a wheel and the power drains from there on.
+- `styles/lidar-survey/demo/index.html`: **Kesar Baoli Survey**, a stepwell scanned by real ray casting; move a station and the shadows move.
 
 Technique examples: `risograph`, `paper-lantern`, `pen-plotter`.
 
-Status: all 100 styles are wrapped; 5 have demos.
+Status: all 100 styles are wrapped; 6 have demos.

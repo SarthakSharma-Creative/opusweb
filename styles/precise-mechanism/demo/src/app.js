@@ -112,7 +112,7 @@ function label(){if(p<.24||p>.48)return;const i=clamp(Math.floor((p-.235)/.033),
 const sections=[...document.querySelectorAll("section")];let lastLine=-1;
  const partName=t=>t.id==="fork"?"pallet fork":t.id==="barrel"?"barrel":t.id==="balance"?"balance":t.id+" wheel";
 function words(){const st=$("#status");if(p>.6){const s=tamper.broken&&broke?`No ${partName(broke)}, no time. Everything after it has stopped.`:"Go on. Drag a wheel out.";if(st.textContent!==s)st.textContent=s}
- for(const s of sections){const a=+s.dataset.a,b=+s.dataset.b,o=Math.min(seg(p,a-.012,a+.008),1-seg(p,b-.008,b+.012));s.style.opacity=o;s.style.visibility=o>0?"visible":"hidden";s.style.pointerEvents=o>.5?"":"none"}
+ for(const s of sections){const a=+s.dataset.a,b=+s.dataset.b,o=Math.min(seg(p,a-.002,a+.012),1-seg(p,b-.012,b+.002));s.style.opacity=o;s.style.visibility=o>0?"visible":"hidden";s.style.pointerEvents=o>.5?"":"none"}
  const i=clamp(Math.floor((p-.235)/.033),0,6);if(i!==lastLine){lastLine=i;$("#partline").textContent=train[i].job}
  if(p>.6){$("#beats").textContent=Math.floor(Math.max(0,beat-woke)).toLocaleString("en-IN")}if(p>.78){const d=new Date();$("#now").textContent=`${d.getHours()%12||12}:${String(d.getMinutes()).padStart(2,"0")}`}}
 function cross(x){return prevP<x&&p>=x}

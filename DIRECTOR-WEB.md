@@ -13,6 +13,8 @@ Reference demos: `styles/ink-wash/demo` (Still Wet) and `styles/precise-mechanis
 6. **No dead scroll.** Every stretch changes something and has words or a clear subject on screen.
 7. **Finale.** The last screen is the best frame on the site, with something that only happens there (a strike, a take-off, a seal).
 
+Library demos (not users' sites) name their style on the page: a small, quiet `Style: <name>`.
+
 Characters with faces, voices or personality are **not** part of the bar. Add them only if the user asks.
 
 ## 1. Commit to the style's physics

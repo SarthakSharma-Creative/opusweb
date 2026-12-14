@@ -24,7 +24,7 @@ small{display:block;color:var(--mut);margin-top:16px;font-size:13px}
 @media (max-width:860px){section{left:20px;right:20px;width:auto;top:auto;bottom:calc(20px + env(safe-area-inset-bottom,0px));translate:none;background:color-mix(in srgb,var(--ground) 92%,transparent);border:2px solid var(--ink);border-radius:12px;padding:16px}h1{font-size:34px}h2{font-size:26px}p{font-size:14px;margin-bottom:8px}dl{font-size:13px;gap:2px 16px}.big{font-size:40px}small{font-size:11px;margin-top:8px}header{padding-left:16px;padding-right:16px}}
 </style></head><body>
 <canvas id="c" role="img" aria-label="A stopped wall clock is opened, rebuilt wheel by wheel and set running as you scroll"></canvas>
-<header><b>Hollis Clockworks</b><button id="snd" aria-pressed="false">Sound off</button></header>
+<header><b>Hollis Clockworks<span style="display:block;font-size:12px;font-weight:400;color:var(--mut)">Style: Color-Coded Mechanism</span></b><button id="snd" aria-pressed="false">Sound off</button></header>
 <main>
 <section data-a="-1" data-b=".09"><h1>Stopped at 4:47.</h1><p>This wall clock came in on Monday. Scroll to open it up with us.</p></section>
 <section data-a=".095" data-b=".228"><h2>Off with the face.</h2><p>Hands first, then the dial. Underneath: one brass plate, and seven parts that have not moved since April.</p></section>
@@ -192,7 +192,7 @@ function label(){if(p<.24||p>.48)return;const i=clamp(Math.floor((p-.235)/.033),
 const sections=[...document.querySelectorAll("section")];let lastLine=-1;
  const partName=t=>t.id==="fork"?"pallet fork":t.id==="barrel"?"barrel":t.id==="balance"?"balance":t.id+" wheel";
 function words(){const st=$("#status");if(p>.6){const s=tamper.broken&&broke?`No ${partName(broke)}, no time. Everything after it has stopped.`:"Go on. Drag a wheel out.";if(st.textContent!==s)st.textContent=s}
- for(const s of sections){const a=+s.dataset.a,b=+s.dataset.b,o=Math.min(seg(p,a-.012,a+.008),1-seg(p,b-.008,b+.012));s.style.opacity=o;s.style.visibility=o>0?"visible":"hidden";s.style.pointerEvents=o>.5?"":"none"}
+ for(const s of sections){const a=+s.dataset.a,b=+s.dataset.b,o=Math.min(seg(p,a-.002,a+.012),1-seg(p,b-.012,b+.002));s.style.opacity=o;s.style.visibility=o>0?"visible":"hidden";s.style.pointerEvents=o>.5?"":"none"}
  const i=clamp(Math.floor((p-.235)/.033),0,6);if(i!==lastLine){lastLine=i;$("#partline").textContent=train[i].job}
  if(p>.6){$("#beats").textContent=Math.floor(Math.max(0,beat-woke)).toLocaleString("en-IN")}if(p>.78){const d=new Date();$("#now").textContent=`${d.getHours()%12||12}:${String(d.getMinutes()).padStart(2,"0")}`}}
 function cross(x){return prevP<x&&p>=x}
