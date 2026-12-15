@@ -34,5 +34,5 @@ A style controls **how the site is made**, not what it says. The story, copy and
 2. **Read** the style's `WEB-STYLE.md`, then the source `STYLE.md` sections it points to, then `DIRECTOR-WEB.md`.
 3. **Treatment** (short, in chat): concept in a sentence, 4-6 colour tokens, type roles, the **one signature interaction**, and a **beat sheet**: scroll range, what is on screen, what changes, the words. Include how it breaks, heals and ends. Check it against `DIRECTOR-WEB.md` §0 and §3.
 4. **Build** per `TECHNIQUE-WEB.md`, reusing `craft/kit.js`, in this order: ground and backgrounds, then the objects, then motion, then interaction and words. Look at it after each layer. Output: `./opusweb-sites/<name>/index.html` (one self-contained file unless the project needs more).
-5. **Critique**: run `tools/qa.py`, open both contact sheets, do the passes in `DIRECTOR-WEB.md` §10, test the break-and-heal by hand, then deliver.
+5. **Critique**: run `tools/check_all.py` until it says ok, then `tools/qa.py`, open both contact sheets, do the passes in `DIRECTOR-WEB.md` §10, test the break-and-heal by hand, then deliver.
 6. **Deliver** with the path, how to open it, what the signature interaction is, and one line on what could go further. No long recap.

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Carrow Rock Light</title>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Hanken+Grotesk:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b1523;--fg:#f6eedb;--mut:#b9c6d2;--acc:#ffc766;--panel:rgba(14,26,42,.8);color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 16px/1.55 "Hanken Grotesk",system-ui,sans-serif}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:pan-y}
+#track{height:900vh}
+header{position:fixed;z-index:2;left:0;right:0;top:0;display:flex;justify-content:space-between;align-items:center;padding:calc(14px + env(safe-area-inset-top,0px)) 24px 10px;pointer-events:none}
+header>*{pointer-events:auto}header b{font-weight:600;font-size:18px}header b span{display:block;font-size:12px;font-weight:400;color:var(--mut)}
+button{font:600 15px "Hanken Grotesk",system-ui,sans-serif;background:var(--panel);color:var(--fg);border:1px solid var(--mut);border-radius:6px;padding:0 16px;min-height:44px;cursor:pointer}
+button:hover{border-color:var(--fg)}button:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+button.go{background:var(--acc);color:#1a1408;border-color:var(--acc)}
+section{position:fixed;z-index:1;left:clamp(20px,5vw,72px);top:50%;width:min(390px,32vw);translate:0 -50%;opacity:0;visibility:hidden;pointer-events:none}
+section button{pointer-events:auto}
+h1,h2{margin:0 0 14px;font-family:Newsreader,Georgia,serif;font-weight:500;line-height:1.05;font-size:clamp(36px,4.1vw,60px)}
+h2{font-size:clamp(30px,3.2vw,46px)}p{margin:0 0 14px;color:var(--mut);max-width:36ch}
+.num{font-family:Newsreader,Georgia,serif;font-size:clamp(44px,5vw,76px);line-height:1;color:var(--acc);font-variant-numeric:tabular-nums;margin-bottom:6px}
+dl{display:grid;grid-template-columns:auto auto;gap:6px 26px;justify-content:start;margin:0 0 14px;font-variant-numeric:tabular-nums}dt{color:var(--mut)}dd{margin:0;font-weight:600}
+small{display:block;color:var(--mut);font-size:13px;margin-top:14px}
+section::before{content:'';position:absolute;inset:-50px -70px -50px -90px;z-index:-1;background:radial-gradient(closest-side,rgba(8,14,26,.88),rgba(8,14,26,0))}
+@media (max-width:860px){header{padding-left:16px;padding-right:16px}section{left:16px;right:16px;width:auto;top:auto;bottom:calc(16px + env(safe-area-inset-bottom,0px));translate:none;background:rgba(10,20,34,.93);border:1px solid #3d5368;border-radius:12px;padding:14px}section::before{display:none}h1{font-size:30px}h2{font-size:26px}p{font-size:14px;margin-bottom:8px;max-width:none}.num{font-size:34px}dl{font-size:13px;gap:2px 16px;margin-bottom:8px}small{font-size:11px;margin-top:6px}}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style></head><body>
+<canvas id="c" role="img" aria-label="A storm-lashed lighthouse station cut open floor by floor: the boat store, the kitchen, the watch room and the lantern, working from dusk to dawn"></canvas>
+<header><b>Carrow Rock Light<span>Style: Isometric Picture Book, storm-lit</span></b><button id="snd" aria-pressed="false">Sound off</button></header>
+<main>
+<section data-a="-1" data-b="0.085"><h1>Light it before the dark does.</h1><p>Four people, one lens, one night of gale. Scroll from 4:20 in the afternoon.</p></section>
+<section data-a="0.09" data-b="0.215"><div class="num">16:41</div><h2>Light the lamp.</h2><p>At sunset the keeper warms the vaporiser, pumps the paraffin up to pressure and lights the mantle. The lens turns and the beam sweeps the sea.</p></section>
+<section data-a="0.22" data-b="0.355"><div class="num">19:00</div><h2>Wind the weights.</h2><p id="wind">A falling weight turns the lens. It runs down in about two hours, so someone cranks it back up. Miss a winding and the beam stops sweeping and stares.</p></section>
+<section data-a="0.36" data-b="0.485"><div class="num">21:30</div><h2>Soup, then the log.</h2><p>The night is split into watches. Whoever is off eats at the range while the barometer falls upstairs.</p></section>
+<section data-a="0.49" data-b="0.65"><div class="num">00:10</div><h2>Do not open the lantern door.</h2><p id="status" role="status">Tap the button. See what a gale does to a flame.</p><button id="brk">Open the lantern door</button></section>
+<section data-a="0.655" data-b="0.835"><div class="num">03:10</div><h2>A ship counts our flashes.</h2><p>Every light has its own pattern. Her mate times it with a watch, finds it on the chart and knows which rock he is passing. Meanwhile paraffin comes up by hand.</p></section>
+<section data-a="0.84" data-b="0.935"><div class="num">06:50</div><h2>Put it out.</h2><p>The lamp is snuffed and curtains go round the lens. Sun through glass can start a fire.</p></section>
+<section data-a="0.945" data-b="2"><div class="num">07:10</div><h2>Light out. Log signed.</h2><dl><dt>Lit</dt><dd>16:41</dd><dt>Out</dt><dd>06:50</dd><dt>Flashes</dt><dd>about 10,300</dd><dt>Door opened</dt><dd id="opened">0 times</dd></dl><button class="go" id="sign">Sign the log</button><small>A fictional station. The relief boat is due at nine.</small></section>
+</main>
+<div id="track"></div>
+<script>
+/*@kit*/
+/*@iso*/
+</script>
+<script src="app.js"></script>
+</body></html>

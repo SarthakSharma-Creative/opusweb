@@ -26,6 +26,7 @@ For other agents, copy `plugin/skills/opusweb/` into their skills folder and set
 | `MY-STYLES.md` | Fork or invent your own styles |
 | `craft/kit.js` | Scroll story, keyframes, break-and-heal, sound |
 | `craft/iso.js`, `craft/starter/`, `tools/new.py` | 2.5D pen, jointed workers, a starter that runs |
+| `tools/check_all.py`, `tools/new.py` | Bug sweep over any page; start blank or fork a demo (`--list`) |
 | `ONE-PROMPT.md` | How a short request becomes a finished site |
 | `tools/qa.py`, `tools/build.py` | Visual check across the scroll; inline the kit |
 | `styles/<slug>/` | `WEB-STYLE.md`, `web.json`, source `STYLE.md`, and `demo/` where one exists |
@@ -33,6 +34,8 @@ For other agents, copy `plugin/skills/opusweb/` into their skills folder and set
 | `tools/build_web_styles.py` | Regenerates the web layer from the film library |
 
 ## Demos
+
+- `styles/isometric-picture-book/demo-lighthouse/index.html`: **Carrow Rock Light**, four people keep a lighthouse through one gale; open the lantern door and the beam shudders. Built by a fresh session from one line.
 
 - `styles/isometric-picture-book/demo-tea-stall/index.html`: **Bakul Lane Cha**, a Kolkata tea stall from 4 am coal to the morning rush; knock the kettle and it gets caught. Built by a fresh session from one line using `ONE-PROMPT.md`.
 
