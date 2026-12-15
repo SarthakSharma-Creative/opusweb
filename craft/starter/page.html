@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>__NAME__</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Hanken+Grotesk:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#141a3a;--fg:#fff4e2;--mut:#c9bcd0;--acc:#ffbe5c}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif}
+canvas{position:fixed;inset:0;width:100vw;height:100vh}#track{height:850vh}
+header{position:fixed;top:12px;left:12px;right:12px;display:flex;justify-content:space-between;align-items:start;z-index:2}header small{display:block;font-size:11px;color:var(--mut)}
+button{font:600 13px "Hanken Grotesk",system-ui;background:rgba(30,24,52,.75);color:var(--fg);border:1px solid #6c5f8c;border-radius:5px;padding:9px 14px;cursor:pointer}
+section{position:fixed;left:36px;top:50%;transform:translateY(-50%);width:min(320px,30vw);opacity:0;visibility:hidden;z-index:1;text-shadow:0 1px 12px rgba(10,8,30,.9)}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:400;line-height:1.1;margin:0 0 14px}h1{font-size:clamp(30px,3.4vw,50px)}h2{font-size:clamp(22px,2.2vw,32px)}
+p{color:var(--mut);margin:0 0 12px;font-size:14px}.num{font:clamp(44px,5vw,72px) Fraunces,Georgia,serif;color:var(--acc)}
+@media (max-width:860px){section{left:12px;right:12px;width:auto;top:auto;bottom:12px;transform:none;background:rgba(24,20,48,.92);border:1px solid #574a72;border-radius:12px;padding:14px}.num{font-size:34px}}
+</style></head><body>
+<canvas id="c" role="img" aria-label="__DESCRIBE THE SCENE__"></canvas>
+<header><div><b>__NAME__</b><small>Style: __STYLE__</small></div><button id="snd" aria-pressed="false">Sound off</button></header>
+<main>
+<section data-a="-1" data-b=".16"><h1>__One true sentence.__</h1><p>__What to do: scroll.__</p></section>
+<section data-a=".18" data-b=".4"><div class="num">__1__</div><h2>__First room.__</h2><p>__A real fact.__</p></section>
+<section data-a=".42" data-b=".66"><div class="num">__2__</div><h2>__The trouble.__</h2><p id="status" role="status">__Invite them to break it.__</p><button id="break">__Break it__</button></section>
+<section data-a=".68" data-b=".86"><div class="num">__3__</div><h2>__Second room.__</h2><p>__A real fact.__</p></section>
+<section data-a=".88" data-b="2"><h2>__Finale.__</h2><button>__The one action__</button><p>__Fictional or real, say which.__</p></section>
+</main>
+<div id="track"></div>
+<script>
+/*@kit*/
+/*@iso*/
+</script>
+<script src="app.js"></script>
+</body></html>

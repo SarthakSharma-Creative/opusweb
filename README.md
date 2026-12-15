@@ -25,12 +25,17 @@ For other agents, copy `plugin/skills/opusweb/` into their skills folder and set
 | `TECHNIQUE-WEB.md` | Render paths, recipes, performance, testing |
 | `MY-STYLES.md` | Fork or invent your own styles |
 | `craft/kit.js` | Scroll story, keyframes, break-and-heal, sound |
+| `craft/iso.js`, `craft/starter/`, `tools/new.py` | 2.5D pen, jointed workers, a starter that runs |
+| `ONE-PROMPT.md` | How a short request becomes a finished site |
 | `tools/qa.py`, `tools/build.py` | Visual check across the scroll; inline the kit |
 | `styles/<slug>/` | `WEB-STYLE.md`, `web.json`, source `STYLE.md`, and `demo/` where one exists |
 | `styles/INDEX.md` | All styles, searchable table |
 | `tools/build_web_styles.py` | Regenerates the web layer from the film library |
 
 ## Demos
+
+- `styles/isometric-picture-book/demo/index.html`: **Ladder Lane Bakery**, five floors working from 3 am to opening; open the oven and the loaves slump.
+- `styles/stained-glass/demo/index.html`: **Saint Lume Glassworks**, a rose window leaded and lit by sunrise; smash panes and they heal.
 The bar:
 - `styles/ink-wash/demo/index.html`: **Still Wet**, three brushes paint an ink maker's site; smudge it and they repaint.
 - `styles/precise-mechanism/demo/index.html`: **Hollis Clockworks**, a wall clock opened, rebuilt and run on real tooth ratios; pull a wheel and the power drains from there on.
@@ -38,4 +43,4 @@ The bar:
 
 Technique examples: `risograph`, `paper-lantern`, `pen-plotter`.
 
-Status: all 100 styles are wrapped; 6 have demos.
+Status: all 100 styles are wrapped; 8 have demos.

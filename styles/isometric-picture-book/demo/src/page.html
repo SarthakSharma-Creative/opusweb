@@ -1,0 +1,42 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ladder Lane Bakery</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500&family=Hanken+Grotesk:wght@400;600&display=swap">
+<style>
+:root{--bg:#141a3a;--fg:#fff4e2;--mut:#c9bcd0;--acc:#ffbe5c;--panel:rgba(30,24,52,.75);color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 16px/1.55 "Hanken Grotesk",system-ui,sans-serif}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:pan-y}
+#track{height:850vh}
+header{position:fixed;z-index:2;left:0;right:0;top:0;display:flex;justify-content:space-between;align-items:center;padding:calc(14px + env(safe-area-inset-top,0px)) 24px 10px;pointer-events:none}
+header>*{pointer-events:auto}header b{font-weight:600;font-size:18px}header b span{display:block;font-size:12px;font-weight:400;color:var(--mut)}
+button{font:600 15px "Hanken Grotesk",system-ui,sans-serif;background:var(--panel);color:var(--fg);border:1px solid var(--mut);border-radius:6px;padding:0 16px;min-height:44px;cursor:pointer}
+button:hover{border-color:var(--fg)}button:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+section{position:fixed;z-index:1;left:clamp(20px,5vw,72px);top:50%;width:min(390px,32vw);translate:0 -50%;opacity:0;visibility:hidden;pointer-events:none}
+section button{pointer-events:auto}
+h1,h2{margin:0 0 14px;font-family:Fraunces,Georgia,serif;font-weight:500;line-height:1.04;font-size:clamp(36px,4.1vw,62px)}
+h2{font-size:clamp(30px,3.2vw,48px)}p{margin:0 0 14px;color:var(--mut);max-width:36ch}
+.num{font-family:Fraunces,Georgia,serif;font-size:clamp(56px,7.5vw,112px);line-height:1;color:var(--acc);font-variant-numeric:tabular-nums}
+dl{display:grid;grid-template-columns:auto auto;gap:6px 26px;justify-content:start;margin:0 0 14px;font-variant-numeric:tabular-nums}dt{color:var(--mut)}dd{margin:0;font-weight:600}
+small{display:block;color:var(--mut);font-size:13px;margin-top:14px}
+@media (max-width:860px){header{padding-left:16px;padding-right:16px}section{left:18px;right:18px;width:auto;top:auto;bottom:calc(16px + env(safe-area-inset-bottom,0px));translate:none}h1{font-size:34px}h2{font-size:28px}p{font-size:14px;margin-bottom:8px}.num{font-size:48px}dl{font-size:13px;gap:2px 16px}small{font-size:11px;margin-top:6px}}
+section::before{content:'';position:absolute;inset:-50px -70px -50px -90px;z-index:-1;background:radial-gradient(closest-side,rgba(16,14,40,.85),rgba(16,14,40,0))}
+.num{font-size:clamp(44px,5vw,76px)!important;margin-bottom:6px}
+@media (max-width:860px){section{background:rgba(24,20,48,.92);border:1px solid #574a72;border-radius:12px;padding:14px}section::before{display:none}.num{font-size:34px!important}}</style></head><body>
+<canvas id="c" role="img" aria-label="A narrow bakery cut open floor by floor, working through the night from 3 am until it opens at 7"></canvas>
+<header><b>Ladder Lane Bakery<span>Style: Isometric Picture Book</span></b><button id="snd" aria-pressed="false">Sound off</button></header>
+<main>
+<section data-a="-1" data-b="0.085"><h1>Somebody is awake for your bread.</h1><p>Five floors, one oven, four hours. Scroll from three in the morning.</p></section>
+<section data-a="0.09" data-b="0.2"><div class="num">3:00</div><h2>The lamp upstairs.</h2><p>The starter was fed at nine last night. By now it has doubled and smells sour and sweet.</p></section>
+<section data-a="0.205" data-b="0.32"><div class="num">3:20</div><h2>Flour comes up.</h2><p>Stone-ground wheat from the cellar, hoisted through the hatch. Twelve kilos a sack.</p></section>
+<section data-a="0.325" data-b="0.45"><div class="num">3:45</div><h2>Fold, rest, fold.</h2><p>Flour, water, salt, starter. Four sets of folds, then the dough is left alone to rise.</p></section>
+<section data-a="0.455" data-b="0.575"><div class="num">5:30</div><h2>Into the fire.</h2><dl><dt>Oven floor</dt><dd id="temp">230°C</dd><dt>Bake</dt><dd>35 minutes</dd><dt>First 15</dt><dd>with steam</dd></dl><p>Steam keeps the skin soft long enough for the loaf to rise.</p></section>
+<section data-a="0.58" data-b="0.7"><div class="num">6:05</div><h2>Do not open the door.</h2><p id="status" role="status">Tap the oven. See what a cold draught does to a rising loaf.</p><button id="open">Open it anyway</button></section>
+<section data-a="0.705" data-b="0.83"><div class="num">6:40</div><h2>The shelves fill.</h2><p>Loaves ride up from the bakehouse while they are still crackling.</p></section>
+<section data-a="0.855" data-b="2"><div class="num">7:00</div><h2>Door is open.</h2><dl><dt>Country loaf</dt><dd>₹220</dd><dt>Sesame ring</dt><dd>₹90</dd><dt>Cardamom bun</dt><dd>₹70</dd></dl><button id="book">Hold me a loaf</button><small>A fictional bakery. Designed and built by Sarthak Sharma, studio.sarthak.</small></section>
+</main>
+<div id="track"></div>
+<script>
+/*@kit*/
+/*@iso*/
+</script>
+<script src="app.js"></script>
+</body></html>

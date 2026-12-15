@@ -1,9 +1,10 @@
 # OpusWeb: instructions for agents
 
-This library turns art styles into websites. Each `styles/<slug>/` has `STYLE.md` (the source grammar, from Lemo-Opuscar), `WEB-STYLE.md` (the web translation) and `web.json` (tags, render path, palette seeds). Two demos set the quality bar: `ink-wash` (Still Wet) `precise-mechanism` (Hollis Clockworks) and `lidar-survey` (Kesar Baoli, raw WebGL2); sources in `demo/src/`. `risograph`, `paper-lantern` and `pen-plotter` are smaller technique examples. Read a bar demo before building.
+This library turns art styles into websites. Each `styles/<slug>/` has `STYLE.md` (the source grammar, from Lemo-Opuscar), `WEB-STYLE.md` (the web translation) and `web.json` (tags, render path, palette seeds). These demos set the quality bar: `isometric-picture-book` (Ladder Lane Bakery, the 2.5D default), `ink-wash` (Still Wet), `precise-mechanism` (Hollis Clockworks), `lidar-survey` (Kesar Baoli, raw WebGL2) and `stained-glass` (Saint Lume); sources in `demo/src/`. `risograph`, `paper-lantern` and `pen-plotter` are smaller technique examples. Read a bar demo before building.
 
 | The request | Go to |
 |---|---|
+| **A short request, no details** ("make a site for X") | [`ONE-PROMPT.md`](ONE-PROMPT.md): build without asking |
 | Any request: first look at the user's own styles | **Start** below |
 | A site for the user's topic (the normal case) | **Style and story**, **Workflow** below |
 | "Which styles are there?" / no style chosen | **Finding the style** below |

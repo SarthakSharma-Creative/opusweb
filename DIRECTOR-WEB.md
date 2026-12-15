@@ -20,6 +20,8 @@ Characters with faces, voices or personality are **not** part of the bar. Add th
 ## 1. Commit to the style's physics
 Decide **what the site is made of** (paper layers, ink plates, glass, light, wire, pixels) and **how light and motion behave in it**. Every component must be makeable from that material. If a button, card or nav cannot be built from the material, redesign it until it can. Never paint the style on top of a generic layout.
 
+**Depth and detail by default.** Prefer 2.5D or 3D, rooms dense with objects, people who visibly do the work (hands on the thing), and several things moving on their own. A flat or sparse page is not at the bar.
+
 ## 2. One world, one rule of physics
 One **signature interaction** is what people remember (a lamp you hold, plates you slip, a wheel you pull). Richness comes from depth inside that one world, not from unrelated effects. Cut any decoration that does not serve the subject.
 
