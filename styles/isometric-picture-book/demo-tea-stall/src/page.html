@@ -1,0 +1,47 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bakul Lane Cha</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Hind+Siliguri:wght@400;600&display=swap">
+<style>
+:root{--bg:#10142f;--fg:#fff1d6;--mut:#d3c4cf;--acc:#ffb627;--panel:rgba(28,20,40,.82);color-scheme:dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10142f}}
+:root[data-theme="dark"]{--bg:#10142f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 16px/1.55 "Hind Siliguri",system-ui,sans-serif}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:pan-y}
+#track{height:1000vh}
+header{position:fixed;z-index:2;left:0;right:0;top:0;display:flex;justify-content:space-between;align-items:center;padding:calc(14px + env(safe-area-inset-top,0px)) 24px 10px;pointer-events:none}
+header>*{pointer-events:auto}header b{font-family:"Alfa Slab One",Georgia,serif;font-weight:400;font-size:19px;letter-spacing:.02em}header b span{display:block;font-family:"Hind Siliguri",system-ui,sans-serif;font-size:12px;font-weight:400;color:var(--mut);letter-spacing:0}
+#clock{font:600 22px "Hind Siliguri",system-ui,sans-serif;font-variant-numeric:tabular-nums;color:var(--acc);margin-right:18px}
+.right{display:flex;align-items:center}
+button{font:600 15px "Hind Siliguri",system-ui,sans-serif;background:var(--panel);color:var(--fg);border:1px solid var(--mut);border-radius:6px;padding:0 16px;min-height:44px;cursor:pointer}
+button:hover{border-color:var(--fg)}button:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+section{position:fixed;z-index:1;left:clamp(20px,5vw,72px);top:50%;width:min(380px,32vw);translate:0 -50%;opacity:0;visibility:hidden;pointer-events:none}
+section button{pointer-events:auto}
+section::before{content:'';position:absolute;inset:-50px -70px -50px -90px;z-index:-1;background:radial-gradient(closest-side,rgba(14,12,34,.88),rgba(14,12,34,0))}
+h1,h2{margin:0 0 14px;font-family:"Alfa Slab One",Georgia,serif;font-weight:400;line-height:1.08;font-size:clamp(34px,3.8vw,56px)}
+h2{font-size:clamp(28px,2.9vw,42px)}p{margin:0 0 14px;color:var(--mut);max-width:36ch}
+.num{font-family:"Alfa Slab One",Georgia,serif;font-size:clamp(44px,5vw,76px);line-height:1;color:var(--acc);font-variant-numeric:tabular-nums;margin-bottom:6px}
+dl{display:grid;grid-template-columns:auto auto;gap:6px 26px;justify-content:start;margin:0 0 14px;font-variant-numeric:tabular-nums}dt{color:var(--mut)}dd{margin:0;font-weight:600}
+small{display:block;color:var(--mut);font-size:13px;margin-top:14px}
+@media (max-width:860px){header{padding-left:16px;padding-right:16px}#clock{font-size:18px;margin-right:10px}section{left:14px;right:14px;width:auto;top:auto;bottom:calc(14px + env(safe-area-inset-bottom,0px));translate:none;background:var(--panel);border:1px solid #5a4a72;border-radius:12px;padding:12px 14px}section::before{display:none}h1{font-size:28px;margin-bottom:6px}h2{font-size:24px;margin-bottom:6px}p{font-size:14px;margin-bottom:8px;max-width:none}.num{font-size:32px}dl{font-size:13px;gap:2px 16px}small{font-size:11px;margin-top:6px}}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style></head><body>
+<canvas id="c" role="img" aria-label="A three-storey Kolkata tea stall cut open: a coal cellar, the stall with its stove and kettles, and a loft where men play carrom, drawn from four in the morning until sunrise"></canvas>
+<header><b>Bakul Lane Cha<span lang="bn">বকুল লেন চা</span></b><div class="right"><span id="clock" aria-live="off">4:10</span><button id="snd" aria-pressed="false">Sound off</button></div></header>
+<main>
+<section data-a="-1" data-b="0.09"><h1>Four in the morning. The coal is cold.</h1><p>A tea stall in north Kolkata, opened up like a doll's house. Scroll and watch it wake. (A made-up stall. The craft is real.)</p></section>
+<section data-a="0.1" data-b="0.235"><div class="num">4:15</div><h2>Coal first.</h2><p>Before there is tea there is fire. Kartik fans the sigri with a palm-leaf pakha until every black lump turns orange.</p></section>
+<section data-a="0.24" data-b="0.385"><div class="num">4:35</div><h2>Ginger by hand.</h2><p>Mashi pounds ginger and green cardamom in a stone mortar. The milk can goes up the rope to the stall.</p></section>
+<section data-a="0.39" data-b="0.54"><div class="num">4:50</div><h2>The boil.</h2><p>Water, tea leaf, sugar, ginger. Milk goes in last and climbs three times; each time the master lifts the kettle off the flame.</p></section>
+<section data-a="0.545" data-b="0.665"><div class="num">5:15</div><h2>The high pour.</h2><p id="status" role="status">Tea is thrown between two kettles to cool and froth it. Knock the kettle and see what a spill costs.</p><button id="break">Knock the kettle</button></section>
+<section data-a="0.67" data-b="0.785"><div class="num">5:40</div><h2>Into the bhar.</h2><dl><dt>Bhar cha</dt><dd>₹10</dd><dt>Lebu cha</dt><dd>₹8</dd><dt>Toast</dt><dd>₹15</dd></dl><p>A baked clay cup. Drink, smash it on the kerb, and it goes back to earth.</p></section>
+<section data-a="0.79" data-b="0.9"><div class="num">6:00</div><h2>Adda upstairs.</h2><p>Two play carrom, one reads the paper end to end, one dozes. The tray of cups comes up the stairs.</p></section>
+<section data-a="0.915" data-b="2"><div class="num">6:30</div><h2>The lane is awake.</h2><dl><dt>Opens</dt><dd>4:30 am</dd><dt>Bhars today</dt><dd id="cups">0</dd></dl><button id="hold">Hold me a bhar</button><small>Prices are made up. Tea, tram and crows are not.</small><small>Style: Isometric picture book, 2.5D cutaway</small></section>
+</main>
+<div id="track"></div>
+<script>
+/*@kit*/
+/*@iso*/
+</script>
+<script src="app.js"></script>
+</body></html>

@@ -34,6 +34,8 @@ For other agents, copy `plugin/skills/opusweb/` into their skills folder and set
 
 ## Demos
 
+- `styles/isometric-picture-book/demo-tea-stall/index.html`: **Bakul Lane Cha**, a Kolkata tea stall from 4 am coal to the morning rush; knock the kettle and it gets caught. Built by a fresh session from one line using `ONE-PROMPT.md`.
+
 - `styles/isometric-picture-book/demo/index.html`: **Ladder Lane Bakery**, five floors working from 3 am to opening; open the oven and the loaves slump.
 - `styles/stained-glass/demo/index.html`: **Saint Lume Glassworks**, a rose window leaded and lit by sunrise; smash panes and they heal.
 The bar:
