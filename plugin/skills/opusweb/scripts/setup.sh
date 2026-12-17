@@ -9,5 +9,5 @@ DIR="${OPUSWEB_HOME:-$HOME/opusweb}"
 if [ -d "$DIR/.git" ]; then git -C "$DIR" pull --ff-only -q || true
 else
   case "$REPO" in */OWN''ER/*) echo "Run tools/set-owner.sh in the repo, or set OPUSWEB_REPO to its clone URL" >&2; exit 1;; esac
-  git clone --depth 1 -q "$REPO" "$DIR"; fi
+  git clone --depth 1 -q "$REPO" "$DIR" || exit 1; fi
 echo "$DIR"
