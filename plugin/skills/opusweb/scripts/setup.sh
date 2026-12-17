@@ -3,7 +3,7 @@
 # If the skill sits inside a clone of the library, use that clone.
 SELF=$(cd "$(dirname "$0")/../../../.." 2>/dev/null && pwd)
 if [ -z "$OPUSWEB_HOME$OPUSWEB_REPO" ] && [ -f "$SELF/DIRECTOR-WEB.md" ]; then echo "$SELF"; exit 0; fi
-DEFAULT="https://github.com/OWNER/opusweb.git"
+DEFAULT="https://github.com/SarthakSharma-Creative/opusweb.git"
 REPO="${OPUSWEB_REPO:-$DEFAULT}"
 DIR="${OPUSWEB_HOME:-$HOME/opusweb}"
 if [ -d "$DIR/.git" ]; then git -C "$DIR" pull --ff-only -q || true

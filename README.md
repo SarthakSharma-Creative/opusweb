@@ -6,16 +6,16 @@ OpusWeb is a skill for AI coding agents. Pick a style, bring your story, and the
 
 Built on the [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) film style library by Lemomo (LemoLab). Each film grammar is wrapped into a web translation. Non-commercial project: see [Licence](#licence).
 
-**[Visit the gallery](https://OWNER.github.io/opusweb/)** (after turning on GitHub Pages: Settings → Pages → main branch, root).
+**[Visit the gallery](https://SarthakSharma-Creative.github.io/opusweb/)** (after turning on GitHub Pages: Settings → Pages → main branch, root).
 
 ## Use it
 ```sh
-claude plugin marketplace add OWNER/opusweb
+claude plugin marketplace add SarthakSharma-Creative/opusweb
 claude plugin install opusweb@opusweb
 ```
 Or clone and run your agent inside the folder (it reads `AGENTS.md`):
 ```sh
-git clone https://github.com/OWNER/opusweb.git && cd opusweb && claude
+git clone https://github.com/SarthakSharma-Creative/opusweb.git && cd opusweb && claude
 ```
 For other agents, copy `plugin/skills/opusweb/` into their skills folder (it downloads this repo on first run; set `OPUSWEB_REPO` to use a fork).
 
