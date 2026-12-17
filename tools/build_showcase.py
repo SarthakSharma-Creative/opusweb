@@ -21,11 +21,6 @@ ROOMS = [
   ("hollis", "Hollis Clockworks", "Colour-Coded Mechanism", "precise-mechanism/demo", "A wall clock opened and rebuilt on real tooth ratios. Pull a wheel and the power drains.", ""),
   ("baoli", "Kesar Baoli Survey", "LiDAR Survey", "lidar-survey/demo", "A stepwell scanned by real ray casting. Move a station and the shadows move.", ""),
  ]),
- ("Sketch room", "Short technique studies.", [
-  ("risograph", "Risograph", "Risograph Print", "risograph/demo", "Three ink plates that slip as you move.", ""),
-  ("paper-lantern", "Lightbox", "Paper-cut Lightbox", "paper-lantern/demo", "Layers of cut paper lit from behind.", ""),
-  ("pen-plotter", "Plotter", "Pen Plotter", "pen-plotter/demo", "The page is drawn by the arm, line by line.", ""),
- ]),
 ]
 styles = json.loads((ROOT / "styles" / "styles.json").read_text())
 demos = {d[2]: d[3] for r in ROOMS for d in r[2]}
