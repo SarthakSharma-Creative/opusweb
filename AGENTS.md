@@ -1,6 +1,6 @@
 # OpusWeb: instructions for agents
 
-This library turns art styles into websites. Each `styles/<slug>/` has `STYLE.md` (the source grammar, from Lemo-Opuscar), `WEB-STYLE.md` (the web translation) and `web.json` (tags, render path, palette seeds). These demos set the quality bar: `isometric-picture-book` (Ladder Lane Bakery, the 2.5D default), `ink-wash` (Still Wet), `precise-mechanism` (Hollis Clockworks), `lidar-survey` (Kesar Baoli, raw WebGL2), `hd-2d` (Mehra & Daughters, 2.5D pixel diorama with real sprite shadows), `paper-popup` (Fold & Post, pop-up book) and `stained-glass` (Saint Lume); sources in `demo/src/`. `risograph`, `paper-lantern` and `pen-plotter` are smaller technique examples. Read a bar demo before building.
+This library turns art styles into websites. Each `styles/<slug>/` has `STYLE.md` (the source grammar, from Lemo-Opuscar), `WEB-STYLE.md` (the web translation) and `web.json` (tags, render path, palette seeds). These demos set the quality bar: `isometric-picture-book` (Ladder Lane Bakery, the 2.5D default), `ink-wash` (Still Wet), `precise-mechanism` (Hollis Clockworks), `lidar-survey` (Kesar Baoli, raw WebGL2), `hd-2d` (Mehra & Daughters, 2.5D pixel diorama with real sprite shadows), `paper-popup` (Fold & Post, pop-up book), `ukiyoe` (Ume Ramen, woodblock handscroll with a jointed cook) and `stained-glass` (Saint Lume); sources in `demo/src/`. `risograph`, `paper-lantern` and `pen-plotter` are smaller technique examples. Read a bar demo before building.
 
 | The request | Go to |
 |---|---|

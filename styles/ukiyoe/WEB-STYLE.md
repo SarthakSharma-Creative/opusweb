@@ -72,3 +72,9 @@ Test the page against each of these before delivery.
 - One self-contained `.html` file unless the project needs more. Scroll = camera, pointer = hand/light/tool, unless this style says otherwise.
 - Respect `prefers-reduced-motion`, keep keyboard focus visible, keep text readable on the surface.
 - Film-only items (frame counts, TTS, mux, mp4) do not apply. Ignore §10 Engine.
+
+## Proven demo
+`demo/index.html` is **Ume Ramen** (one file). What makes it work:
+- Each print is cached as a colour block and a key block; on arrival the key prints, colour wipes on and slides into register.
+- Characters use the same key line: two-bone arms (`arm()`), separate head, expressions. Check elbows bend outward.
+- Handscroll reads right to left; phones put the print on top and the text slip below.
