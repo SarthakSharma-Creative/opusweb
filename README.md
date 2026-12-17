@@ -1,10 +1,12 @@
 # OpusWeb
 
-**100 art styles, turned into interactive websites. Anti-slop by design.**
+**99 art styles, turned into interactive websites. Anti-slop by design.**
 
 OpusWeb is a skill for AI coding agents. Pick a style, bring your story, and the agent directs a site that is made of one physical idea (cut paper, ink plates, blueprint, glass) instead of a template. Or invent a style of your own.
 
 Built on the [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) film style library by Lemomo (LemoLab). Each film grammar is wrapped into a web translation. Non-commercial project: see [Licence](#licence).
+
+**[Visit the gallery](https://OWNER.github.io/opusweb/)** (after turning on GitHub Pages: Settings → Pages → main branch, root).
 
 ## Use it
 ```sh
@@ -52,7 +54,7 @@ The bar:
 
 Technique examples: `risograph`, `paper-lantern`, `pen-plotter`.
 
-Status: all 100 styles are wrapped; 11 have demos (13 demo sites).
+Status: all 99 styles are wrapped; 11 have demos (13 demo sites).
 
 ## Licence
 

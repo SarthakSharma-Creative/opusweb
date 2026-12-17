@@ -1,0 +1,92 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OpusWeb Night Museum</title><meta name="description" content="Websites made of one idea. Live demos of the OpusWeb skill and all {{COUNT}} styles.">
+<meta property="og:image" content="showcase/lantern-quay.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,900;1,9..144,500&family=DM+Sans:wght@400;500;700&display=swap">
+<style>
+:root{--night:#0d0b14;--panel:#171322;--ivory:#f3ead8;--mute:#a89fb6;--lamp:#ffb454;--rose:#e4572e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--night);color:var(--ivory);font:400 17px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}button,input{font:inherit}
+:focus-visible{outline:3px solid var(--lamp);outline-offset:3px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.02;margin:0;letter-spacing:-.02em}
+.top{position:fixed;z-index:20;left:0;right:0;top:0;display:flex;justify-content:space-between;align-items:center;padding:12px 4vw;background:linear-gradient(rgba(13,11,20,.92),rgba(13,11,20,0))}
+.top b{font:900 20px Fraunces,Georgia,serif}.top b i{color:var(--lamp);font-style:normal}
+.btn,.btns a,.btns button{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid rgba(243,234,216,.35);border-radius:99px;background:rgba(23,19,34,.7);color:var(--ivory);text-decoration:none;cursor:pointer;transition:background .2s,transform .2s}
+.btn:hover,.btns a:hover,.btns button:hover{transform:translateY(-2px);background:rgba(255,180,84,.18)}
+.go{background:var(--lamp)!important;color:#1b1206!important;border-color:var(--lamp)!important;font-weight:700}
+.hero{position:relative;height:100svh;min-height:560px;overflow:hidden;display:flex;align-items:center;padding:0 6vw}
+.wall{position:absolute;inset:-25% -12%;display:flex;gap:22px;transform:perspective(1400px) rotateX(var(--rx,16deg)) rotateY(var(--ry,-14deg)) rotateZ(7deg);transition:transform .6s ease-out}
+.col{flex:1;display:flex;flex-direction:column;gap:22px;animation:drift 90s linear infinite}
+.col:nth-child(even){animation-direction:reverse;animation-duration:120s}
+.col img{width:100%;height:auto;aspect-ratio:8/5;border-radius:8px;border:6px solid #241d33;box-shadow:0 20px 40px #0008}
+@keyframes drift{to{transform:translateY(-50%)}}
+.hero:after{content:"";position:absolute;inset:0;background:radial-gradient(90% 90% at 18% 55%,rgba(13,11,20,.97) 25%,rgba(13,11,20,.6) 52%,rgba(13,11,20,.08)),linear-gradient(transparent 70%,var(--night))}
+.intro{position:relative;z-index:2;max-width:640px}
+.intro h1{font-size:clamp(46px,7.6vw,112px);font-weight:900}.intro h1 em{display:block;font-weight:500;color:var(--lamp)}
+.intro p{max-width:40ch;color:#d8d0e4;font-size:19px}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:#2a2339;margin:0 6vw}
+nav a{background:var(--night);padding:20px 16px;text-decoration:none;font:500 20px Fraunces,Georgia,serif}nav a:hover{background:var(--panel)}
+nav b{display:block;font:700 13px "DM Sans",sans-serif;color:var(--lamp);letter-spacing:.14em}
+.room{padding:120px 6vw 0;scroll-margin-top:0}
+.room>header{max-width:640px;margin-bottom:56px}.room>header span{color:var(--lamp);font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+.room h2{font-size:clamp(38px,5.4vw,76px);font-weight:900;margin:8px 0}.room>header p{color:var(--mute);margin:0}
+.ex{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,3fr);gap:4vw;align-items:center;margin-bottom:110px;position:relative}
+.ex:nth-of-type(even){grid-template-columns:minmax(0,3fr) minmax(0,7fr)}.ex:nth-of-type(even) .frame{order:2}
+.ex:before{content:"";position:absolute;inset:-30% 0 auto;height:90%;background:radial-gradient(40% 60% at 40% 30%,rgba(255,180,84,.13),transparent 70%);pointer-events:none}
+.ex:nth-of-type(even):before{background:radial-gradient(40% 60% at 60% 30%,rgba(255,180,84,.13),transparent 70%)}
+.frame{display:block;position:relative;border:10px solid #221b30;border-radius:6px;box-shadow:0 40px 80px #000a,0 0 0 1px #ffb45455;transform:perspective(1200px) rotateY(var(--ty,0deg)) rotateX(var(--tx,0deg));transition:transform .25s}
+.frame img{display:block;width:100%;height:auto}
+.frame em{position:absolute;left:14px;top:-22px;background:var(--rose);color:#fff;font:700 13px "DM Sans",sans-serif;padding:4px 12px;border-radius:3px}
+.label small{color:var(--lamp);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:12px}
+.label h3{font-size:clamp(28px,3vw,44px);margin:6px 0 10px}.label p{color:var(--mute);margin:0 0 18px}
+.js .ex{opacity:0;transform:translateY(50px);transition:opacity .7s,transform .7s}.js .ex.in{opacity:1;transform:none}
+#shelf{padding:80px 6vw}#shelf h2{font-size:clamp(34px,4.6vw,64px)}
+#q{width:100%;max-width:520px;min-height:52px;margin:22px 0;padding:0 20px;border-radius:99px;border:1px solid #4a3f62;background:var(--panel);color:var(--ivory)}
+#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px;padding:0;list-style:none}
+#list button{width:100%;height:100%;text-align:left;background:var(--panel);color:var(--ivory);border:1px solid #2c2540;border-radius:8px;padding:12px 14px;cursor:pointer;min-height:64px}
+#list button:hover{border-color:var(--lamp)}#list small{display:block;color:var(--mute);font-size:12px}#list .has{border-color:#7a5a2c}#list .has small{color:var(--lamp)}
+.take{margin:0 6vw;padding:60px 0 90px;border-top:1px solid #2a2339}.take h2{font-size:clamp(32px,4vw,56px);margin-bottom:18px}
+pre{background:var(--panel);padding:18px;border-radius:10px;overflow:auto;border:1px solid #2c2540}
+footer{padding:30px 6vw 60px;color:var(--mute);font-size:14px}
+dialog{width:min(1280px,96vw);height:min(820px,92svh);padding:0;border:1px solid var(--lamp);border-radius:10px;background:#000;color:var(--ivory)}dialog::backdrop{background:#05040acc}
+dialog div{display:flex;justify-content:space-between;align-items:center;padding:6px 12px;background:var(--panel)}dialog iframe{width:100%;height:calc(100% - 58px);border:0;display:block}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ivory);color:#1b1206;padding:10px 18px;border-radius:99px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .25s;z-index:30}#toast.on{opacity:1}
+@media(max-width:820px){.ex,.ex:nth-of-type(even){grid-template-columns:1fr;margin-bottom:70px}.ex:nth-of-type(even) .frame{order:0}.col:nth-child(n+3){display:none}.hero:after{background:linear-gradient(rgba(13,11,20,.8),rgba(13,11,20,.9) 60%,var(--night))}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.col{animation:none}.js .ex{opacity:1;transform:none;transition:none}.frame,.wall{transition:none}}
+</style></head><body>
+<div class="top"><b>Opus<i>Web</i></b><a class="btn" href="#shelf">Search styles ( / )</a></div>
+<header class="hero"><div class="wall" aria-hidden="true">{{WALL}}</div>
+<div class="intro"><h1>Websites with <em>one big idea.</em></h1><p>A night museum of {{DEMOS}} live sites, built by an agent with the OpusWeb skill. {{COUNT}} styles are on the shelf.</p>
+<div class="btns"><a class="btn go" href="#room1">Start the tour</a><a class="btn" href="#take">Take the skill home</a></div></div></header>
+<nav aria-label="Rooms">{{NAV}}</nav>
+<main>{{ROOMS}}
+<section id="shelf"><h2>The shelf: {{COUNT}} styles</h2><p>Pick one to copy a ready prompt. Gold ones have a live demo.</p>
+<input id="q" type="search" placeholder="Try ink, paper, map, food..." aria-label="Search styles"><ul id="list"></ul></section></main>
+<section class="take" id="take"><h2>Take the skill home</h2>
+<pre><code id="cmd">claude plugin marketplace add OWNER/opusweb
+claude plugin install opusweb@opusweb</code></pre>
+<button class="btn" data-copy-el="cmd">Copy commands</button>
+<p>Then say: <i>"Use opusweb. Make a site for my tea stall."</i></p></section>
+<footer>Built on <a href="https://github.com/lemomo-ai/lemo-opuscar">Lemo-Opuscar</a> by Lemomo (LemoLab). Code MIT; guides <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>. The businesses in the demos are fictional.</footer>
+<dialog id="peek" aria-label="Live preview"><div><b id="pname"></b><span class="btns"><a id="popen" class="go" href="#">Open full page</a><button id="pclose">Close</button></span></div><iframe id="pframe" title="Live demo"></iframe></dialog>
+<div id="toast" role="status"></div>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],styles={{SHELF}},calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let tid;const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tid);tid=setTimeout(()=>t.classList.remove('on'),2200)};
+const copy=(text)=>(navigator.clipboard?navigator.clipboard.writeText(text):Promise.reject()).then(()=>toast('Copied'),()=>prompt('Copy this:',text));
+$('#peek').addEventListener('close',()=>{$('#pframe').src='about:blank';document.body.style.overflow=''});
+$('#pclose').onclick=()=>$('#peek').close();
+document.addEventListener('click',e=>{const b=e.target.closest('[data-copy],[data-copy-el],[data-peek]');if(!b)return;
+ if(b.dataset.peek){$('#pname').textContent=b.dataset.name;$('#popen').href=b.dataset.peek;$('#pframe').src=b.dataset.peek;document.body.style.overflow='hidden';$('#peek').showModal()}
+ else copy(b.dataset.copyEl?document.getElementById(b.dataset.copyEl).textContent:b.dataset.copy)});
+function shelf(){const q=$('#q').value.trim().toLowerCase(),ul=$('#list');ul.textContent='';
+ for(const s of styles){if(q&&!(s.n+' '+s.s+' '+s.c+' '+s.g).toLowerCase().includes(q))continue;const li=document.createElement('li'),b=document.createElement('button'),m=document.createElement('small');
+  b.textContent=s.n;m.textContent=s.c+(s.d?' · live demo':'');b.append(m);if(s.d)b.className='has';b.dataset.copy=`Use opusweb. Build a website in the ${s.n} style for: `;li.append(b);ul.append(li)}
+ if(!ul.children.length)ul.textContent='No style matches. Try another word, or ask your agent to invent one.'}
+$('#q').oninput=shelf;shelf();
+addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!==$('#q')&&!$('#peek').open){e.preventDefault();$('#q').scrollIntoView({block:'center'});$('#q').focus({preventScroll:true})}});
+if(!calm){document.body.classList.add('js');const io=new IntersectionObserver(a=>a.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{rootMargin:'0px 0px -8% 0px'});$$('.ex').forEach(x=>io.observe(x));
+ $('.hero').addEventListener('pointermove',e=>{const w=$('.wall').style;w.setProperty('--ry',-14+(e.clientX/innerWidth-.5)*12+'deg');w.setProperty('--rx',16-(e.clientY/innerHeight-.5)*10+'deg')});
+ $$('.frame').forEach(f=>{f.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const r=f.getBoundingClientRect();f.style.setProperty('--ty',((e.clientX-r.left)/r.width-.5)*7+'deg');f.style.setProperty('--tx',-((e.clientY-r.top)/r.height-.5)*6+'deg')});f.addEventListener('pointerleave',()=>{f.style.removeProperty('--tx');f.style.removeProperty('--ty')})})}
+</script></body></html>

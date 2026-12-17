@@ -1,6 +1,6 @@
 ---
 name: opusweb
-description: Build a distinctive, interactive website or web page in one of 100 art styles (Risograph, Paper-cut Lightbox, Blueprint, Ukiyo-e, Ink Wash, One-bit Dither, Neon Tubes and more), or in a custom style the user invents. Use when the user wants a website, landing page, microsite, portfolio, interactive page, scroll experience or web demo that does not look like AI-generated template slop; when they want a page with a real visual concept, immersive or tactile; when they ask which web styles exist; or when they want to fork a style into their own. Not for dashboards or forms that need a conventional UI kit, and not for editing an existing site's content.
+description: Build a distinctive, interactive website or web page in one of 99 art styles (Risograph, Paper-cut Lightbox, Blueprint, Ukiyo-e, Ink Wash, One-bit Dither, Neon Tubes and more), or in a custom style the user invents. Use when the user wants a website, landing page, microsite, portfolio, interactive page, scroll experience or web demo that does not look like AI-generated template slop; when they want a page with a real visual concept, immersive or tactile; when they ask which web styles exist; or when they want to fork a style into their own. Not for dashboards or forms that need a conventional UI kit, and not for editing an existing site's content.
 ---
 
 # OpusWeb
