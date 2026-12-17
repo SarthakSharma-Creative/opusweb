@@ -4,18 +4,18 @@
 
 OpusWeb is a skill for AI coding agents. Pick a style, bring your story, and the agent directs a site that is made of one physical idea (cut paper, ink plates, blueprint, glass) instead of a template. Or invent a style of your own.
 
-Built on the [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) film style library (MIT). Each film grammar is wrapped into a web translation.
+Built on the [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) film style library by Lemomo (LemoLab). Each film grammar is wrapped into a web translation. Non-commercial project: see [Licence](#licence).
 
 ## Use it
 ```sh
-claude plugin marketplace add <your-github-user>/opusweb
+claude plugin marketplace add OWNER/opusweb
 claude plugin install opusweb@opusweb
 ```
 Or clone and run your agent inside the folder (it reads `AGENTS.md`):
 ```sh
-git clone https://github.com/<your-github-user>/opusweb.git && cd opusweb && claude
+git clone https://github.com/OWNER/opusweb.git && cd opusweb && claude
 ```
-For other agents, copy `plugin/skills/opusweb/` into their skills folder and set `OPUSWEB_REPO` to this repo's clone URL.
+For other agents, copy `plugin/skills/opusweb/` into their skills folder (it downloads this repo on first run; set `OPUSWEB_REPO` to use a fork).
 
 ## What is inside
 | Path | What |
@@ -52,4 +52,8 @@ The bar:
 
 Technique examples: `risograph`, `paper-lantern`, `pen-plotter`.
 
-Status: all 100 styles are wrapped; 11 have demos.
+Status: all 100 styles are wrapped; 11 have demos (13 demo sites).
+
+## Licence
+
+Code and demos: MIT. Guides and style documents (`*.md`): [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), adapted from [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) by Lemomo (LemoLab), with changes. Selling them or building them into a commercial product needs their permission (lemomo.studio@gmail.com). Details in `LICENSE` and `NOTICE.md`.
