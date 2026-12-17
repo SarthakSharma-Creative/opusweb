@@ -15,6 +15,8 @@ Reference demos: `styles/ink-wash/demo` (Still Wet) and `styles/precise-mechanis
 
 Library demos (not users' sites) name their style on the page: a small, quiet `Style: <name>`.
 
+**Originality and flair (check before building).** Say in one sentence the thing no other site does ("the lamps cast real shadows and she walks back to relight them"). If the sentence would fit another demo, choose again. A repeated layout, camera or character rig counts as a repeat even with new colours.
+
 Characters with faces, voices or personality are **not** part of the bar. Add them only if the user asks.
 
 ## 1. Commit to the style's physics

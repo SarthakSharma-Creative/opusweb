@@ -41,6 +41,9 @@ For other agents, copy `plugin/skills/opusweb/` into their skills folder and set
 
 - `styles/isometric-picture-book/demo/index.html`: **Ladder Lane Bakery**, five floors working from 3 am to opening; open the oven and the loaves slump.
 - `styles/stained-glass/demo/index.html`: **Saint Lume Glassworks**, a rose window leaded and lit by sunrise; smash panes and they heal.
+- `styles/hd-2d/demo/index.html`: **Mehra & Daughters**, a lamplighter relights a canal town in 2.5D pixel art, WebGL2 with real sprite shadows; blow the lamps out and she walks back to relight them.
+- `styles/paper-popup/demo/index.html`: **Fold & Post**, a jointed paper fox carries the night mail through a pop-up book; blow on the page and it folds flat, then springs up.
+
 The bar:
 - `styles/ink-wash/demo/index.html`: **Still Wet**, three brushes paint an ink maker's site; smudge it and they repaint.
 - `styles/precise-mechanism/demo/index.html`: **Hollis Clockworks**, a wall clock opened, rebuilt and run on real tooth ratios; pull a wheel and the power drains from there on.
@@ -48,4 +51,4 @@ The bar:
 
 Technique examples: `risograph`, `paper-lantern`, `pen-plotter`.
 
-Status: all 100 styles are wrapped; 8 have demos.
+Status: all 100 styles are wrapped; 10 have demos.

@@ -69,3 +69,11 @@ Test the page against each of these before delivery.
 - One self-contained `.html` file unless the project needs more. Scroll = camera, pointer = hand/light/tool, unless this style says otherwise.
 - Respect `prefers-reduced-motion`, keep keyboard focus visible, keep text readable on the surface.
 - Film-only items (frame counts, TTS, mux, mp4) do not apply. Ignore §10 Engine.
+
+## Proven demo
+`demo/index.html` (source `demo/src/`) is **Mehra & Daughters**. Read `demo/src/app.js` before building in this style. What makes it work:
+- Raw WebGL2, no library. Textures and sprites are drawn in code at 16 px/m, sampled NEAREST from texture arrays.
+- Real sprite shadows: each lit fragment traces to each lamp and samples the billboards' alpha (`shadow()`). This is the signature; keep it.
+- Light is the story: lamps light on scroll, windows wake after them, the finale pulls out over the lit town.
+- Bloom, then a tilt-shift band that tracks the hero's screen height. Phones: the camera follows the hero.
+- Keep occluders at 18 or fewer and lights at 12 or fewer; render at about 1.1 megapixels.

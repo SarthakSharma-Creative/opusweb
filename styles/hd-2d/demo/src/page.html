@@ -1,0 +1,30 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Mehra and Daughters, Lamplighters</title>
+<link rel=stylesheet href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Cormorant+Garamond:ital,wght@0,600;1,600&display=swap">
+<style>
+:root{--gold:#d9ae63;--paper:#f7ecd4;--plate:rgba(18,12,26,.86)}
+body{margin:0;background:#0b0916;color:var(--paper);font:600 20px/1.35 "Cormorant Garamond",Georgia,serif}
+canvas{position:fixed;left:0;top:0;width:100vw;height:100vh;display:block;touch-action:pan-y;cursor:crosshair}
+#track{height:720vh}
+header{position:fixed;left:max(18px,3vw);top:max(14px,3vh);pointer-events:none;text-shadow:0 2px 10px #000}
+header h1{margin:0;font:800 clamp(17px,2.2vw,30px)/1.1 Cinzel,Georgia,serif;letter-spacing:.14em;color:var(--gold)}
+header p{margin:4px 0 0;font-size:17px;opacity:.85;max-width:30ch}
+#meter{position:fixed;right:max(18px,3vw);top:max(14px,3vh);font:600 14px Cinzel,serif;letter-spacing:.1em;text-align:right}
+#pips{display:flex;gap:6px;margin-top:7px;justify-content:flex-end}#pips i{width:9px;height:13px;background:#332a45;box-shadow:0 0 0 1px #6d5a80}#pips i.on{background:#ffd27a;box-shadow:0 0 12px 2px #ff9a2e}
+#box{position:fixed;left:50%;bottom:max(16px,3.5vh);transform:translateX(-50%);width:min(760px,calc(100vw - 32px));box-sizing:border-box;background:var(--plate);border:2px solid var(--gold);outline:1px solid var(--gold);outline-offset:4px;padding:20px 22px 14px}
+#who{position:absolute;top:-15px;left:16px;background:#2a1c34;border:2px solid var(--gold);padding:1px 14px;font:600 14px Cinzel,serif;letter-spacing:.12em;color:var(--gold)}
+#say{margin:0;min-height:2.7em;font-size:clamp(19px,2vw,25px)}
+#say span{color:transparent}
+.row{display:flex;gap:10px;margin-top:10px;align-items:center;flex-wrap:wrap}
+button{min-height:44px;padding:8px 18px;font:600 14px Cinzel,serif;letter-spacing:.08em;background:#2a1c34;color:var(--paper);border:2px solid var(--gold);cursor:pointer}
+button:hover{background:var(--gold);color:#1a1020}button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+small{margin-left:auto;font-size:15px;opacity:.7}
+@media(max-width:600px){header p{display:none}header h1{font-size:15px;max-width:12em}small{margin-left:0}}
+#nogl{display:none;position:fixed;inset:30% 8%;text-align:center}
+</style></head><body>
+<canvas id=c role=img aria-label="A pixel art canal town at night where a lamplighter relights the street lamps"></canvas>
+<header><h1>MEHRA &amp; DAUGHTERS</h1><p>Lamplighters of Lantern Quay. Wicks trimmed, glass cleaned, streets lit.</p></header>
+<div id=meter>LAMPS LIT <span id=n>0</span>/7<div id=pips></div></div>
+<section id=box aria-live=polite><div id=who>TARA</div><p id=say></p><div class=row><button id=gust>Blow out the lamps</button><button id=next>Walk on</button><small>Tap a lamp to snuff it · Style: 2.5D Pixel Art</small></div></section>
+<p id=nogl>This lantern street needs WebGL2.</p>
+<div id=track></div>
+<script src="app.js"></script></body></html>

@@ -71,3 +71,9 @@ Test the page against each of these before delivery.
 - One self-contained `.html` file unless the project needs more. Scroll = camera, pointer = hand/light/tool, unless this style says otherwise.
 - Respect `prefers-reduced-motion`, keep keyboard focus visible, keep text readable on the surface.
 - Film-only items (frame counts, TTS, mux, mp4) do not apply. Ignore §10 Engine.
+
+## Proven demo
+`demo/index.html` is **Fold & Post** (one file). What makes it work:
+- Cards hinge on a real crease and are drawn in perspective strips; camera has pitch only, so each strip is exact.
+- Every piece is cut paper: own shadow, grain, lit edge (`cut()`); the fox is separate pieces pinned with brads.
+- Spreads fold down, the leaf turns, the next pops up with overshoot. A gust knocks cards flat left to right.

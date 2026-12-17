@@ -798,7 +798,7 @@
    "particles"
   ],
   "palette_seeds": [],
-  "status": "wrapped"
+  "status": "demo"
  },
  {
   "slug": "hologram-hud",
@@ -1383,7 +1383,7 @@
    "3d"
   ],
   "palette_seeds": [],
-  "status": "wrapped"
+  "status": "demo"
  },
  {
   "slug": "papercut-red",

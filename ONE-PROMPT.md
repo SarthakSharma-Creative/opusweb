@@ -4,7 +4,8 @@ Use this when the request is short ("make a site for a tea stall") and nobody sa
 
 ## Pick
 - **Subject** as given. No facts given: a clearly fictional business, with true facts about the craft itself.
-- **Form:** a place with work going on → the **2.5D cutaway** below (default, the richest). A thing → one object built up and broken (see `precise-mechanism`). A space being measured → `lidar-survey`. A picture being made → `ink-wash`, `stained-glass`.
+- **Vary the form.** Do not default to the same build twice. Check what the last sites used and pick a different one: cutaway, one object, pixel diorama (`hd-2d`), pop-up book (`paper-popup`), painting itself.
+- **Form:** a journey or a sequence of places → a **pop-up book** (`paper-popup`: one spread per place, page turns, one recurring jointed character). A town or world whose light tells the story → the **pixel diorama** (`hd-2d`). A place with work going on → the **2.5D cutaway** below (default, the richest). A thing → one object built up and broken (see `precise-mechanism`). A space being measured → `lidar-survey`. A picture being made → `ink-wash`, `stained-glass`.
 - Name the style on the page.
 
 ## The 2.5D cutaway
